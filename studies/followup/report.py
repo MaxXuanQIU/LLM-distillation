@@ -87,8 +87,8 @@ def main():
               f"(archived E2 {archived_ce:.5f}). Its weight-file hash {hash_result} the archived hash. "
               f"The largest absolute difference in per-step mean training KL was {train['lr-high']['max_abs_loss_difference_from_parent']:.6f}. "
               "The follow-up uses its own trained control for paired comparisons.", "",
-              f"The selection rule ranked {label(sel['winner'])} first. The distinct challenger was {label(sel['challenger'])}. "
-              "All remaining 477 prompts were evaluated for the challenger, the 1e-5 step-157 reference and the original student, using identical batch composition.", "",
+              f"The selection rule ranked {label(sel['winner'])} first. "
+              f"The 477-prompt confirmation compared {label(sel['challenger'])} with the 1e-5 step-157 reference and the original student, using identical batch composition.", "",
               "## 3. Loss weighting on fixed student trajectories", "",
               f"The replay used 1,024 recorded answers in their original 32 updates ({weights['tokens']:,} response tokens). "
               f"The {weights['capped_answers']} capped answers contributed {weights['capped_tokens']:,} tokens. Averaging the objective weights over optimizer updates, "
@@ -115,7 +115,7 @@ def main():
     lines += ["", "All intervals are unadjusted 95% percentile intervals from 10,000 paired bootstrap draws of whole prompts or questions. "
               "The 477 prompts were excluded from follow-up checkpoint selection. The original study had evaluated these benchmark items. "
               "Learning-rate conclusions apply at the three sampled steps. Replay conclusions apply to the recorded trajectory prefix. "
-              "Variation across training seeds requires replication.", "", "![ARC answer order and learning-rate screening](followup_results.png)",
+              "Variation across training seeds requires replication.", "", "![ARC answer order, learning-rate screening and replay weighting](followup_results.png)",
               "", "## Verification and artifacts", "",
               f"Peak allocation was {data['schedule']['peak_gpus']} GPUs on the four designated RTX 3090s. The GPU jobs occupied "
               f"{data['schedule']['allocated_job_gpu_hours']:.2f} allocated GPU-hours over {data['schedule']['wall_hours']:.2f} wall-clock hours.",
@@ -124,7 +124,7 @@ def main():
               "The [hashes](artifact_hashes.json) identify the eight new model weight files and raw evaluation artifacts. "
               "Full generated text and weights live in `runs/followup/`. Per-rotation ARC results are in `results/followup/arc/`.", ""]
     (OUT/"report.md").write_text("\n".join(lines))
-    fig,axes=plt.subplots(1,2,figsize=(10,4.7),layout="constrained")
+    fig,axes=plt.subplots(1,3,figsize=(14,4.3),layout="constrained")
     ax=axes[0]
     y=np.arange(len(ORIGINALS))
     for i,n in enumerate(ORIGINALS):
@@ -141,6 +141,14 @@ def main():
         ax.plot(steps,[100*screen[f"lr-{rate}-{s}"]["instruction"]["value"] for s in steps],marker="o",label=lab)
     ax.set(xlabel="Optimizer step",ylabel="Strict instruction accuracy (%)",title="64-prompt screen",xticks=[32,80,157])
     ax.legend(frameon=False,fontsize=8)
+    ax=axes[2]
+    ax.axvline(0,color="#777",linestyle="--")
+    for y, stat in enumerate((replay_arc["rotated_accuracy"], data["confirm_contrasts"][replay_pair]["instruction"])):
+        point=100*stat["value"]
+        lo,hi=100*np.array(stat["ci95"])
+        ax.errorbar(point,y,xerr=[[point-lo],[hi-point]],fmt="o",color="#234b68",capsize=4)
+    ax.set(yticks=[0,1],yticklabels=["ARC, rotated","IFEval, strict\ninstruction"],ylim=(1.7,-0.7),
+           title="Replay weighting",xlabel="Per-answer minus per-token (pp, 95% CI)")
     fig.savefig(OUT/"followup_results.png",dpi=175)
     plt.close(fig)
 

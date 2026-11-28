@@ -1,0 +1,21 @@
+{
+  "finished": 1795909306.2699244,
+  "screen": [
+    "E0",
+    "lr-high-32",
+    "lr-high-80",
+    "lr-high-157",
+    "lr-low-32",
+    "lr-low-80",
+    "lr-low-157",
+    "replay-token-32",
+    "replay-answer-32"
+  ],
+  "confirm": [
+    "E0",
+    "lr-high-157",
+    "lr-low-32",
+    "replay-token-32",
+    "replay-answer-32"
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "arm": "replay-answer",
+  "peak_lr": 1e-05,
+  "scheduler_steps": 157,
+  "initial_full_schedule": true,
+  "equal_answer_weight": true,
+  "seed": 20261117,
+  "seconds_including_validation_and_export": 1193.4046486876905,
+  "ordered_ids_sha256": "fbbe8fb4bc737ace55844716612b73494a3b6067a6315bfb781f2223c0a06664",
+  "checkpoints": {
+    "32": {
+      "validation_ce": 0.9616254118593721,
+      "sha256": "7001e791e825f094449c8085117ffaaf123d664de8f88671f5d9a6655d141475"
+    }
+  },
+  "history": [
+    {
+      "step": 1,
+      "tokens": 33951,
+      "capped": 1,
+      "answers": 32,
+      "loss": 0.7295960987103172,
+      "gradient_norm": 9.641164779663086,
+      "lr": 0.0
+    },
+    {
+      "step": 2,
+      "tokens": 15136,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.7369434647262096,
+      "gradient_norm": 12.368263244628906,
+      "lr": 1.25e-06
+    },
+    {
+      "step": 3,
+      "tokens": 22506,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.7426586239598691,
+      "gradient_norm": 10.839482307434082,
+      "lr": 2.5e-06
+    },
+    {
+      "step": 4,
+      "tokens": 19006,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.7192248236387968,
+      "gradient_norm": 10.828174591064453,
+      "lr": 3.7500000000000005e-06
+    },
+    {
+      "step": 5,
+      "tokens": 18067,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.7755749598145485,
+      "gradient_norm": 8.367212295532227,
+      "lr": 5e-06
+    },
+    {
+      "step": 6,
+      "tokens": 21719,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.7388501912355423,
+      "gradient_norm": 7.201480865478516,
+      "lr": 6.25e-06
+    },
+    {
+      "step": 7,
+      "tokens": 66065,
+      "capped": 2,
+      "answers": 32,
+      "loss": 0.5647590182488784,
+      "gradient_norm": 4.102692604064941,
+      "lr": 7.500000000000001e-06
+    },
+    {
+      "step": 8,
+      "tokens": 130233,
+      "capped": 6,
+      "answers": 32,
+      "loss": 0.4625435063644545,
+      "gradient_norm": 3.4445085525512695,
+      "lr": 8.750000000000001e-06
+    },
+    {
+      "step": 9,
+      "tokens": 106384,
+      "capped": 2,
+      "answers": 32,
+      "loss": 0.4105056701810099,
+      "gradient_norm": 3.3689205646514893,
+      "lr": 1e-05
+    },
+    {
+      "step": 10,
+      "tokens": 178642,
+      "capped": 8,
+      "answers": 32,
+      "loss": 0.28277314582373947,
+      "gradient_norm": 2.4374380111694336,
+      "lr": 9.99888864929809e-06
+    },
+    {
+      "step": 11,
+      "tokens": 210301,
+      "capped": 11,
+      "answers": 32,
+      "loss": 0.3341918868245557,
+      "gradient_norm": 4.346107482910156,
+      "lr": 9.995555091232516e-06
+    },
+    {
+      "step": 12,
+      "tokens": 187289,
+      "capped": 9,
+      "answers": 32,
+      "loss": 0.3675655893457588,
+      "gradient_norm": 4.244997978210449,
+      "lr": 9.990000807704114e-06
+    },
+    {
+      "step": 13,
+      "tokens": 120316,
+      "capped": 5,
+      "answers": 32,
+      "loss": 0.32093996458570473,
+      "gradient_norm": 2.9973349571228027,
+      "lr": 9.982228267815644e-06
+    },
+    {
+      "step": 14,
+      "tokens": 77452,
+      "capped": 3,
+      "answers": 32,
+      "loss": 0.4326642661180813,
+      "gradient_norm": 3.404522180557251,
+      "lr": 9.972240926774167e-06
+    },
+    {
+      "step": 15,
+      "tokens": 60831,
+      "capped": 2,
+      "answers": 32,
+      "loss": 0.5318878925172612,
+      "gradient_norm": 4.137326717376709,
+      "lr": 9.960043224355081e-06
+    },
+    {
+      "step": 16,
+      "tokens": 44962,
+      "capped": 1,
+      "answers": 32,
+      "loss": 0.6088215564086568,
+      "gradient_norm": 4.45116662979126,
+      "lr": 9.945640582928438e-06
+    },
+    {
+      "step": 17,
+      "tokens": 22979,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.6733812745660543,
+      "gradient_norm": 3.2554755210876465,
+      "lr": 9.929039405048502e-06
+    },
+    {
+      "step": 18,
+      "tokens": 23424,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.7388847749680281,
+      "gradient_norm": 4.93196439743042,
+      "lr": 9.91024707060755e-06
+    },
+    {
+      "step": 19,
+      "tokens": 36606,
+      "capped": 1,
+      "answers": 32,
+      "loss": 0.7228470046247821,
+      "gradient_norm": 4.071814060211182,
+      "lr": 9.889271933555214e-06
+    },
+    {
+      "step": 20,
+      "tokens": 28305,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.6922001503407955,
+      "gradient_norm": 4.066408157348633,
+      "lr": 9.866123318184803e-06
+    },
+    {
+      "step": 21,
+      "tokens": 59446,
+      "capped": 2,
+      "answers": 32,
+      "loss": 0.6250150092673721,
+      "gradient_norm": 3.9225592613220215,
+      "lr": 9.840811514988294e-06
+    },
+    {
+      "step": 22,
+      "tokens": 30139,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.6637090011499822,
+      "gradient_norm": 4.063633918762207,
+      "lr": 9.81334777608179e-06
+    },
+    {
+      "step": 23,
+      "tokens": 34176,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.63146265828982,
+      "gradient_norm": 4.2509660720825195,
+      "lr": 9.783744310203492e-06
+    },
+    {
+      "step": 24,
+      "tokens": 65528,
+      "capped": 2,
+      "answers": 32,
+      "loss": 0.6030128613638226,
+      "gradient_norm": 3.8323473930358887,
+      "lr": 9.752014277286433e-06
+    },
+    {
+      "step": 25,
+      "tokens": 77492,
+      "capped": 3,
+      "answers": 32,
+      "loss": 0.532579562976025,
+      "gradient_norm": 2.983234405517578,
+      "lr": 9.718171782608355e-06
+    },
+    {
+      "step": 26,
+      "tokens": 75361,
+      "capped": 3,
+      "answers": 32,
+      "loss": 0.5711197143536992,
+      "gradient_norm": 3.419644832611084,
+      "lr": 9.682231870521347e-06
+    },
+    {
+      "step": 27,
+      "tokens": 43375,
+      "capped": 1,
+      "answers": 32,
+      "loss": 0.6332008721074089,
+      "gradient_norm": 4.313668727874756,
+      "lr": 9.644210517764014e-06
+    },
+    {
+      "step": 28,
+      "tokens": 31766,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.6396513162180781,
+      "gradient_norm": 3.0739171504974365,
+      "lr": 9.60412462635919e-06
+    },
+    {
+      "step": 29,
+      "tokens": 52489,
+      "capped": 1,
+      "answers": 32,
+      "loss": 0.5590986978495494,
+      "gradient_norm": 3.0276639461517334,
+      "lr": 9.561992016100293e-06
+    },
+    {
+      "step": 30,
+      "tokens": 27481,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.6806665249168873,
+      "gradient_norm": 4.417726039886475,
+      "lr": 9.517831416629717e-06
+    },
+    {
+      "step": 31,
+      "tokens": 32868,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.5809175428003073,
+      "gradient_norm": 2.75801420211792,
+      "lr": 9.471662459112747e-06
+    },
+    {
+      "step": 32,
+      "tokens": 22349,
+      "capped": 0,
+      "answers": 32,
+      "loss": 0.6828286107629538,
+      "gradient_norm": 3.9886627197265625,
+      "lr": 9.423505667510724e-06
+    }
+  ],
+  "git_commit": "e13b06e770502657a6bd71972239e29afa36680d",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "cuda_visible_devices": "2,3",
+  "gpus": [
+    "NVIDIA GeForce RTX 3090",
+    "NVIDIA GeForce RTX 3090"
+  ]
+}
