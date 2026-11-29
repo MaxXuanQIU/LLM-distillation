@@ -1,5 +1,15 @@
 # Three follow-up experiments on Qwen3 distillation
 
+## Why these three experiments?
+
+The four trained students became better at predicting held-out teacher answers and worse at following explicit instructions and selecting science answers. This left a practical choice for the next training run. Should we change how we score the student, how far we update it, or which examples receive the most weight? Each follow-up isolates one of those possibilities.
+
+1. **Answer order.** ARC scores a letter. A student that favors A can lose points when the correct content sits elsewhere. Rotating the same choices tests how much of the measured gap remains after balancing positions.
+
+2. **Learning rate and update count.** A student that already follows instructions could lose that behavior during further training. Comparing smaller updates at the same checkpoints tests the rate effect. Screening early checkpoints also tests whether stopping sooner preserves instruction compliance.
+
+3. **Loss weighting.** A long answer supplies many terms to a token average, even if it repeats itself. Replaying identical answers with two weighting rules lets us change their influence while keeping every prompt, teacher prediction, and observed token fixed.
+
 These experiments use the same teacher, student initialization, 5,000 training prompts and training seed as the original study. All response generation uses the 16,384-token limit.
 
 **Answer order.** The on-policy student's ARC gap to the original student moved from -12.25 percentage points in the original order to -9.35 after rotation averaging. The estimated change was +2.90 [-0.71, +6.52] points (paired 95% interval).

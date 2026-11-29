@@ -1,5 +1,13 @@
 # Off-policy, on-policy, and hybrid Qwen3 distillation
 
+## Why distill an instruction-tuned student?
+
+Distillation lets a larger model provide supervision during training so that a smaller model can later answer users independently. Here the compact Qwen3 student already follows many instructions. The practical question is whether further training transfers additional capability while preserving what the student can already do.
+
+There are two choices when teaching the next token. A teacher can supply one sampled token or its probabilities for all possible tokens. It can also score a prefix written by the teacher or one written by the student. The latter lets it give advice after the student takes an unexpected turn, but those prefixes must be generated afresh. Comparing hard targets, soft targets, and the three mixtures of teacher and student prefixes tests which extra supervision earns its cost. [Sequence-level distillation](https://aclanthology.org/D16-1139/) · [On-policy distillation](https://openreview.net/forum?id=3zKtaqxLhW)
+
+Long answers make these choices consequential. A formatting decision in the opening can change everything that follows, and a long response contributes more terms to a token-averaged loss. The 16,384-token ceiling lets us observe both natural endings and repetition. We therefore track imitation on held-out teacher answers alongside instruction compliance, science-question accuracy, and training cost.
+
 ## Completed experiment
 
 One full-parameter training run per condition, using Qwen3-4B as a frozen teacher and the same original Qwen3-0.6B initialization. All models use non-thinking mode. These results describe this dataset, budget, and training seed; they do not establish a general ranking of distillation methods.
