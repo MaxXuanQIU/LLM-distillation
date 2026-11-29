@@ -1,0 +1,259 @@
+\documentclass[sigconf,nonacm]{acmart}
+\settopmatter{printfolios=true}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{inkblue}{HTML}{245574}
+\definecolor{rust}{HTML}{A74720}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\title{Long-Completion Distillation of an Instruction-Tuned Student}
+\subtitle{Teacher fit, answer order, and loss weighting in Qwen3}
+\author{Xuan Qiu}
+\authornote{All three authors contributed equally.}
+\affiliation{\position{Student ID 50056059}\institution{HKUST(GZ)}\city{Guangzhou}\country{China}}
+\author{Junfeng Wang}
+\authornotemark[1]
+\affiliation{\position{Student ID 12284787}\institution{HKUST(GZ)}\city{Guangzhou}\country{China}}
+\author{Hongyang LEI}
+\authornotemark[1]
+\affiliation{\position{Student ID 50049147}\institution{HKUST(GZ)}\city{Guangzhou}\country{China}}
+\renewcommand{\shortauthors}{Qiu, Wang, and LEI}
+\begin{document}
+\begin{abstract}
+Does a stronger teacher improve an already instruction-tuned student when both can generate long answers? We distilled Qwen3-4B into Qwen3-0.6B on 5,000 UltraChat prompts with a 16,384-token response ceiling. Hard-label fine-tuning and three forward-KL methods all improved prediction of held-out teacher responses. Yet every trained student fell below its initialization on strict IFEval instruction accuracy (8.63--10.91 percentage points) and on a 400-question ARC-Challenge subset (9.25--12.25 points). Three follow-ups examined this discrepancy. Rotating ARC choices exposed strong position sensitivity, and a performance gap remained after averaging over positions. A lower learning rate improved rotation-averaged ARC at every matched checkpoint. The best checkpoint on a 64-prompt instruction screen still trailed the original student on the other 477 prompts. Finally, replaying identical student answers with equal loss weight per answer improved rotation-averaged ARC by 6.19 points but reduced confirmation-set instruction accuracy by 3.64 points. These single-seed results identify a trade-off between the two evaluated behaviors and quantify the cost of generating student training contexts.
+\end{abstract}
+\keywords{knowledge distillation, instruction following, on-policy training, multiple-choice evaluation}
+\maketitle
+\hypersetup{pdfauthor={Xuan Qiu, Junfeng Wang, and Hongyang LEI},
+ pdfsubject={Long-completion Qwen3 distillation and three controlled follow-up experiments}}
+
+\section{Introduction}
+
+Qwen3-4B correctly answered 347 of our 400 ARC science questions. Qwen3-0.6B answered 188. On the same 541 instruction-following prompts, the larger model passed all constraints 441 times and the smaller model did so 317 times. The teacher therefore has a substantial performance advantage, yet the smaller model already follows many instructions. An improvement in distillation must therefore be judged against a capable starting model.
+
+We study two choices in transferring this capability. The first concerns the prediction target. A student can predict the token sampled by the teacher or learn its distribution over the vocabulary~\cite{hinton,kim}. The second concerns the prefix on which that prediction is made. A teacher-generated answer supplies prefixes that can be stored and reused. A student-generated answer exposes the teacher to prefixes the student actually visits, including mistakes the teacher might rarely make. Generalized knowledge distillation allows both sources in a single training procedure~\cite{gkd}. Generating long student answers changes the cost and the number of supervised tokens as well as the prefix distribution.
+
+We ask whether soft targets improve on hard targets on identical teacher answers, whether student-generated contexts improve on fixed contexts, and whether mixing the two improves on either endpoint. Three follow-ups test how scores change when we move multiple-choice answers between positions, vary the learning rate and update count, or change how much long answers contribute to an update. Rotations hold model weights fixed. The learning-rate runs hold teacher data fixed. The weighting experiment holds the student-generated token sequences fixed.
+
+\begin{table*}[t]
+\caption{Primary study. Accuracy is in percent. The IFEval cap column counts responses reaching 16,384 tokens among 541 prompts. Training GPU-hours count allocated devices during the training loop, including student generation. Shared teacher-data generation used another 12.87 GPU-hours.}
+\label{tab:main}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Strict IFEval} & \multicolumn{1}{c}{ARC} & IFEval & Validation & Training & Training\\
+Model or method & Prompt & Instruction & accuracy & capped & CE & tokens (M) & GPU-hours\\
+\midrule
+Teacher (4B) & 81.52 & 86.81 & 86.75 & 9 & --- & --- & ---\\
+Original student (0.6B) & 58.60 & 68.35 & 47.00 & 23 & 0.9866 & --- & ---\\
+\midrule
+Hard-label SFT & 48.24 & 58.15 & 37.75 & 128 & 0.8972 & 4.728 & 0.46\\
+Off-policy KL & 47.13 & 57.43 & 36.75 & 121 & 0.8965 & 4.728 & 1.54\\
+Hybrid KL & 49.35 & 59.71 & 37.50 & 87 & 0.9066 & 6.333 & 37.10\\
+On-policy KL & 49.17 & 59.59 & 34.75 & 72 & 0.9294 & 7.249 & 58.06\\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\section{Experimental design}
+
+\subsection{Models, prompts, and objectives}
+The frozen teacher was Qwen3-4B. Every trainable arm started from the same instruction-tuned Qwen3-0.6B checkpoint~\cite{qwen}, used the non-thinking chat template, and updated all 596 million student parameters. We sampled unique first user turns from the training split of filtered UltraChat 200k~\cite{ultrachat,filtered}. A seeded permutation supplied 5,000 training and 200 disjoint validation prompts that fit within 512 templated input tokens. We excluded exact normalized matches to evaluation questions. One teacher answer per prompt was sampled at temperature 0.7 with top-$p=0.8$ and top-$k=20$. SFT and off-policy KL used identical teacher answers, and hybrid KL drew its teacher-generated answers from that same collection. Student rollouts used the same sampling settings.
+
+Let $x_i$ be a prompt, $y_i$ a sampled answer of observed length $L_i$, and $h_{it}=(x_i,y_{i,<t})$ its causal prefix. Let $q_T$ and $p_\theta$ denote teacher and student next-token probabilities. Hard-label supervised fine-tuning (SFT) uses the teacher's answers and minimizes $-\log p_\theta(y_{it}\mid h_{it})$. The three soft-target arms use the exact full-vocabulary forward KL at temperature one,
+\begin{equation}
+  d_{it}=\KL\!\left(q_T(\cdot\mid h_{it})\,\|\,p_\theta(\cdot\mid h_{it})\right).
+\end{equation}
+Off-policy KL uses the same stored teacher answers as SFT. On-policy KL samples answers from the current student before each update. Hybrid KL chooses the student as the answer source with probability 0.5 per logical batch and otherwise uses the stored teacher answers. The teacher scores every prefix in all three KL arms. Sampled tokens are treated as fixed when differentiating the loss.
+
+\subsection{Training budget and response length}
+Every condition saw the same prompt order once, with 32 prompts per full update and 157 updates in total. AdamW used a peak learning rate of $10^{-5}$, weight decay 0.01, five percent warmup, cosine decay, and gradient clipping at norm one. We used FP32 master parameters and optimizer states, BF16 autocast, and gradient checkpointing. Prompt and padding tokens were excluded from the loss. The loss for an update was the sum over supervised response tokens divided by their count. Sorting examples by length within an update bounded padding memory while preserving each example's full context.
+
+Training generation and greedy IFEval decoding both stopped at the first end-of-sequence token (EOS) or at 16,384 new tokens. A genuine EOS was supervised. A capped answer retained all observed tokens without an added terminator. In the fixed corpus, 1,886 of 5,000 teacher answers continued beyond token 1,024. Those continuations supplied 1,101,675 tokens, or 23.3\% of all fixed training tokens.
+
+\subsection{Evaluation and uncertainty}
+IFEval~\cite{ifeval} supplied 541 prompts with 834 verifiable instructions. Strict prompt accuracy requires all instructions on a prompt to pass. Strict instruction accuracy pools individual checks across prompts. We used greedy responses and the strict scorer from \texttt{lm-evaluation-harness} version 0.4.9.2. Validation cross-entropy (CE), in nats per token, measures prediction of the teacher's 200 held-out answers.
+
+For ARC-Challenge~\cite{arc}, we sampled 400 fixed test questions and used a zero-shot chat prompt requesting an answer letter. The selected option was the one with highest next-token letter likelihood. This scoring rule defines the ARC results throughout. We report percentage-point (pp) differences and paired percentile intervals from 10,000 bootstrap draws. IFEval draws resample whole prompts to preserve dependence among instructions, recomputing the pooled instruction accuracy each time. ARC draws resample questions, retaining all rotations of a question together. These are unadjusted 95\% intervals over evaluation items. Each training condition used one seed.
+
+\section{Primary results}
+
+\begin{table*}[t]
+\caption{Paired accuracy differences in percentage points, with 95\% bootstrap intervals. Each row subtracts the second model from the first. The upper panel compares trained models with initialization. The lower panel gives the four planned comparisons among training methods. ARC uses the original option order.}
+\label{tab:paired}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Comparison & Strict IFEval prompt & Strict IFEval instruction & ARC accuracy\\
+\midrule
+SFT minus original student & $-10.35$ $[-14.42,-6.28]$ & $-10.19$ $[-13.53,-6.82]$ & $-9.25$ $[-13.25,-5.50]$\\
+Off-policy KL minus original student & $-11.46$ $[-15.34,-7.76]$ & $-10.91$ $[-14.18,-7.74]$ & $-10.25$ $[-14.25,-6.25]$\\
+Hybrid KL minus original student & $-9.24$ $[-13.12,-5.55]$ & $-8.63$ $[-11.97,-5.35]$ & $-9.50$ $[-13.50,-5.50]$\\
+On-policy KL minus original student & $-9.43$ $[-13.49,-5.36]$ & $-8.75$ $[-12.00,-5.56]$ & $-12.25$ $[-16.75,-7.75]$\\
+\midrule
+Off-policy KL minus SFT & $-1.11$ $[-3.88,1.66]$ & $-0.72$ $[-2.99,1.58]$ & $-1.00$ $[-3.00,1.00]$\\
+On-policy KL minus off-policy KL & $+2.03$ $[-1.29,5.18]$ & $+2.16$ $[-0.72,4.98]$ & $-2.00$ $[-4.25,0.00]$\\
+Hybrid KL minus off-policy KL & $+2.22$ $[-1.11,5.36]$ & $+2.28$ $[-0.36,4.87]$ & $+0.75$ $[-1.25,3.00]$\\
+Hybrid KL minus on-policy KL & $+0.18$ $[-2.77,3.14]$ & $+0.12$ $[-2.44,2.70]$ & $+2.75$ $[0.00,5.50]$\\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\paragraph{Teacher fit improved in every arm.}
+All four trained students assigned higher likelihood to held-out teacher tokens than the original student did (Table~\ref{tab:main}). Off-policy KL achieved the lowest validation CE, 0.8965 compared with 0.9866 initially. It also had the lowest strict instruction accuracy of the four trained students. All twelve paired intervals for changes from initialization lay below zero (Table~\ref{tab:paired}). Even hybrid KL, the best trained model on strict instruction accuracy, lost 8.63 points against initialization (95\% CI $[-11.97,-5.35]$). Thus validation CE and benchmark performance gave different answers about whether an update helped.
+
+\paragraph{Hard labels, soft labels, and prefix choice.}
+First, changing only the targets on 4,728,146 fixed response tokens gave off-policy KL a $-0.72$ pp difference from SFT on strict instruction accuracy (CI $[-2.99,1.58]$) and $-1.00$ pp on ARC ($[-3.00,1.00]$). Second, moving from fully off-policy to fully on-policy KL gave $+2.16$ pp on strict instruction accuracy ($[-0.72,4.98]$) and $-2.00$ pp on ARC ($[-4.25,0.00]$). Third, hybrid KL gained 2.28 pp on strict instruction accuracy over off-policy KL ($[-0.36,4.87]$). It passed only one more individual instruction than on-policy KL, a 0.12-point difference ($[-2.44,2.70]$). Across all four planned method contrasts and all three metrics, every interval included zero. The data resolve the declines relative to initialization more clearly than they resolve the ranking among training methods.
+
+Training loss also depended on the source of the prefixes. Comparing the first and last 20 updates, mean SFT cross-entropy fell from 0.936 to 0.905 and fixed-context KL fell from 0.660 to 0.618. Mean hybrid KL rose from 0.442 to 0.518, and on-policy KL rose from 0.380 to 0.401. As the student changes, so does the distribution of prefixes on which its training loss is measured. The common validation set in Table~\ref{tab:main} provides a consistent comparison.
+
+\paragraph{The cost of student-generated prefixes.}
+The hybrid used student answers for 2,568 prompts (51.4\%) and obtained 64.2\% of its supervised tokens from them. The fully on-policy student generated 7,248,807 response tokens, 53.3\% more than the fixed teacher corpus. Student generation occupied 94.5\% of hybrid training time and 96.1\% of on-policy training time. The on-policy run used 58.06 training GPU-hours against 1.54 for off-policy KL. It passed eleven more IFEval prompts and answered eight fewer ARC questions correctly. Neither difference establishes a reliable advantage at this budget.
+
+\paragraph{Some errors arose well before the ceiling.}
+Only ten fixed training answers reached the cap (0.20\%). In on-policy training, 156 of 5,000 answers reached it (3.12\%) and supplied 35.3\% of all response tokens. In 137 of those 156, the final 512 tokens repeated exactly with a period of at most 128 tokens. The trained models also reached the IFEval ceiling more often than the starting model. Nevertheless, on the 351 prompts where \emph{all five student checkpoints} finished naturally, the original student passed 214 and the trained models passed 187--196. This subset is selected by model behavior, so the comparison is descriptive.
+
+A four-section poem task illustrates two distinct failure modes (IFEval item 1127). The original student passed the section-format and final-phrase checks in 157 tokens. SFT and off-policy KL both ran to 16,384 and failed both checks. Hybrid and on-policy KL finished in 298 and 195 tokens and included the requested ending, yet both failed the section-format check. Conversely, on a request for at least 600 words (item 1258), the original student failed the length check and the on-policy student passed in 888 tokens. A longer response could help or hurt depending on the constraint being scored.
+
+\section{Diagnostic experiments}
+
+\subsection{How much does ARC depend on answer order?}
+In the original order, A was correct on 82 of 400 questions. The original student chose A on 200, and the on-policy student chose A on 295. Prior work documents multiple-choice order effects in language models~\cite{order}. To measure their size here, we rotated the choices cyclically, carrying the answer key with its content. Each choice occupied every position once. This yielded 1,599 orderings per model. Unrotated predictions exactly reproduced the archived predictions for all six models. We averaged correctness within each question and then across questions so that each question retained equal weight.
+
+\begin{table}[t]
+\caption{ARC under cyclic rotations. Accuracy and A-selection rates average over positions within each question. Consistency is the percentage of questions for which the model chose the same answer content at every position. All entries are percentages.}
+\label{tab:rotation}
+\centering
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Model or method & Accuracy & Consistency & Chose A\\
+\midrule
+Teacher & 85.62 & 80.25 & 27.53\\
+Original student & 48.88 & 22.00 & 49.13\\
+Hard-label SFT & 42.42 & 11.50 & 64.70\\
+Off-policy KL & 40.90 & 9.75 & 69.56\\
+Hybrid KL & 42.48 & 11.75 & 65.95\\
+On-policy KL & 39.53 & 10.25 & 72.62\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The teacher selected the same answer content across positions on 80.25\% of questions. The original student did so on 22.00\%, and the four trained students on 9.75--11.75\% (Table~\ref{tab:rotation}). Position averaging left the on-policy student 9.35 pp behind the original student (CI $[-11.65,-7.17]$). The estimated reduction from its original 12.25-point deficit was 2.90 pp ($[-0.71,6.52]$). The intervals for this change included zero for all four trained students. Thus choice position affected individual predictions substantially, while every trained model still scored below initialization after balancing positions.
+
+\subsection{Can fewer or smaller updates preserve accuracy?}
+We reran off-policy KL at peak learning rates $10^{-5}$ and $3\times10^{-6}$ from identical weights, with the same teacher answers, example order, and cosine schedules spanning 157 updates. We saved checkpoints at updates 32, 80, and 157. The rerun at the original rate achieved final validation CE of 0.89644, close to the archived 0.89654, although their weight files had different hashes. We used the rerun as the matched reference for this experiment.
+
+Before training we split IFEval by a fixed hash of the prompt ID. The 64 screening prompts contained 92 instructions. We ranked checkpoints by strict instruction accuracy, breaking ties by fewer capped answers, earlier step, and lower rate. The remaining 477 prompts (742 instructions) were reserved for confirmation, with identical evaluation batches across models. The primary study had evaluated these prompts in different batches. When decoded again on the two partitions, the original student passed 566 of 834 checks in total, versus 570 in the primary evaluation. All follow-up comparisons use baselines decoded in the same batches. ARC scores played no role in checkpoint selection.
+
+\begin{table}[t]
+\caption{Off-policy learning-rate experiment. IFEval reports strict instruction accuracy on the 64 screening prompts. ARC averages choice rotations on 400 questions. CE uses the 200 fixed validation answers. The selected setting is bold.}
+\label{tab:dose}
+\centering
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Peak rate & Step & CE & IFEval (\%) & ARC (\%)\\
+\midrule
+Original & 0 & 0.9866 & 76.09 & 48.88\\
+\midrule
+$10^{-5}$ & 32 & 0.9277 & 67.39 & 38.03\\
+ & 80 & 0.9056 & 61.96 & 39.90\\
+ & 157 & 0.8964 & 68.48 & 40.78\\
+\midrule
+$\mathbf{3\times 10^{-6}}$ & \textbf{32} & \textbf{0.9388} & \textbf{72.83} & \textbf{42.48}\\
+ & 80 & 0.9236 & 67.39 & 45.85\\
+ & 157 & 0.9194 & 65.22 & 45.90\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+At each matched update the lower rate produced a smaller improvement in teacher CE and higher rotation-averaged ARC (Table~\ref{tab:dose}). Its ARC advantages at steps 32, 80, and 157 were 4.45, 5.95, and 5.13 pp, respectively. All three paired intervals excluded zero. Strict instruction accuracy on the screen fluctuated at both rates. The winning checkpoint used $3\times10^{-6}$ for 32 updates and scored 72.83\%, versus 76.09\% at initialization.
+
+On confirmation, the selected checkpoint passed 440 of 742 instructions (59.30\%), the full-rate reference passed 420 (56.60\%), and the original student passed 496 (66.85\%). Selection gained an estimated 2.70 pp over the reference (CI $[-0.28,5.80]$), while the deficit to the original student was 7.55 pp ($[-10.93,-4.19]$ for selected minus original). Capped responses fell from 110 to 88 versus the reference, a change of $-4.61$ pp ($[-8.18,-1.05]$). The benchmark deficit was already evident at the earliest measured checkpoint. The confirmation comparison changed both rate and duration.
+
+\begin{table}[t]
+\caption{Confirmation on 477 IFEval prompts. The strict scores count successful responses and instruction checks. The final columns give the number of capped responses and the median response length in tokens.}
+\label{tab:confirm}
+\centering
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Strict successes} & & Median\\
+Checkpoint & /477 & /742 & Capped & tokens\\
+\midrule
+Original student & 269 & 496 & 18 & 92\\
+Full rate, step 157 & 216 & 420 & 110 & 244\\
+Lower rate, step 32 & 224 & 440 & 88 & 189\\
+Replay, per token & 207 & 411 & 58 & 283\\
+Replay, per answer & 188 & 384 & 54 & 227\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{What happens if each training answer counts equally?}
+We replayed the first 32 updates of the on-policy run from the original initialization. Both arms saw the same 1,024 stored student answers, teacher distributions, batch boundaries, and learning-rate schedule. Together the answers contained 1,976,644 tokens. The 63 capped answers supplied 1,032,192 tokens (52.22\%). For a batch of $B$ answers, we compared
+\begin{align}
+  \mathcal{L}_{\mathrm{token}} &=
+    \frac{\sum_{i=1}^{B}\sum_{t=1}^{L_i}d_{it}}{\sum_{i=1}^{B}L_i},
+  &
+  \mathcal{L}_{\mathrm{answer}} &=
+    \frac{1}{B}\sum_{i=1}^{B}\frac{1}{L_i}\sum_{t=1}^{L_i}d_{it}.
+  \label{eq:weights}
+\end{align}
+Both objectives retained every token. To measure their influence on training, we computed the capped answers\textquoteright{} share of each update\textquoteright{}s objective and averaged those shares over the 32 updates. Their share fell from 31.60\% under token weighting to 6.15\% under answer weighting. These percentages describe the coefficients applied to the token losses. The gradient contribution also depends on the losses' derivatives.
+
+Giving answers equal weight raised rotation-averaged ARC from 33.84\% to 40.03\% and original-order ARC from 29.75\% to 36.75\%. On the 477 confirmation prompts it reduced strict instruction accuracy from 55.39\% to 51.75\% and whole-prompt accuracy from 43.40\% to 39.41\%. The paired differences were $+6.19$ pp on rotated ARC (CI $[4.56,7.81]$) and $-3.64$ pp on strict instruction accuracy ($[-6.65,-0.69]$). Figure~\ref{fig:effects} shows how the two accuracy measures moved in opposite directions on identical replay data. The number of capped IFEval responses changed from 58 to 54 (cap-rate difference $-0.84$ pp, CI $[-3.77,2.10]$). Validation CE was 0.9599 with per-token weighting and 0.9616 with per-answer weighting.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+ width=0.93\columnwidth,height=4.6cm,
+ xmin=-8,xmax=9,ymin=0.65,ymax=2.43,
+ xtick={-8,-4,0,4,8},ytick={1,2},
+ yticklabels={Replay,Rate and steps},
+ tick label style={font=\small},xlabel style={font=\small},
+ xlabel={Accuracy change (percentage points)},
+ axis x line*=bottom,ytick style={draw=none},
+ yticklabel style={align=right},axis y line*=left,
+ axis line style={draw=black!50},tick align=outside,
+ legend style={font=\small,at={(0.49,1.03)},anchor=south,
+ draw=none,inner sep=0pt},legend columns=2,
+ legend cell align=left]
+\draw[black!50,densely dashed] (axis cs:0,0.65)--(axis cs:0,2.43);
+\addplot+[only marks,mark=*,mark size=2.4pt,color=inkblue,mark options={fill=inkblue,draw=inkblue},solid,thick,
+ error bars/.cd,x dir=both,x explicit,error bar style={thick,inkblue}]
+ coordinates {(2.70,2.14) += (3.10,0) -= (2.98,0)
+              (-3.64,1.14) += (2.95,0) -= (3.01,0)};
+\addlegendentry{Strict IFEval}
+\addplot+[only marks,mark=diamond*,mark size=3.2pt,color=rust,mark options={fill=rust,draw=rust},solid,thick,
+ error bars/.cd,x dir=both,x explicit,error bar style={thick,rust}]
+ coordinates {(1.70,1.86) += (1.36,0) -= (1.36,0)
+              (6.19,0.86) += (1.62,0) -= (1.63,0)};
+\addlegendentry{Rotated ARC}
+\end{axis}
+\end{tikzpicture}
+\caption{Paired accuracy differences and 95\% intervals on 477 IFEval prompts (strict instruction accuracy) and 400 ARC questions. Top compares the selected checkpoint with the full-rate, step-157 reference. Bottom compares equal weight per answer with equal weight per token on the same replay.}
+\Description{The selected checkpoint gains 2.70 points on IFEval and 1.70 on ARC. Equal answer weighting loses 3.64 points on IFEval and gains 6.19 on ARC. The IFEval interval for the selected checkpoint crosses zero.}
+\label{fig:effects}
+\end{figure}
+
+Table~\ref{tab:confirm} shows that both replay models generated longer median responses than the original student. Equal answer weighting shortened the median replay response by 56 tokens while reducing the number of instructions passed. Response length alone therefore gave a poor indication of compliance in this comparison.
+
+\section{Discussion and limitations}
+
+The teacher had a substantial benchmark advantage, and every method made its held-out responses more predictable to the student. All four methods nevertheless reduced instruction following and ARC accuracy. The decline occurred even under hard-label SFT on fixed teacher answers, so generating long student rollouts was unnecessary for it to occur. UltraChat training rewards predicting continuations of broad conversational prompts. IFEval rewards satisfying every specified constraint, and the ARC scorer rewards assigning the highest probability to the correct answer letter. These three objectives can respond differently to the same update.
+
+The replay provides the clearest test of the role of length. Under token weighting, a few long answers received a large share of the training objective. Reducing that share by equalizing answer weights improved ARC and cost 27 correct instruction checks on confirmation. This result identifies a trade-off for the recorded trajectories. It leaves open how either objective would change answers sampled by a continually updated student. Likewise, ARC rotation controls the location of the correct answer, but the scorer still measures a letter preference as well as knowledge of the answer content. A comparison using option-text likelihoods could test how far the result extends across scoring rules.
+
+Each condition used one training seed, one model pair, and one prompt sample. The paired intervals measure evaluation-item uncertainty conditional on those checkpoints. The prompt-length filter narrows the training distribution, and exact-match exclusion cannot detect paraphrased benchmark items. The primary comparison holds prompt order and update count fixed while allowing response tokens and compute to vary. The learning-rate screen sampled only three updates and two rates. Independent training seeds and an unseen instruction set would test the repeatability of the measured deficits. A fresh on-policy run with answer weighting would test whether the replay trade-off persists once trajectories change.
+
+All runs used the same response ceiling. The cap counts in Table~\ref{tab:main} show how often a model used the full allowance. They leave open whether further decoding would eventually satisfy a failed constraint or extend a repetitive answer. The evaluation also leaves open how a human reader would judge the quality of an unconstrained conversation.
+
+\balance
+\paragraph{Reproducibility and compute.}
+All runs used seed 20261117 and at most four 24\,GB RTX 3090 GPUs. The primary training and evaluation phase used 145.25 allocated GPU-hours over 44.52 elapsed hours, excluding pilots and the shared teacher-data generation. The follow-ups used 51.78 allocated GPU-hours over 13.64 hours. The \href{https://github.com/MaxXuanQIU/LLM-distillation/tree/775fb9e}{study archive at revision \texttt{775fb9e}} includes protocols, data and checkpoint hashes, per-question rotations, the fixed screening split, and the paired estimates. The primary and follow-up runs used code revisions \texttt{2160b8f} and \texttt{e13b06e}, respectively.
+
+\section{Conclusion}
+On 5,000 prompts with a 16,384-token ceiling, none of the four distillation methods preserved the starting student's performance on either benchmark. More expensive student-generated contexts produced no clear advantage over fixed teacher answers. A smaller learning rate preserved more rotation-averaged ARC accuracy. Giving each replayed answer equal weight moved ARC and instruction following in opposite directions. In this setting, held-out teacher loss alone would have selected a model that followed fewer instructions.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}
