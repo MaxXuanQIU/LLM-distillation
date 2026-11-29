@@ -2,7 +2,7 @@
 
 The [ACM-format research report](paper/report.pdf) covers the primary study and all three follow-up experiments. Its [LaTeX source](paper/report.tex) and [bibliography](paper/references.bib) are available alongside the PDF.
 
-The [ten-minute presentation](presentation/qwen-distillation-talk.pptx) includes timed presenter notes. The [slide PDF](presentation/qwen-distillation-talk.pdf) and [printable speaker script](presentation/speaker-script.pdf) accompany the deck.
+The [14-minute presentation](presentation/qwen-distillation-talk.pptx) follows a poem request from the chat window to the experiment, introducing language models and distillation along the way. It includes timed speaker notes, with a [slide PDF](presentation/qwen-distillation-talk.pdf) and a [printable speaker script](presentation/speaker-script.pdf).
 
 This study compares the original Qwen3-0.6B student, hard-label SFT and three full-vocabulary forward-KL conditions. The frozen teacher is Qwen3-4B. The training and IFEval completion ceiling is 16,384 tokens. EOS ends each individual response. The shared training set has 5,000 prompts, and validation uses 200 separate prompts.
 
