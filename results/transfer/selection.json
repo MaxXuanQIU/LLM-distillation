@@ -1,0 +1,338 @@
+{
+  "target": 0.0,
+  "selected": {
+    "anchor": {
+      "arm": "anchor0.25",
+      "step": 80,
+      "acquisition": 0.0,
+      "checklist_loss": 0.140625,
+      "distance": 0.0,
+      "within_two_points": true
+    },
+    "update": {
+      "arm": "low",
+      "step": 32,
+      "acquisition": 0.0,
+      "checklist_loss": 0.057291666666666664,
+      "distance": 0.0,
+      "within_two_points": true
+    }
+  },
+  "content_target": 0.2760416666666667,
+  "content_selected": {
+    "anchor": {
+      "arm": "anchor0.25",
+      "step": 157,
+      "acquisition": 0.2708333333333333,
+      "checklist_loss": 0.140625,
+      "distance": 0.00520833333333337,
+      "within_two_points": true
+    },
+    "update": {
+      "arm": "low",
+      "step": 157,
+      "acquisition": 0.265625,
+      "checklist_loss": 0.0625,
+      "distance": 0.010416666666666685,
+      "within_two_points": true
+    }
+  },
+  "coverage_deltas": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "length_deltas": {
+    "0": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "75": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "candidates": {
+    "strict": {
+      "anchor": [
+        {
+          "arm": "anchor0.25",
+          "step": 80,
+          "acquisition": 0.0,
+          "checklist_loss": 0.140625,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "anchor1.0",
+          "step": 80,
+          "acquisition": 0.0,
+          "checklist_loss": 0.140625,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "anchor0.25",
+          "step": 157,
+          "acquisition": 0.0,
+          "checklist_loss": 0.140625,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "anchor1.0",
+          "step": 157,
+          "acquisition": 0.0,
+          "checklist_loss": 0.15104166666666666,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "anchor1.0",
+          "step": 32,
+          "acquisition": 0.0,
+          "checklist_loss": 0.19791666666666666,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "anchor0.25",
+          "step": 32,
+          "acquisition": 0.0,
+          "checklist_loss": 0.22395833333333334,
+          "distance": 0.0,
+          "within_two_points": true
+        }
+      ],
+      "update": [
+        {
+          "arm": "low",
+          "step": 32,
+          "acquisition": 0.0,
+          "checklist_loss": 0.057291666666666664,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "low",
+          "step": 157,
+          "acquisition": 0.0,
+          "checklist_loss": 0.0625,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "low",
+          "step": 80,
+          "acquisition": 0.0,
+          "checklist_loss": 0.08333333333333333,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "kl",
+          "step": 80,
+          "acquisition": 0.0,
+          "checklist_loss": 0.16145833333333334,
+          "distance": 0.0,
+          "within_two_points": true
+        },
+        {
+          "arm": "kl",
+          "step": 32,
+          "acquisition": 0.0,
+          "checklist_loss": 0.265625,
+          "distance": 0.0,
+          "within_two_points": true
+        }
+      ]
+    },
+    "final_value": {
+      "anchor": [
+        {
+          "arm": "anchor0.25",
+          "step": 157,
+          "acquisition": 0.2708333333333333,
+          "checklist_loss": 0.140625,
+          "distance": 0.00520833333333337,
+          "within_two_points": true
+        },
+        {
+          "arm": "anchor1.0",
+          "step": 80,
+          "acquisition": 0.2552083333333333,
+          "checklist_loss": 0.140625,
+          "distance": 0.02083333333333337,
+          "within_two_points": false
+        },
+        {
+          "arm": "anchor1.0",
+          "step": 157,
+          "acquisition": 0.2552083333333333,
+          "checklist_loss": 0.15104166666666666,
+          "distance": 0.02083333333333337,
+          "within_two_points": false
+        },
+        {
+          "arm": "anchor0.25",
+          "step": 80,
+          "acquisition": 0.23958333333333334,
+          "checklist_loss": 0.140625,
+          "distance": 0.03645833333333334,
+          "within_two_points": false
+        },
+        {
+          "arm": "anchor0.25",
+          "step": 32,
+          "acquisition": 0.23958333333333334,
+          "checklist_loss": 0.22395833333333334,
+          "distance": 0.03645833333333334,
+          "within_two_points": false
+        },
+        {
+          "arm": "anchor1.0",
+          "step": 32,
+          "acquisition": 0.21875,
+          "checklist_loss": 0.19791666666666666,
+          "distance": 0.057291666666666685,
+          "within_two_points": false
+        }
+      ],
+      "update": [
+        {
+          "arm": "low",
+          "step": 157,
+          "acquisition": 0.265625,
+          "checklist_loss": 0.0625,
+          "distance": 0.010416666666666685,
+          "within_two_points": true
+        },
+        {
+          "arm": "low",
+          "step": 80,
+          "acquisition": 0.2604166666666667,
+          "checklist_loss": 0.08333333333333333,
+          "distance": 0.015625,
+          "within_two_points": true
+        },
+        {
+          "arm": "kl",
+          "step": 80,
+          "acquisition": 0.22395833333333334,
+          "checklist_loss": 0.16145833333333334,
+          "distance": 0.05208333333333334,
+          "within_two_points": false
+        },
+        {
+          "arm": "kl",
+          "step": 32,
+          "acquisition": 0.22395833333333334,
+          "checklist_loss": 0.265625,
+          "distance": 0.05208333333333334,
+          "within_two_points": false
+        },
+        {
+          "arm": "low",
+          "step": 32,
+          "acquisition": 0.20833333333333334,
+          "checklist_loss": 0.057291666666666664,
+          "distance": 0.06770833333333334,
+          "within_two_points": false
+        }
+      ]
+    }
+  },
+  "extend_seeds": true,
+  "length_cells": [],
+  "provenance": {
+    "frozen_at_utc": "2026-12-09T04:16:50.463920+00:00",
+    "code_revision": "archived-revision-04",
+    "development_sha256": {
+      "measures/dev/E0.json": "50058b821ea943c330fa7ecb1d66e6c8f8502c2d17851f73bf41b18d354d60fe",
+      "measures/dev/q3-0-1024-20261117-kl-157.json": "28e5faa70f3f49b3a5893852c8214d67986198cc2e66e66465ab207e39a1e216",
+      "measures/dev/q3-0-1024-20261118-kl-157.json": "b705ee4cf53d01ccb4f66250defbb6d62764e8b0f4b366e249d7b1fb1f5dbf94",
+      "measures/dev/q3-0-1024-20261119-kl-157.json": "4c67ff586dbb97e4809b526eabad24915b8c223e98f2c7aefd0ca75fef2e4287",
+      "measures/dev/q3-0-16384-20261117-kl-157.json": "c514c4fb2373f006637fc9625c595cb91447aae6717a2bb7f4dc6ffc04a1646e",
+      "measures/dev/q3-0-16384-20261118-kl-157.json": "9327010132bcf079e0e52a0861c273ab67a8636a690a204b25f9d5cf0fcd9310",
+      "measures/dev/q3-0-16384-20261119-kl-157.json": "43ea0fd9fd4aa61d429e18720e6bbb185afa17fe2cf6e3da81eefa4f62e3ac41",
+      "measures/dev/q3-75-1024-20261117-kl-157.json": "9237571f2f7edcbd320082107ae1fee64436e6065dc828e637e58d44150d1da3",
+      "measures/dev/q3-75-1024-20261118-kl-157.json": "6aec2f0686c5f6d67d7b366b44d4b2d38459045f6b2fd50f852a6bb7be65f900",
+      "measures/dev/q3-75-1024-20261119-kl-157.json": "a4ea4c54815cf434dd8e045a1007687617d360d5c44986c626e41c8a12e04350",
+      "measures/dev/q3-75-16384-20261117-anchor0.25-157.json": "4ee32454c6ce880ec296556a997290916e51e2f27655b1139ae4cab09b266699",
+      "measures/dev/q3-75-16384-20261117-anchor0.25-32.json": "073c3e1b7f7e291ae11cc0e7764d588b93cccf43962593e747c663b415d01f30",
+      "measures/dev/q3-75-16384-20261117-anchor0.25-80.json": "afd04e38fb14622d4276aee86daf3229883e3165cffbf9fc8619967cf4db8f3b",
+      "measures/dev/q3-75-16384-20261117-anchor1.0-157.json": "163027311eb60a79f6db1112034db53af433a335d276f7ffb2830a11eb083231",
+      "measures/dev/q3-75-16384-20261117-anchor1.0-32.json": "e876d5ba155b4a65a3c2b666707642a44c6f28ec208dc6b610c22dc31f2c5836",
+      "measures/dev/q3-75-16384-20261117-anchor1.0-80.json": "b7c62f7a15212fa537bcfdf3cbf041379aa177d04156452dac46f4d2af6834a1",
+      "measures/dev/q3-75-16384-20261117-kl-157.json": "ab8db2d3096f9508940de50f31b69d9097bf1f6b430182a3a05b2d4b6f32bed0",
+      "measures/dev/q3-75-16384-20261117-kl-32.json": "504a3e776f3f082f94384f88e9661f88edd6a495241e431cb533183327a2957e",
+      "measures/dev/q3-75-16384-20261117-kl-80.json": "6ad2a5a039d8316a516ecc6fc052af1555691c6da18688de23aa528c785ee718",
+      "measures/dev/q3-75-16384-20261117-low-157.json": "59e70bdd7518dfc3c3458b027698f5cdcfea2ab09a365cb220d2993186a331c3",
+      "measures/dev/q3-75-16384-20261117-low-32.json": "8a2d415971157792b9eb733dd0595e06c0040ddb6149b36d224090999f0d7d87",
+      "measures/dev/q3-75-16384-20261117-low-80.json": "05434e490c03adf3578c0dfeea1c5d3f107a3c2fafe57dcc3145c9e2fa0870c9",
+      "measures/dev/q3-75-16384-20261118-anchor0.25-157.json": "0d584c8a398b85a2fe33f02fbf87e5d78e3dc2a990b42f4b329fadabe122d570",
+      "measures/dev/q3-75-16384-20261118-anchor0.25-32.json": "df7b4cf9ff08f2695d0c2e9f5b0ec6b587dd889293204a9c7c49d0d1e32e4941",
+      "measures/dev/q3-75-16384-20261118-anchor0.25-80.json": "1ac18edf58d50d4ce0023da3963f548d48a2f7d73c59768289d44d966587cb50",
+      "measures/dev/q3-75-16384-20261118-anchor1.0-157.json": "ae97d105d30a7d2ed7fe0f50c4fb1b35e8ea69927e4088d3539918f6167f599a",
+      "measures/dev/q3-75-16384-20261118-anchor1.0-32.json": "bee9f8f4fccfab5049c481ece0c426d6cd4d9a6d56695e5d634852d3ba053750",
+      "measures/dev/q3-75-16384-20261118-anchor1.0-80.json": "34c786e95f9088432e9f37f203758e842b0082d8a40fc5684632ae387bf0176d",
+      "measures/dev/q3-75-16384-20261118-kl-157.json": "5d3ad08bfbf5401b313dc67c74dc94d9151556783434b708a0d4030a43ee1f51",
+      "measures/dev/q3-75-16384-20261118-kl-32.json": "55ffb1a2f4d357e0d4bc803729109d84e9c35a9808416fe576bc93a447a0a83e",
+      "measures/dev/q3-75-16384-20261118-kl-80.json": "c045a15f10ce63fc477ad1f260a7bdb58260885b116d616dedd29e25406c0d05",
+      "measures/dev/q3-75-16384-20261118-low-157.json": "c5d4995d195b0ab3f64cbc21081b2cb428990a76c678f34063f7fac5d231d2a9",
+      "measures/dev/q3-75-16384-20261118-low-32.json": "9259c08e59dbe242b854d958c9ab758cf4de51e5cd7fdce38b5e0fe4dd830b68",
+      "measures/dev/q3-75-16384-20261118-low-80.json": "55997c8021713fe70415d660cc9c301d413d3dc9eca9616e039826e0308155e3",
+      "measures/dev/q3-75-16384-20261119-anchor0.25-157.json": "5ab25e1bbf25bdae86782d00119294f4866b6508e052969edc3bdfcb4facf28c",
+      "measures/dev/q3-75-16384-20261119-anchor0.25-32.json": "f56fa8879dbf2d6d7007cd5ef57e93a4c2fd9bf51213cab989342f27ec266488",
+      "measures/dev/q3-75-16384-20261119-anchor0.25-80.json": "a5c9c79c9e6310bdf4b880b9f1491a3984df5600ec82866b4540ec4baca85269",
+      "measures/dev/q3-75-16384-20261119-anchor1.0-157.json": "4be1d406cc4241cab5936413763fcaf29f58e64f466f51d74e8bbc553b712aa4",
+      "measures/dev/q3-75-16384-20261119-anchor1.0-32.json": "a7905bf18113629aafdc8382e050f10b1ef233d0ff2dce1af03ebf291090efc6",
+      "measures/dev/q3-75-16384-20261119-anchor1.0-80.json": "0c739940010882476ff73e8d4e2c568151ce0e496d3288c060b9654b1e1c44e3",
+      "measures/dev/q3-75-16384-20261119-kl-157.json": "6d5a22d1d55dea2f85488be890a4ac117dfba68d0fa524a6410398dfb9bd573a",
+      "measures/dev/q3-75-16384-20261119-kl-32.json": "086d69e07d42242c91221dd1425cda4d9bfb0f5dc75cb593bd55ad0e9f984ca2",
+      "measures/dev/q3-75-16384-20261119-kl-80.json": "5c87ebb3ad1abd7fca25d4b049419a6a17ad4afc25e89ea058e1dea591d33751",
+      "measures/dev/q3-75-16384-20261119-low-157.json": "94d8c140f32f721119042c9fff7041f31a0709af3a1c1d4357bea0f63413e927",
+      "measures/dev/q3-75-16384-20261119-low-32.json": "8edcb7747005d2a16e9f6a51dd474c1bbcc8d9645e07680b6cd982165ccbe199",
+      "measures/dev/q3-75-16384-20261119-low-80.json": "e261459e27d84e960244f7ed09f98b50de5bdfe3399be03d04290f66b1020528",
+      "science_content/dev/E0.json": "4494183be446d6b09837fd9e52dd0c90366aa9b227eab1a62ab382ec2a9020fc",
+      "science_content/dev/q3-75-16384-20261117-anchor0.25-157.json": "a2e82bb90f7ac14776088251a54ec8d2e846f01ae44d9866c64c892477d99303",
+      "science_content/dev/q3-75-16384-20261117-anchor0.25-32.json": "c9b7fd5a8ec99b574ec914ac159d78bad0d7d2b1c8cd65c36e5ce7db44a9ddec",
+      "science_content/dev/q3-75-16384-20261117-anchor0.25-80.json": "58ba7faf7c7260a86fd964b07086543c670646769cbc27f98773c7ff1b5d1bec",
+      "science_content/dev/q3-75-16384-20261117-anchor1.0-157.json": "837fb787701e0d2f327c6abecb233ae012a506e5d9304837a64167acac498027",
+      "science_content/dev/q3-75-16384-20261117-anchor1.0-32.json": "d28d645a98d4cfc31f5fc3b8cdc92ce64416a3f47134bcb78dfadd2a4adbdf1f",
+      "science_content/dev/q3-75-16384-20261117-anchor1.0-80.json": "fbe8277a26e88bdc6a953bb7028f3390edb23a7f33d841ea0fd12b35a7d4b88c",
+      "science_content/dev/q3-75-16384-20261117-kl-157.json": "df5a0051093d61ecebe1a5b1a2a8c03325c926faa0692fbca714576d33f332fe",
+      "science_content/dev/q3-75-16384-20261117-kl-32.json": "d84d0c549b437cb3e93377efd26ac68ae0dcd3d813dc46274a88852a2054ba53",
+      "science_content/dev/q3-75-16384-20261117-kl-80.json": "53420774b96603adfd5c7f81970f14f51e4f95fa29f538f84f3f5d915388827a",
+      "science_content/dev/q3-75-16384-20261117-low-157.json": "f8f80c17007ca0c4dabf901176f99ca908da5a992611cf8330a5b9bf252d3df1",
+      "science_content/dev/q3-75-16384-20261117-low-32.json": "c8cf569ada7c3a6fe400fc5894a881f0b8d8bd157ff6e03c38b325b543163830",
+      "science_content/dev/q3-75-16384-20261117-low-80.json": "3feb512678978c1392b45a3e8c692ac2efa3493d5655c7a7813f3c4f558ca9f5",
+      "science_content/dev/q3-75-16384-20261118-anchor0.25-157.json": "0dd58a2a7fc74a2e0677b1e3a052c090b6f8ac1396d028b30a3e3e2a1c1c63e3",
+      "science_content/dev/q3-75-16384-20261118-anchor0.25-32.json": "7e3319f8e85b411b73ec4a32e5804430560b383c4188778d8d16489067417631",
+      "science_content/dev/q3-75-16384-20261118-anchor0.25-80.json": "7393ffed54c4ac920d3cb592dc618b9d9b462d5d9ed682d0c3e23971015459cf",
+      "science_content/dev/q3-75-16384-20261118-anchor1.0-157.json": "0dda1849d26c93433d7cd55fa996c907a68037cc17fd61427d64aceb4ec47935",
+      "science_content/dev/q3-75-16384-20261118-anchor1.0-32.json": "190c538aebc91c0cb3a97309a3ee741dddc4573b242998a1b7a8fee1e7afab9a",
+      "science_content/dev/q3-75-16384-20261118-anchor1.0-80.json": "31e22bc666c543c0c4aa9b4bd7c8a20371c8ea2f64a083298002d8a1c6c71401",
+      "science_content/dev/q3-75-16384-20261118-kl-157.json": "2a258987e1c1ca38d94d85786a22e2bcf36c3f11be55e93618f6569f602705d5",
+      "science_content/dev/q3-75-16384-20261118-kl-32.json": "f2ba204ae1807b695611cd847bcad26a96aa9d0c972a4eb17e67618492c0ea49",
+      "science_content/dev/q3-75-16384-20261118-kl-80.json": "55935e84fc67268872cceffd98b545ff73fb9206106dbf00ac3bf10b22b2c840",
+      "science_content/dev/q3-75-16384-20261118-low-157.json": "34ea6f21d99d3b74057a0721752ecc7b79371bab231191217923011a419ced28",
+      "science_content/dev/q3-75-16384-20261118-low-32.json": "843bfc3613b95949a0daa10f3e0d7b24405876c3017eb795ef34b5bbef8adb7a",
+      "science_content/dev/q3-75-16384-20261118-low-80.json": "69fd0081bdec40db7a19b69a2558763b9ed4601684c1bd25a17ad0934c8b84f8",
+      "science_content/dev/q3-75-16384-20261119-anchor0.25-157.json": "fb8412b25ed0dace2087bc15252284c50cedd940ed36be056f3253bb300931ab",
+      "science_content/dev/q3-75-16384-20261119-anchor0.25-32.json": "41da74d3d12da572835d98f9d60bf61d36c5512a6ad70fd45651d79216ee4161",
+      "science_content/dev/q3-75-16384-20261119-anchor0.25-80.json": "d3b5045b47f0083d9dbcf84b3a88f896e84c0c23538554d09da09a6b4c74b2eb",
+      "science_content/dev/q3-75-16384-20261119-anchor1.0-157.json": "84273aab70af6aec55a54fccd2f295aab09c2be0f562bb9dbba28811be19470c",
+      "science_content/dev/q3-75-16384-20261119-anchor1.0-32.json": "027da9de536819a5b4ac4491f403dcba6fed83a5138e9836d409c82da7f7bee2",
+      "science_content/dev/q3-75-16384-20261119-anchor1.0-80.json": "6d42b56dbac0e62a907ae9fd9cb6924a7a7e3758d88888f5b00face8b1d374ae",
+      "science_content/dev/q3-75-16384-20261119-kl-157.json": "fb8412b25ed0dace2087bc15252284c50cedd940ed36be056f3253bb300931ab",
+      "science_content/dev/q3-75-16384-20261119-kl-32.json": "4db903433be5977e41f128272fe184722845fe8bde284633ad906a8f68572753",
+      "science_content/dev/q3-75-16384-20261119-kl-80.json": "2810909caf4917814f93784dbf7c12ca21693c62498b42e569d6ef91dc9afd79",
+      "science_content/dev/q3-75-16384-20261119-low-157.json": "13b9264e608f517839a7feb379c469fea9eedbd6c4338b14643d3fb27a9859ad",
+      "science_content/dev/q3-75-16384-20261119-low-32.json": "722ec757131661e790c1ce468a40ad2835448f65b52ed79b80c1b4f5df4a4178",
+      "science_content/dev/q3-75-16384-20261119-low-80.json": "c2854fb38a32e7e5e51305b995aa635efb27871490ae8428edfd0aed6345dc42"
+    }
+  }
+}

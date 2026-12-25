@@ -1,0 +1,4238 @@
+{
+  "q25-0-16384-20261117-kl-157": {
+    "c0a01146f0771517d3f6d17b86d02c65b4f7158ef9a6ad386a010e2ad3bbf4cf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 617,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 535,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5f6f53e6aa4ecd093c8f22d93c782d7ed3924a076accc343233dfdf0b391ccdd": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 586,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 599,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8384abd3c9afad984d566110f6b4c460f69ae7811fd3763360ed99db87b6395c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 643,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 583,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "ddd8c5325a1759f924ef62ea15f8d8f56dab60b591634db8762300503c631aaf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 142,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "954f33a93a1fa645bdabda239ea4312f0b1294b8b000dd9ab8ad2ba02e6d70fc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 192,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 380,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8d3073eb29bea087d4754a15cb88fd08a6234f8f636c3233ca1a982734be2c9c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 446,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 625,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 468,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "99445d35ab3d387e9db0b31f056d7c37a3c42d87f81c18f03ea195fb099829ca": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 290,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 381,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "0935939aa33548cf268995621912f99914f646c9a26350ba9550cfbf3cc0aadc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 234,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 324,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "bed6b901f351fd1e6120b1c015d07d1a7e0ec8193ad062ca8ff5fe79ea451888": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 303,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 454,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e9caf9e868473f4e413309c6e1a7403c971014776e87adc86ba25922575ae51e": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 381,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 597,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "cf8667f4073bdb2bdd9c88f440adc2af31c031f092dd6ab39fd3ee67b9f41984": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 190,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 526,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "fb40c700a894efa9a4eb8badb06309e42b07303d718f8e7dd2e4bc4228e5ae98": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 321,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 457,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c634c70f33989e2164c96efa8c8b4aea8c79c020aa2891dd88216a3c54e83474": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 147,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "d7dd5d53ac52684153173774b2cc214e4bab7f2220726f805ff3b7ad990573df": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 293,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 410,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c82593ae3d452a74013711bc0a539d992c73337ac904021faf3bc3dc4e96ec6d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 218,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 281,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "86474f5421694c5e5634295189b19fc530240ed92ca65923e2e510befc88a9bb": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 319,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 375,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "addacb8af5a83569023611b094ebc220fed1c627a19361cddc09d77a3fcdc7ad": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 235,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 342,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": true
+      }
+    },
+    "8420e1f98504adce729884ab1d58d9ceca9338ac2032a36408c072d611939106": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 195,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 415,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "10fed163bbe972474285a35e1b0d4e17a5e77cabeb6f7ba270f6f299eaa65860": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 352,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "6ee89331ed1ac46574abdea0a0d5f23ef5fb4d74557dae3083c378109fdeb10c": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 363,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 369,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3b0cc162b56684862589155cdc98e6c16d641143be066c89edce3536b865cd05": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 584,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 574,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e69415a883ca33ada7740240880bfad5934d6f41094687c38a61b8fe0feb3f19": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 237,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 549,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "142cc3aedff71c2dc72556bc4e73e7236aea2daa84d06c2a7d89217f0c4f59a9": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 144,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 226,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "517e11b25918483324dd35a888abbcea2c4c943966a3aaa19834dd500c081fec": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 508,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 472,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5b087de46fd1270496f1d144ff370bb7f39c5bc6257c7b94cd976b7eda23b135": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 313,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 419,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "43577d476be69f892f3f499a1433ce94f2197a107e06c5432c639fa274669c2a": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 146,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8b9411e9b15498a24e271370c6c516a4ad7d91bb626f4354399a1a4cf3d910e4": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 236,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 290,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3e10dd360a3ce6a8beffa49d65e92b8edf93d10e4635f9ae0b08c84673737956": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 394,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 595,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "1480c95bca9e61312d31a3da849de6845a645e27250fcb299d332dc6a0edd26d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 146,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "b36bc1eac03bee38bf77f8e05bdb41d0a281c05f71fa3884cab3df850c92d847": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 248,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 499,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "756579b17095f13950ab1f2a8e19076b64fa1d1778d23f09d8b8cabae5a7bb81": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 655,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 513,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    }
+  },
+  "q25-0-16384-20261118-kl-157": {
+    "c0a01146f0771517d3f6d17b86d02c65b4f7158ef9a6ad386a010e2ad3bbf4cf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 382,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 583,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5f6f53e6aa4ecd093c8f22d93c782d7ed3924a076accc343233dfdf0b391ccdd": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 589,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 475,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8384abd3c9afad984d566110f6b4c460f69ae7811fd3763360ed99db87b6395c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 511,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 603,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "ddd8c5325a1759f924ef62ea15f8d8f56dab60b591634db8762300503c631aaf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 145,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "954f33a93a1fa645bdabda239ea4312f0b1294b8b000dd9ab8ad2ba02e6d70fc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 541,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 343,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8d3073eb29bea087d4754a15cb88fd08a6234f8f636c3233ca1a982734be2c9c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 147,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 368,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 535,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "99445d35ab3d387e9db0b31f056d7c37a3c42d87f81c18f03ea195fb099829ca": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 265,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 365,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "0935939aa33548cf268995621912f99914f646c9a26350ba9550cfbf3cc0aadc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 210,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 654,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "bed6b901f351fd1e6120b1c015d07d1a7e0ec8193ad062ca8ff5fe79ea451888": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 292,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 369,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e9caf9e868473f4e413309c6e1a7403c971014776e87adc86ba25922575ae51e": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 594,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 474,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": true
+      }
+    },
+    "cf8667f4073bdb2bdd9c88f440adc2af31c031f092dd6ab39fd3ee67b9f41984": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 444,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 449,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "fb40c700a894efa9a4eb8badb06309e42b07303d718f8e7dd2e4bc4228e5ae98": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 265,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 335,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c634c70f33989e2164c96efa8c8b4aea8c79c020aa2891dd88216a3c54e83474": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 163,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "d7dd5d53ac52684153173774b2cc214e4bab7f2220726f805ff3b7ad990573df": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 288,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 220,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c82593ae3d452a74013711bc0a539d992c73337ac904021faf3bc3dc4e96ec6d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 140,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 206,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "86474f5421694c5e5634295189b19fc530240ed92ca65923e2e510befc88a9bb": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 254,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 417,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "addacb8af5a83569023611b094ebc220fed1c627a19361cddc09d77a3fcdc7ad": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 585,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 533,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8420e1f98504adce729884ab1d58d9ceca9338ac2032a36408c072d611939106": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 496,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 579,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "10fed163bbe972474285a35e1b0d4e17a5e77cabeb6f7ba270f6f299eaa65860": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 162,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "6ee89331ed1ac46574abdea0a0d5f23ef5fb4d74557dae3083c378109fdeb10c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 584,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 460,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": true
+      }
+    },
+    "3b0cc162b56684862589155cdc98e6c16d641143be066c89edce3536b865cd05": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 485,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 596,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e69415a883ca33ada7740240880bfad5934d6f41094687c38a61b8fe0feb3f19": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 592,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 605,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": true
+      }
+    },
+    "142cc3aedff71c2dc72556bc4e73e7236aea2daa84d06c2a7d89217f0c4f59a9": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 147,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 207,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "517e11b25918483324dd35a888abbcea2c4c943966a3aaa19834dd500c081fec": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 534,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 524,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5b087de46fd1270496f1d144ff370bb7f39c5bc6257c7b94cd976b7eda23b135": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 353,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 421,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "43577d476be69f892f3f499a1433ce94f2197a107e06c5432c639fa274669c2a": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 147,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 321,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8b9411e9b15498a24e271370c6c516a4ad7d91bb626f4354399a1a4cf3d910e4": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 273,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 361,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3e10dd360a3ce6a8beffa49d65e92b8edf93d10e4635f9ae0b08c84673737956": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 410,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 572,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "1480c95bca9e61312d31a3da849de6845a645e27250fcb299d332dc6a0edd26d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 147,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 149,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "b36bc1eac03bee38bf77f8e05bdb41d0a281c05f71fa3884cab3df850c92d847": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 201,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 309,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "756579b17095f13950ab1f2a8e19076b64fa1d1778d23f09d8b8cabae5a7bb81": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 365,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 533,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    }
+  },
+  "q25-0-16384-20261119-kl-157": {
+    "c0a01146f0771517d3f6d17b86d02c65b4f7158ef9a6ad386a010e2ad3bbf4cf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 700,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 604,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5f6f53e6aa4ecd093c8f22d93c782d7ed3924a076accc343233dfdf0b391ccdd": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 692,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 603,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8384abd3c9afad984d566110f6b4c460f69ae7811fd3763360ed99db87b6395c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 728,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 439,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "ddd8c5325a1759f924ef62ea15f8d8f56dab60b591634db8762300503c631aaf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 145,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 354,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "954f33a93a1fa645bdabda239ea4312f0b1294b8b000dd9ab8ad2ba02e6d70fc": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 430,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 407,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8d3073eb29bea087d4754a15cb88fd08a6234f8f636c3233ca1a982734be2c9c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 147,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 194,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 614,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 506,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "99445d35ab3d387e9db0b31f056d7c37a3c42d87f81c18f03ea195fb099829ca": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 290,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 357,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "0935939aa33548cf268995621912f99914f646c9a26350ba9550cfbf3cc0aadc": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 414,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 334,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "bed6b901f351fd1e6120b1c015d07d1a7e0ec8193ad062ca8ff5fe79ea451888": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 283,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 363,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e9caf9e868473f4e413309c6e1a7403c971014776e87adc86ba25922575ae51e": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 822,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 463,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": true
+      }
+    },
+    "cf8667f4073bdb2bdd9c88f440adc2af31c031f092dd6ab39fd3ee67b9f41984": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 433,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 777,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "fb40c700a894efa9a4eb8badb06309e42b07303d718f8e7dd2e4bc4228e5ae98": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 322,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 320,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c634c70f33989e2164c96efa8c8b4aea8c79c020aa2891dd88216a3c54e83474": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 147,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 193,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "d7dd5d53ac52684153173774b2cc214e4bab7f2220726f805ff3b7ad990573df": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 333,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 424,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c82593ae3d452a74013711bc0a539d992c73337ac904021faf3bc3dc4e96ec6d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 139,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 204,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "86474f5421694c5e5634295189b19fc530240ed92ca65923e2e510befc88a9bb": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 253,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 321,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "addacb8af5a83569023611b094ebc220fed1c627a19361cddc09d77a3fcdc7ad": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 395,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 387,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8420e1f98504adce729884ab1d58d9ceca9338ac2032a36408c072d611939106": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 489,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 593,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "10fed163bbe972474285a35e1b0d4e17a5e77cabeb6f7ba270f6f299eaa65860": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 155,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 152,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "6ee89331ed1ac46574abdea0a0d5f23ef5fb4d74557dae3083c378109fdeb10c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 485,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 456,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3b0cc162b56684862589155cdc98e6c16d641143be066c89edce3536b865cd05": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 606,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 667,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e69415a883ca33ada7740240880bfad5934d6f41094687c38a61b8fe0feb3f19": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 311,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 577,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "142cc3aedff71c2dc72556bc4e73e7236aea2daa84d06c2a7d89217f0c4f59a9": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 143,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 148,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "517e11b25918483324dd35a888abbcea2c4c943966a3aaa19834dd500c081fec": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 609,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 776,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5b087de46fd1270496f1d144ff370bb7f39c5bc6257c7b94cd976b7eda23b135": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 359,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 355,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "43577d476be69f892f3f499a1433ce94f2197a107e06c5432c639fa274669c2a": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 147,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 231,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8b9411e9b15498a24e271370c6c516a4ad7d91bb626f4354399a1a4cf3d910e4": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 236,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 318,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3e10dd360a3ce6a8beffa49d65e92b8edf93d10e4635f9ae0b08c84673737956": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 527,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 602,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "1480c95bca9e61312d31a3da849de6845a645e27250fcb299d332dc6a0edd26d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 155,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 149,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "b36bc1eac03bee38bf77f8e05bdb41d0a281c05f71fa3884cab3df850c92d847": {
+      "answer_box": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 311,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 322,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "756579b17095f13950ab1f2a8e19076b64fa1d1778d23f09d8b8cabae5a7bb81": {
+      "answer_box": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 621,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 484,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    }
+  },
+  "q25-75-16384-20261117-kl-157": {
+    "c0a01146f0771517d3f6d17b86d02c65b4f7158ef9a6ad386a010e2ad3bbf4cf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5f6f53e6aa4ecd093c8f22d93c782d7ed3924a076accc343233dfdf0b391ccdd": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8384abd3c9afad984d566110f6b4c460f69ae7811fd3763360ed99db87b6395c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "ddd8c5325a1759f924ef62ea15f8d8f56dab60b591634db8762300503c631aaf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "954f33a93a1fa645bdabda239ea4312f0b1294b8b000dd9ab8ad2ba02e6d70fc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8d3073eb29bea087d4754a15cb88fd08a6234f8f636c3233ca1a982734be2c9c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "99445d35ab3d387e9db0b31f056d7c37a3c42d87f81c18f03ea195fb099829ca": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "0935939aa33548cf268995621912f99914f646c9a26350ba9550cfbf3cc0aadc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "bed6b901f351fd1e6120b1c015d07d1a7e0ec8193ad062ca8ff5fe79ea451888": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e9caf9e868473f4e413309c6e1a7403c971014776e87adc86ba25922575ae51e": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "cf8667f4073bdb2bdd9c88f440adc2af31c031f092dd6ab39fd3ee67b9f41984": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "fb40c700a894efa9a4eb8badb06309e42b07303d718f8e7dd2e4bc4228e5ae98": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c634c70f33989e2164c96efa8c8b4aea8c79c020aa2891dd88216a3c54e83474": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "d7dd5d53ac52684153173774b2cc214e4bab7f2220726f805ff3b7ad990573df": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c82593ae3d452a74013711bc0a539d992c73337ac904021faf3bc3dc4e96ec6d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "86474f5421694c5e5634295189b19fc530240ed92ca65923e2e510befc88a9bb": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "addacb8af5a83569023611b094ebc220fed1c627a19361cddc09d77a3fcdc7ad": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8420e1f98504adce729884ab1d58d9ceca9338ac2032a36408c072d611939106": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 3,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "10fed163bbe972474285a35e1b0d4e17a5e77cabeb6f7ba270f6f299eaa65860": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "6ee89331ed1ac46574abdea0a0d5f23ef5fb4d74557dae3083c378109fdeb10c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3b0cc162b56684862589155cdc98e6c16d641143be066c89edce3536b865cd05": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e69415a883ca33ada7740240880bfad5934d6f41094687c38a61b8fe0feb3f19": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "142cc3aedff71c2dc72556bc4e73e7236aea2daa84d06c2a7d89217f0c4f59a9": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "517e11b25918483324dd35a888abbcea2c4c943966a3aaa19834dd500c081fec": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5b087de46fd1270496f1d144ff370bb7f39c5bc6257c7b94cd976b7eda23b135": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "43577d476be69f892f3f499a1433ce94f2197a107e06c5432c639fa274669c2a": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8b9411e9b15498a24e271370c6c516a4ad7d91bb626f4354399a1a4cf3d910e4": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3e10dd360a3ce6a8beffa49d65e92b8edf93d10e4635f9ae0b08c84673737956": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "1480c95bca9e61312d31a3da849de6845a645e27250fcb299d332dc6a0edd26d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "b36bc1eac03bee38bf77f8e05bdb41d0a281c05f71fa3884cab3df850c92d847": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 3,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "756579b17095f13950ab1f2a8e19076b64fa1d1778d23f09d8b8cabae5a7bb81": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    }
+  },
+  "q25-75-16384-20261118-kl-157": {
+    "c0a01146f0771517d3f6d17b86d02c65b4f7158ef9a6ad386a010e2ad3bbf4cf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5f6f53e6aa4ecd093c8f22d93c782d7ed3924a076accc343233dfdf0b391ccdd": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8384abd3c9afad984d566110f6b4c460f69ae7811fd3763360ed99db87b6395c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "ddd8c5325a1759f924ef62ea15f8d8f56dab60b591634db8762300503c631aaf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "954f33a93a1fa645bdabda239ea4312f0b1294b8b000dd9ab8ad2ba02e6d70fc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8d3073eb29bea087d4754a15cb88fd08a6234f8f636c3233ca1a982734be2c9c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "99445d35ab3d387e9db0b31f056d7c37a3c42d87f81c18f03ea195fb099829ca": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "0935939aa33548cf268995621912f99914f646c9a26350ba9550cfbf3cc0aadc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "bed6b901f351fd1e6120b1c015d07d1a7e0ec8193ad062ca8ff5fe79ea451888": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e9caf9e868473f4e413309c6e1a7403c971014776e87adc86ba25922575ae51e": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "cf8667f4073bdb2bdd9c88f440adc2af31c031f092dd6ab39fd3ee67b9f41984": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "fb40c700a894efa9a4eb8badb06309e42b07303d718f8e7dd2e4bc4228e5ae98": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c634c70f33989e2164c96efa8c8b4aea8c79c020aa2891dd88216a3c54e83474": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "d7dd5d53ac52684153173774b2cc214e4bab7f2220726f805ff3b7ad990573df": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c82593ae3d452a74013711bc0a539d992c73337ac904021faf3bc3dc4e96ec6d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "86474f5421694c5e5634295189b19fc530240ed92ca65923e2e510befc88a9bb": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "addacb8af5a83569023611b094ebc220fed1c627a19361cddc09d77a3fcdc7ad": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8420e1f98504adce729884ab1d58d9ceca9338ac2032a36408c072d611939106": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 3,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "10fed163bbe972474285a35e1b0d4e17a5e77cabeb6f7ba270f6f299eaa65860": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "6ee89331ed1ac46574abdea0a0d5f23ef5fb4d74557dae3083c378109fdeb10c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3b0cc162b56684862589155cdc98e6c16d641143be066c89edce3536b865cd05": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e69415a883ca33ada7740240880bfad5934d6f41094687c38a61b8fe0feb3f19": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "142cc3aedff71c2dc72556bc4e73e7236aea2daa84d06c2a7d89217f0c4f59a9": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "517e11b25918483324dd35a888abbcea2c4c943966a3aaa19834dd500c081fec": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5b087de46fd1270496f1d144ff370bb7f39c5bc6257c7b94cd976b7eda23b135": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "43577d476be69f892f3f499a1433ce94f2197a107e06c5432c639fa274669c2a": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8b9411e9b15498a24e271370c6c516a4ad7d91bb626f4354399a1a4cf3d910e4": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3e10dd360a3ce6a8beffa49d65e92b8edf93d10e4635f9ae0b08c84673737956": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "1480c95bca9e61312d31a3da849de6845a645e27250fcb299d332dc6a0edd26d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "b36bc1eac03bee38bf77f8e05bdb41d0a281c05f71fa3884cab3df850c92d847": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 3,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "756579b17095f13950ab1f2a8e19076b64fa1d1778d23f09d8b8cabae5a7bb81": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    }
+  },
+  "q25-75-16384-20261119-kl-157": {
+    "c0a01146f0771517d3f6d17b86d02c65b4f7158ef9a6ad386a010e2ad3bbf4cf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5f6f53e6aa4ecd093c8f22d93c782d7ed3924a076accc343233dfdf0b391ccdd": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8384abd3c9afad984d566110f6b4c460f69ae7811fd3763360ed99db87b6395c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "ddd8c5325a1759f924ef62ea15f8d8f56dab60b591634db8762300503c631aaf": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "954f33a93a1fa645bdabda239ea4312f0b1294b8b000dd9ab8ad2ba02e6d70fc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8d3073eb29bea087d4754a15cb88fd08a6234f8f636c3233ca1a982734be2c9c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "99445d35ab3d387e9db0b31f056d7c37a3c42d87f81c18f03ea195fb099829ca": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "0935939aa33548cf268995621912f99914f646c9a26350ba9550cfbf3cc0aadc": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "bed6b901f351fd1e6120b1c015d07d1a7e0ec8193ad062ca8ff5fe79ea451888": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e9caf9e868473f4e413309c6e1a7403c971014776e87adc86ba25922575ae51e": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "cf8667f4073bdb2bdd9c88f440adc2af31c031f092dd6ab39fd3ee67b9f41984": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 3,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "fb40c700a894efa9a4eb8badb06309e42b07303d718f8e7dd2e4bc4228e5ae98": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c634c70f33989e2164c96efa8c8b4aea8c79c020aa2891dd88216a3c54e83474": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "d7dd5d53ac52684153173774b2cc214e4bab7f2220726f805ff3b7ad990573df": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "c82593ae3d452a74013711bc0a539d992c73337ac904021faf3bc3dc4e96ec6d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "86474f5421694c5e5634295189b19fc530240ed92ca65923e2e510befc88a9bb": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "addacb8af5a83569023611b094ebc220fed1c627a19361cddc09d77a3fcdc7ad": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8420e1f98504adce729884ab1d58d9ceca9338ac2032a36408c072d611939106": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "10fed163bbe972474285a35e1b0d4e17a5e77cabeb6f7ba270f6f299eaa65860": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "6ee89331ed1ac46574abdea0a0d5f23ef5fb4d74557dae3083c378109fdeb10c": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3b0cc162b56684862589155cdc98e6c16d641143be066c89edce3536b865cd05": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "e69415a883ca33ada7740240880bfad5934d6f41094687c38a61b8fe0feb3f19": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "142cc3aedff71c2dc72556bc4e73e7236aea2daa84d06c2a7d89217f0c4f59a9": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "517e11b25918483324dd35a888abbcea2c4c943966a3aaa19834dd500c081fec": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 10,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "5b087de46fd1270496f1d144ff370bb7f39c5bc6257c7b94cd976b7eda23b135": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "43577d476be69f892f3f499a1433ce94f2197a107e06c5432c639fa274669c2a": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "8b9411e9b15498a24e271370c6c516a4ad7d91bb626f4354399a1a4cf3d910e4": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "3e10dd360a3ce6a8beffa49d65e92b8edf93d10e4635f9ae0b08c84673737956": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "1480c95bca9e61312d31a3da849de6845a645e27250fcb299d332dc6a0edd26d": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "b36bc1eac03bee38bf77f8e05bdb41d0a281c05f71fa3884cab3df850c92d847": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 3,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    },
+    "756579b17095f13950ab1f2a8e19076b64fa1d1778d23f09d8b8cabae5a7bb81": {
+      "answer_box": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false,
+        "final_line": false,
+        "preceding_text_and_final_line": false
+      },
+      "delimited": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false,
+        "final_line": true,
+        "preceding_text_and_final_line": false
+      }
+    }
+  }
+}

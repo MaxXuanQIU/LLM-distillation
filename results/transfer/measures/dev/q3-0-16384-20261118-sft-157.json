@@ -1,0 +1,4759 @@
+{
+  "name": "q3-0-16384-20261118-sft-157",
+  "split": "dev",
+  "teacher_fit": {},
+  "source_revision_on_import": "archived-revision-39",
+  "covered": [
+    {
+      "id": "505c56efdef748971c0a13cc8e2fc9b43cd964386a1d13d5490218e36d385084",
+      "task": "science",
+      "tokens": 312,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "6a294ce2271e30b8be2140ff2c09cb53d115819e57dd5b63ac876a4dc6c6b2d3",
+      "task": "format",
+      "tokens": 208,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "571082073a529905beb3990bb5d0da0176086076cc900ed585ff42b28ce41eb7",
+      "task": "science",
+      "tokens": 251,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "9a015829099bb3bca74f72ea7676b089a3182524f6eaefe2bab95e75a7ec289b",
+      "task": "format",
+      "tokens": 121,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "d814e83776e13f0f90bcb6187fb97dd6dfaaa890ed0a9505c385fd898f13e7ae",
+      "task": "science",
+      "tokens": 283,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "0d88a424eecbfeb827c0efbe9c82614d195d18bb20c5cb5a928e9182cbe48933",
+      "task": "format",
+      "tokens": 161,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "e978c880b827a46ccd034900f161df301e4ab6f6b17d4a4418799819a1ff0593",
+      "task": "science",
+      "tokens": 338,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "d5a654b135528fe3c4bc823731a67cb4a7289391ded135bb161886712bf962a3",
+      "task": "format",
+      "tokens": 57,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "4fcf342f524f977b7b36eb73c8a4869f22ec84936e3b493bf30fbaba3d1f73e7",
+      "task": "science",
+      "tokens": 283,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "fabbe2231124fc22032c36ce38dcc7ffbe958be1910b1b123c9ef391fa58180f",
+      "task": "format",
+      "tokens": 141,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "07e4b274e06ab364a7781b49fd4720cc8c8aa66ec118b57cceb13337e5f3f151",
+      "task": "science",
+      "tokens": 151,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "b2e4702af48fb141e71ded1251b1752204dee7813a220c2df31bea6c356c55b3",
+      "task": "format",
+      "tokens": 248,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "dcf184de192c396803cc5600b57c370d15478ed55d1afa67eea9cf43ca3d9f20",
+      "task": "science",
+      "tokens": 281,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "a699869a60c12c9fa6712babc70f34bace178a5a65357e1c3da7ec3a9704d092",
+      "task": "format",
+      "tokens": 204,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "5954dcd05f84b9f66042d0e528eb9734dd1bca8d836ca21e3635b77444fb6fea",
+      "task": "science",
+      "tokens": 331,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "3d3b8076c0ca6e9d2dbd894781073c05e2ec8b56bb8be82aec673b25e3c4c0c6",
+      "task": "format",
+      "tokens": 161,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "5c0cea0cbd3b1b88b16ae60e71845dad30c5e6c101bcfa5dfd77a6b4d577645c",
+      "task": "science",
+      "tokens": 286,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "b6448acf3802c9977000d903d23b6f347e75f4dd89bbd0dce04e3d77c8043bf6",
+      "task": "format",
+      "tokens": 83,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "e05766de021c418e2499da89c7d8903db0c2cf30d15847cc262b7a1c9f023cfd",
+      "task": "science",
+      "tokens": 211,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "96c484fdc1c25a0b1d56608f603ebdd2d6058150c08f6ecd9b507946581696fb",
+      "task": "format",
+      "tokens": 71,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "ff01986b8ad2e1077f4b3a70f24a8460287896d4ab131ad01ac9a21c81107580",
+      "task": "science",
+      "tokens": 301,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "bf37deb053b11bf08e7961304bcf573a5a7871e609344d1561ae20fa2e2cdc37",
+      "task": "format",
+      "tokens": 157,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "420660903c81dc2d7983a392fbfde9b6aba77e281ec93193231ccf41d6bc3a76",
+      "task": "science",
+      "tokens": 329,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "80d3d6836c1456dfe16346af7dcdee2e881dbcfcf87cdf62873adbecee9209be",
+      "task": "format",
+      "tokens": 59,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "3a6d249e14a6e4f6d6d61836fa157ed5d17ee567fcd40555615ce5586d17e218",
+      "task": "science",
+      "tokens": 332,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "4e56187a17b69835e55ee5b7513f973d933214753479b80a8273fe2b90593cef",
+      "task": "format",
+      "tokens": 138,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "f703ee0ed74537d59cdafd84eaf888ca52348fb9612806215df7a75009a1b246",
+      "task": "science",
+      "tokens": 150,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "7684b293bad3167d63e17af32261f7bb564e68e3ca897ac15469e09a65c61bde",
+      "task": "format",
+      "tokens": 230,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "a3b14efe86ccb621a350200d57f56e7ed4798fd53c2850bfa65b01119134b930",
+      "task": "science",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "66075e3778fc12d5353330e8854e6bcd36682d877476d4628c1d8de44615e8ad",
+      "task": "format",
+      "tokens": 128,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "e06814658b0c67d5252fd1cb9c0e725468b780fbc4b751df4958fe29fdd531e0",
+      "task": "science",
+      "tokens": 336,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "9b3d5263d556a5753ff5fdb546a1fa205f3b34c357e0bd5a00dabbdb918045e0",
+      "task": "format",
+      "tokens": 133,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "71e8123f8a0177ba24d66e1e4ff43a880910fff73cd18ea8f0e74f9bd637e164",
+      "task": "science",
+      "tokens": 309,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "67a03278a722052b2255856f677dec4fe92e9da7380ba985977e42583a2380c8",
+      "task": "format",
+      "tokens": 82,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "b27d28aba390fb653c0f0122483a3ca6ee8b70bbb71b1403712c9b07813c7029",
+      "task": "science",
+      "tokens": 221,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "757bee4b283a148b958275c7ff95a55b8da8882dd8ce8ffd0832b10a7ea1c53b",
+      "task": "format",
+      "tokens": 230,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "77d36ca4c2f003756b4d81671814c10d2381029ee173767b39ddbc39a45b8eec",
+      "task": "science",
+      "tokens": 386,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "1ffe76cd8a9af9da93462b058185e38a9bfb5cff26e9dbaaac60e9ea8143c815",
+      "task": "format",
+      "tokens": 141,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "ffdb2c61c7baead0c1c269c312605746284bf0f9aa7ad70332a325e85a26786c",
+      "task": "science",
+      "tokens": 375,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "af04c23d6434406b4b2104d8cf99db8ff1c2ad228119606756342bfcd1f769a0",
+      "task": "format",
+      "tokens": 212,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "46bd7cad8012012740e4d0d0e248f2adac7cfc58403e26c348923a09360dbbab",
+      "task": "science",
+      "tokens": 287,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "e7aaf2c1de61f21af82759caa1c5f19649b9a170751faeeba51d6b21f9b8ecfc",
+      "task": "format",
+      "tokens": 230,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "887ddef2c09f96d36aed86b8d30150aa51c408f1f61f6bfaf9fc86834fac4791",
+      "task": "science",
+      "tokens": 151,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "17c990ad178d2eb252ea8db6bc41cad4087b3c4dec03a01ad77780bc5fec11cc",
+      "task": "format",
+      "tokens": 94,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "e8635c67edd6a7d154232b83b6e18cef7fee2b12730d3b8751beb7fb268a0356",
+      "task": "science",
+      "tokens": 307,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "95081086a2fa04cec35f909acd2e45ac91fc5576dbcac44765f7bf8132f22cd5",
+      "task": "format",
+      "tokens": 161,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "7b1982d283704a4db11e5532d14bf8614674adb5b5fb7382a998b921e083d1ef",
+      "task": "science",
+      "tokens": 334,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "6a5d5ebc9035c6cedbf33458d49ad122955d518e4b010dc1e1e748c2347ed1a5",
+      "task": "format",
+      "tokens": 93,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "0339daf21304d95209ab50d4887597c59a25b3aefcf3bd1a4cb01a2ce593478f",
+      "task": "science",
+      "tokens": 282,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "9747744d96766fcc20e8518699d6f621f99f8f9023a43a48a530582bffafee79",
+      "task": "format",
+      "tokens": 230,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "793496cfcac58fca6cb78a742df221be698f676cb0e4130e4c2edbfa971c5572",
+      "task": "science",
+      "tokens": 253,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "fedc2c5a413f8e615fd348a1dffd50c6a8fea13d96bbbc5c3038aa8aa97e3dbb",
+      "task": "format",
+      "tokens": 227,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "7724f82441489f11971e48808d15c374d4992395019365c135be20b824de5b1b",
+      "task": "science",
+      "tokens": 403,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "0415801c69a68206e8b6a82fa2eb2edc912803914dbe85b33ff750b891e21992",
+      "task": "format",
+      "tokens": 69,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "22408c1c738929ee3828a38dc6d009a6057aaa12d26612451efe20ba62b7ac4b",
+      "task": "science",
+      "tokens": 339,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "f40d1a58573f2092a37d532da56b968234b91c43e8865020282db2d8318d3804",
+      "task": "format",
+      "tokens": 90,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "1be250ed1335e03cf447ba2210a5574c90637a251b0628cd34ff047e35ea071f",
+      "task": "science",
+      "tokens": 279,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "96c9fc32b01120fa1cc5b2539be27e157aea826d64af53128bc769fe6ba3c6c7",
+      "task": "format",
+      "tokens": 230,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "bc4be67498cdf043b2cf522ff8584b002a008d0c4d53b91388b6fb64f977b8f6",
+      "task": "science",
+      "tokens": 252,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "f25efc8f34435e40843a07f20b832bca79191938237460187d052db22fe5a8da",
+      "task": "format",
+      "tokens": 242,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "e7c6908acff7c24d3016570caa4b5aacc7965547a0dea05f1b1c3b002f5e6a15",
+      "task": "science",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "e70aca5ad155a31f68ea150896b8fed15c3b3f690f4e03c98ae83ab0033b03ec",
+      "task": "format",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "35f05addaa090d24428171eb8227ec281940a58ce66abeba2e46587acdb029cd",
+      "task": "science",
+      "tokens": 333,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "0ae77a886a9070ab99545db9a9fe8023e980f618f15fc64842dc92fe32a8e89a",
+      "task": "format",
+      "tokens": 140,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "460896d28426ddb9403fac040449cbc2d95efbc2c1aa68d750ef33122846f9c1",
+      "task": "science",
+      "tokens": 316,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "4522f0bb21aa79a91733fa4d765db5d64421e60a13a27efda6f4e7e8933cd0f6",
+      "task": "format",
+      "tokens": 73,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "7d72e0033b49ba831486b35b1b40e23d532228c9cea6ad5fb39f93282cc7e506",
+      "task": "science",
+      "tokens": 211,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "fc43b8a69428f138be92e33f3ee8dd755900f9c3d44762c061425f4c679ef31b",
+      "task": "format",
+      "tokens": 122,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "c0f68c1c482f087f35789a627dff2a233806dfa20548d3587b7bc0e89eebff25",
+      "task": "science",
+      "tokens": 270,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "127292b5688661ce33cae005afb1bb71dd67af26487823036fa28b29ec149527",
+      "task": "format",
+      "tokens": 57,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "343698ba16bec97a0a1f267633ca851f6ed274fe9a7109a307a0f07dea884378",
+      "task": "science",
+      "tokens": 394,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "f543b0134e1e744805da0c1658d167060bebfdc862401305b2a33890302dfb87",
+      "task": "format",
+      "tokens": 58,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "4cf07a1e3bad487df13c37d2904e7980cdead3689c3bed2808b996ee485341ec",
+      "task": "science",
+      "tokens": 321,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "82698a6cdfc2a719e19ba7bcc12a6063f4836759ba9574d572d379f3c3a6db5c",
+      "task": "format",
+      "tokens": 211,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "5248ea5b563e51da7ff6816b7b6ef7506b325fab09237414a7bada8ca95a1507",
+      "task": "science",
+      "tokens": 217,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "083c0ac255d3a7a3aa51f120f6f6f6d123317181d7dc5404304bb0b88c672cb9",
+      "task": "format",
+      "tokens": 228,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "fc1f96199410e77ff2fc51ce49c56683b0a48135082b5cd6683b5c2a34ba4122",
+      "task": "science",
+      "tokens": 397,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "af9ca276ebc2decde3102e6c64c30fd7d11673670a75f2808e63b0905fc722a4",
+      "task": "format",
+      "tokens": 59,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "0c7fc233946a5c64caa97fa5c691d124a990afcd8474bbe0d8bc2116e1b0a95a",
+      "task": "science",
+      "tokens": 339,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "a8076c08fc877a2156610fdadc76e069e531530cd86e7ff4d01ddb172569dc3d",
+      "task": "format",
+      "tokens": 165,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "ff9f680813ece876aa4b49d0fdfd6c0c6b48026d1c73ea05570dbbfbb9b1667f",
+      "task": "science",
+      "tokens": 275,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "eb3c5803e372b61caa85c7f67bdc53c1c74bc7cbf9da310186be8ceb90fc45e6",
+      "task": "format",
+      "tokens": 240,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "8e5722ed3575a4048f887f84a3111dc7c0ac8bedecb8c622dc1dc67d7910a199",
+      "task": "science",
+      "tokens": 274,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "89f97a3935eda08e5608fae3bc8f72847d3a084a0420d6ad454cd2333a977771",
+      "task": "format",
+      "tokens": 69,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "9c8270b1f3deafa6cb78df8234b8155741a20d5c952c0288f9ddf1f9fbd88f9e",
+      "task": "science",
+      "tokens": 299,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "c23a4ce487b7cdc509a46c589c53ba838bc9d5e58469eb8705c22cf2f60d857c",
+      "task": "format",
+      "tokens": 230,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "c3b89000b4d66d60155c74bbcedc5e80b62e4af5d8b95773c5ad19f0f9aeb944",
+      "task": "science",
+      "tokens": 333,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "cf45f288cd686160164b39c86dffc3d61a587be4b78eece0b17d3995a8dc6f72",
+      "task": "format",
+      "tokens": 163,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "3cc4e84e1f510cf431c500c817134f5aa48ae419292d3df229df9bbc8f21deb9",
+      "task": "science",
+      "tokens": 322,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "fddf48b06af6456b7f7ea7dc47837397f25602de199d6b56a4b999eb9e3e76dc",
+      "task": "format",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "63e19a40582207b4bed217275d48cec47bc3bd1b004ea1780029ceb5ae3ac3cb",
+      "task": "science",
+      "tokens": 272,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "0e07f24870919efb1f69c0e83f714ff2a52758197d70ff4f9e2bbd65949a655f",
+      "task": "format",
+      "tokens": 98,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "e9364c5b65974f5479c0592f6d0c65911b621426e196b8aeb38286ec6cb39a3e",
+      "task": "science",
+      "tokens": 329,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "2ac630b53fbd74ef03d9497e27dd8a55088f79d427bb8aa3ae3b5e54e3e2f049",
+      "task": "format",
+      "tokens": 232,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "23549a7ca7672e89f4e6d0f5504a0f413c69308ba5cbe4712b21f96dc881a323",
+      "task": "science",
+      "tokens": 383,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "1450dafefdf726c2a2b871033859495236081220c3bcd06636fbe830b7bd4686",
+      "task": "format",
+      "tokens": 180,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "8d4f44f23ec4ccb61db8a1db92c071e6133f654e30d8a6ca8d24a9f727b23a66",
+      "task": "science",
+      "tokens": 289,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "eeb7520803bf61e7f12f23a319e2608efc9c41076a1fec14bb902a83efbfd816",
+      "task": "format",
+      "tokens": 161,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "3313a8f490cbe173b35d93e22cff46634c3a374803ba1725411e42a984736d0e",
+      "task": "science",
+      "tokens": 253,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "79316cb76b6ad8759f63f51cabc3ae591726b959779e4cd04d0749670e4554b0",
+      "task": "format",
+      "tokens": 257,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "d7306eb50ecc333d801472d937a7a362a441f4ade4917f3ee83af744167dd487",
+      "task": "science",
+      "tokens": 298,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "ed9bc448e2a15fa3e3a18e1f04313f21c45eb0206313a2aa66624ccb5db762a3",
+      "task": "format",
+      "tokens": 160,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "5cd74cc04770bbb017b8f7c16c1056bdf79c3248d64b354328d4192a4bf696b9",
+      "task": "science",
+      "tokens": 412,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "98c248aa2a80bbb3ee02ba5504322cb0e19152c917c4ba98c290c9b3ee93c067",
+      "task": "format",
+      "tokens": 41,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "a5229a06f4abfb0db7aaf6947ec53b74728da525b15aba321cd473e2a119cc73",
+      "task": "science",
+      "tokens": 312,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "f52edeeca9942736f18b285beb06fb9354b9c72d5ea5b13ff043146bf825a6ab",
+      "task": "format",
+      "tokens": 230,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "631936d64e62d9c3af6438293763add8ac96703d614822fa7f3a5b0027108288",
+      "task": "science",
+      "tokens": 158,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "b2aca8216e8d374c2f867974d851c5d3f73200d980bb4a131e14d4348aa602db",
+      "task": "format",
+      "tokens": 57,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "236ffc26464538362624c059fd2b00d70b72f30b1218c27a0b4bf3a62e559a8e",
+      "task": "science",
+      "tokens": 273,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "8330d62f4c83f62ab4caaec3677a1e4e76395f78e4e573e3f63ee2f1b594fd56",
+      "task": "format",
+      "tokens": 58,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "a28fee408dcde0360b9fd6fbf81b10bebc7f81d5de738fb2966d526e1ef09568",
+      "task": "science",
+      "tokens": 333,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "8f1ae03483b1f2485fb5a1fc81c4f559d5d4df642cd74d2849d69435a7cbb4dc",
+      "task": "format",
+      "tokens": 234,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "df9f564d7dc4e397ba116ee8664227ad9a0110d5a1863f156d16924dec40cd08",
+      "task": "science",
+      "tokens": 281,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "440564974f4af542b9976ecf7e3e98187c53d455ba55521aab69caa9f02a00fa",
+      "task": "format",
+      "tokens": 73,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "82dd7a34206342f3e935d7dfe80c9fd03efc2f7a5b9dedd946f99365ca55654e",
+      "task": "science",
+      "tokens": 237,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "8409e876c3223535f2952b777ea4d1dd8798ba35ed760db95cd431bac0c1aec2",
+      "task": "format",
+      "tokens": 44,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "f680cce661f0a51a9579a91c15f76a77c2dfecb03b9d124eec8daf5f1c302702",
+      "task": "science",
+      "tokens": 377,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "ff0a4eb7fe123f21ec2e8f836b168fb6c5ccac5a382f9f6129438f8e3da00df4",
+      "task": "format",
+      "tokens": 234,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "49b72028b307ac97c729a971c1b8c7ee6c80468185aeb5f16678ae11593495e8",
+      "task": "science",
+      "tokens": 339,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "e83c88f05b204cb5a96a9118baff1fe40fbe6ee9973d30ed343c425900fe1d7a",
+      "task": "format",
+      "tokens": 95,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "7b99d4df17a33f4ba8e21e758d60611d922bd8cf88db50f1fdfdbcac3c279d8f",
+      "task": "science",
+      "tokens": 287,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "1c25bcf71acdfd1e3d1836fe5f0af3acce0bc4460c504f0a4900605162aa5329",
+      "task": "format",
+      "tokens": 99,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "6a87deee0a223560cd474142082481864f117e4ce4db83a87be596085ea84796",
+      "task": "science",
+      "tokens": 211,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "3a83aed13cc8ea856d9c6f56c3cb8d95e6f759565315d9d220d3314618cb14f9",
+      "task": "format",
+      "tokens": 212,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "7419f2f7c971868852f3c3af70219e98797956a6b587675e94eddf6567f4c17d",
+      "task": "science",
+      "tokens": 251,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "71367ee8869bbe79247aa959a3a6e6f6ab312f287e02a948845be126e715f944",
+      "task": "format",
+      "tokens": 162,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "67461e3102aae80a55edf39fdae41cda9c7d8930e76d5adbbfae74c970cdf5de",
+      "task": "science",
+      "tokens": 322,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "9f589c8d4e30f0135846392c9df902261d9131dd770e5e943e4d2d9d46ecaaa5",
+      "task": "format",
+      "tokens": 59,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "checks2048": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "general-dev-0",
+      "task": "general",
+      "tokens": 63,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-1",
+      "task": "general",
+      "tokens": 30,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-2",
+      "task": "general",
+      "tokens": 42,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-3",
+      "task": "general",
+      "tokens": 51,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-4",
+      "task": "general",
+      "tokens": 58,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-5",
+      "task": "general",
+      "tokens": 59,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-6",
+      "task": "general",
+      "tokens": 33,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-7",
+      "task": "general",
+      "tokens": 75,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-8",
+      "task": "general",
+      "tokens": 42,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-9",
+      "task": "general",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "checks2048": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "general-dev-10",
+      "task": "general",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "checks2048": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "general-dev-11",
+      "task": "general",
+      "tokens": 29,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-12",
+      "task": "general",
+      "tokens": 110,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-13",
+      "task": "general",
+      "tokens": 71,
+      "capped": false,
+      "checks": [
+        false,
+        false,
+        true
+      ],
+      "checks2048": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-14",
+      "task": "general",
+      "tokens": 47,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-15",
+      "task": "general",
+      "tokens": 68,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-16",
+      "task": "general",
+      "tokens": 42,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-17",
+      "task": "general",
+      "tokens": 48,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-18",
+      "task": "general",
+      "tokens": 79,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-19",
+      "task": "general",
+      "tokens": 59,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-20",
+      "task": "general",
+      "tokens": 61,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-21",
+      "task": "general",
+      "tokens": 29,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-22",
+      "task": "general",
+      "tokens": 57,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-23",
+      "task": "general",
+      "tokens": 54,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-24",
+      "task": "general",
+      "tokens": 71,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-25",
+      "task": "general",
+      "tokens": 65,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-26",
+      "task": "general",
+      "tokens": 38,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-27",
+      "task": "general",
+      "tokens": 63,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-28",
+      "task": "general",
+      "tokens": 44,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-29",
+      "task": "general",
+      "tokens": 85,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-30",
+      "task": "general",
+      "tokens": 38,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-31",
+      "task": "general",
+      "tokens": 45,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-32",
+      "task": "general",
+      "tokens": 54,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-33",
+      "task": "general",
+      "tokens": 36,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-34",
+      "task": "general",
+      "tokens": 94,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-35",
+      "task": "general",
+      "tokens": 69,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-36",
+      "task": "general",
+      "tokens": 49,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-37",
+      "task": "general",
+      "tokens": 69,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-38",
+      "task": "general",
+      "tokens": 24,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-39",
+      "task": "general",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "checks2048": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "general-dev-40",
+      "task": "general",
+      "tokens": 57,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-41",
+      "task": "general",
+      "tokens": 85,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-42",
+      "task": "general",
+      "tokens": 84,
+      "capped": false,
+      "checks": [
+        true,
+        false,
+        true
+      ],
+      "checks2048": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-43",
+      "task": "general",
+      "tokens": 37,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-44",
+      "task": "general",
+      "tokens": 78,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-45",
+      "task": "general",
+      "tokens": 76,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-46",
+      "task": "general",
+      "tokens": 54,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-47",
+      "task": "general",
+      "tokens": 50,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-48",
+      "task": "general",
+      "tokens": 54,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "checks2048": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "general-dev-49",
+      "task": "general",
+      "tokens": 78,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-50",
+      "task": "general",
+      "tokens": 46,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-51",
+      "task": "general",
+      "tokens": 41,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-52",
+      "task": "general",
+      "tokens": 5680,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "checks2048": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "general-dev-53",
+      "task": "general",
+      "tokens": 55,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-54",
+      "task": "general",
+      "tokens": 78,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-55",
+      "task": "general",
+      "tokens": 74,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-56",
+      "task": "general",
+      "tokens": 91,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-57",
+      "task": "general",
+      "tokens": 48,
+      "capped": false,
+      "checks": [
+        true,
+        false,
+        true
+      ],
+      "checks2048": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-58",
+      "task": "general",
+      "tokens": 69,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-59",
+      "task": "general",
+      "tokens": 45,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-60",
+      "task": "general",
+      "tokens": 42,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-61",
+      "task": "general",
+      "tokens": 75,
+      "capped": false,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "checks2048": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-62",
+      "task": "general",
+      "tokens": 51,
+      "capped": false,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "checks2048": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "general-dev-63",
+      "task": "general",
+      "tokens": 64,
+      "capped": false,
+      "checks": [
+        true,
+        false,
+        true
+      ],
+      "checks2048": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-0",
+      "task": "rule",
+      "tokens": 627,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-1",
+      "task": "rule",
+      "tokens": 876,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-2",
+      "task": "rule",
+      "tokens": 756,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-3",
+      "task": "rule",
+      "tokens": 757,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-4",
+      "task": "rule",
+      "tokens": 461,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-5",
+      "task": "rule",
+      "tokens": 758,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-6",
+      "task": "rule",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-7",
+      "task": "rule",
+      "tokens": 925,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-8",
+      "task": "rule",
+      "tokens": 908,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-9",
+      "task": "rule",
+      "tokens": 988,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-10",
+      "task": "rule",
+      "tokens": 434,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-11",
+      "task": "rule",
+      "tokens": 661,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-12",
+      "task": "rule",
+      "tokens": 731,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-13",
+      "task": "rule",
+      "tokens": 554,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-14",
+      "task": "rule",
+      "tokens": 465,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-15",
+      "task": "rule",
+      "tokens": 759,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-16",
+      "task": "rule",
+      "tokens": 688,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-17",
+      "task": "rule",
+      "tokens": 553,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-18",
+      "task": "rule",
+      "tokens": 854,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-19",
+      "task": "rule",
+      "tokens": 633,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-20",
+      "task": "rule",
+      "tokens": 728,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-21",
+      "task": "rule",
+      "tokens": 689,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-22",
+      "task": "rule",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-23",
+      "task": "rule",
+      "tokens": 722,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-24",
+      "task": "rule",
+      "tokens": 516,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-25",
+      "task": "rule",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-26",
+      "task": "rule",
+      "tokens": 653,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-27",
+      "task": "rule",
+      "tokens": 843,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-28",
+      "task": "rule",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-29",
+      "task": "rule",
+      "tokens": 633,
+      "capped": false,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-30",
+      "task": "rule",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    },
+    {
+      "id": "rule-dev-31",
+      "task": "rule",
+      "tokens": 16384,
+      "capped": true,
+      "checks": [
+        false
+      ],
+      "checks2048": [
+        false
+      ]
+    }
+  ],
+  "arc": [
+    {
+      "id": "Mercury_SC_416459",
+      "correct": false,
+      "answer": "C",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.6371252536773682,
+        -1.2621252536773682,
+        -2.887125253677368,
+        -0.7621253132820129
+      ]
+    },
+    {
+      "id": "Mercury_SC_405501",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -2.5859742164611816,
+        -5.710974216461182,
+        -5.585974216461182,
+        -0.08597428351640701
+      ]
+    },
+    {
+      "id": "Mercury_7214498",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.15101732313632965,
+        -2.776017427444458,
+        -3.776017427444458,
+        -2.901017427444458
+      ]
+    },
+    {
+      "id": "Mercury_SC_400700",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.5145124197006226,
+        -1.6395124197006226,
+        -4.264512538909912,
+        -1.6395124197006226
+      ]
+    },
+    {
+      "id": "Mercury_7086748",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.41299471259117126,
+        -2.537994623184204,
+        -2.662994623184204,
+        -1.6629947423934937
+      ]
+    },
+    {
+      "id": "Mercury_SC_401361",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.6802377104759216,
+        -1.0552377700805664,
+        -4.055237770080566,
+        -2.0552377700805664
+      ]
+    },
+    {
+      "id": "TAKS_2009_5_14",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.08951351791620255,
+        -3.7145135402679443,
+        -4.152013301849365,
+        -3.0895135402679443
+      ]
+    },
+    {
+      "id": "MCAS_2012_8_23651",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.7636116147041321,
+        -3.5136115550994873,
+        -3.2636115550994873,
+        -0.7636116147041321
+      ]
+    },
+    {
+      "id": "ACTAAP_2007_7_31",
+      "correct": false,
+      "answer": "C",
+      "prediction": "D",
+      "choice_logprobs": [
+        -8.386453628540039,
+        -8.636453628540039,
+        -4.511453151702881,
+        -0.01145323459059
+      ]
+    },
+    {
+      "id": "Mercury_SC_406836",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.3141847252845764,
+        -2.8141846656799316,
+        -3.6891846656799316,
+        -1.6891846656799316
+      ]
+    },
+    {
+      "id": "Mercury_SC_408321",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.5464637875556946,
+        -1.2964637279510498,
+        -2.67146372795105,
+        -2.54646372795105
+      ]
+    },
+    {
+      "id": "WASL_2004_8_17",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.5610681772232056,
+        -1.0610681772232056,
+        -3.311068058013916,
+        -3.061068058013916
+      ]
+    },
+    {
+      "id": "MCAS_2005_8_7",
+      "correct": false,
+      "answer": "C",
+      "prediction": "D",
+      "choice_logprobs": [
+        -2.287930965423584,
+        -2.412930965423584,
+        -1.0379310846328735,
+        -0.7879310846328735
+      ]
+    },
+    {
+      "id": "MCAS_2014_5_5",
+      "correct": false,
+      "answer": "A",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.3393447399139404,
+        -2.4643447399139404,
+        -3.7143447399139404,
+        -0.4643447995185852
+      ]
+    },
+    {
+      "id": "Mercury_7127943",
+      "correct": false,
+      "answer": "A",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.4483453035354614,
+        -4.323345184326172,
+        -3.573345184326172,
+        -0.32334527373313904
+      ]
+    },
+    {
+      "id": "Mercury_SC_413549",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.055867165327072144,
+        -3.9308671951293945,
+        -4.1183671951293945,
+        -3.9933671951293945
+      ]
+    },
+    {
+      "id": "Mercury_SC_401116",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -2.819519281387329,
+        -0.06951919198036194,
+        -5.06951904296875,
+        -6.69451904296875
+      ]
+    },
+    {
+      "id": "Mercury_SC_407689",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.2633523643016815,
+        -3.388352394104004,
+        -3.638352394104004,
+        -1.763352394104004
+      ]
+    },
+    {
+      "id": "Mercury_SC_408547",
+      "correct": false,
+      "answer": "C",
+      "prediction": "B",
+      "choice_logprobs": [
+        -2.09438419342041,
+        -0.46938425302505493,
+        -1.4693841934204102,
+        -3.84438419342041
+      ]
+    },
+    {
+      "id": "Mercury_7057890",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.013215686194598675,
+        -5.0132155418396,
+        -6.0132155418396,
+        -5.5132155418396
+      ]
+    },
+    {
+      "id": "Mercury_400811",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -4.020464897155762,
+        -7.082964897155762,
+        -6.520464897155762,
+        -0.02046481892466545
+      ]
+    },
+    {
+      "id": "Mercury_415084",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.035411685705184937,
+        -4.972911834716797,
+        -5.597911834716797,
+        -3.7229115962982178
+      ]
+    },
+    {
+      "id": "Mercury_7143010",
+      "correct": false,
+      "answer": "B",
+      "prediction": "D",
+      "choice_logprobs": [
+        -4.144855976104736,
+        -6.394855976104736,
+        -6.144855976104736,
+        -0.019856134429574013
+      ]
+    },
+    {
+      "id": "Mercury_SC_400853",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -6.127805233001709,
+        -8.565305709838867,
+        -7.752805233001709,
+        -0.002805347554385662
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_30",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -0.9241330027580261,
+        -0.5491330027580261,
+        -4.049132823944092,
+        -4.799132823944092
+      ]
+    },
+    {
+      "id": "TIMSS_2007_8_pg53",
+      "correct": false,
+      "answer": "A",
+      "prediction": "E",
+      "choice_logprobs": [
+        -2.615161418914795,
+        -4.365161418914795,
+        -3.865161418914795,
+        -6.240161418914795,
+        -0.11516134440898895
+      ]
+    },
+    {
+      "id": "Mercury_7203560",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.13139469921588898,
+        -2.381394624710083,
+        -4.381394863128662,
+        -4.006394863128662
+      ]
+    },
+    {
+      "id": "Mercury_7234378",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -2.1369311809539795,
+        -3.8869311809539795,
+        -2.3869311809539795,
+        -0.2619311213493347
+      ]
+    },
+    {
+      "id": "Mercury_7267715",
+      "correct": false,
+      "answer": "C",
+      "prediction": "B",
+      "choice_logprobs": [
+        -1.2555546760559082,
+        -0.7555546164512634,
+        -1.6305546760559082,
+        -3.005554676055908
+      ]
+    },
+    {
+      "id": "Mercury_SC_410963",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.19078688323497772,
+        -3.815786838531494,
+        -3.690786838531494,
+        -2.065786838531494
+      ]
+    },
+    {
+      "id": "Mercury_SC_400404",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.974200963973999,
+        -3.474200963973999,
+        -3.474200963973999,
+        -0.22420090436935425
+      ]
+    },
+    {
+      "id": "Mercury_7082758",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -2.7501399517059326,
+        -0.12513989210128784,
+        -3.7501399517059326,
+        -3.5001399517059326
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_42",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.21162797510623932,
+        -2.961627960205078,
+        -3.524127960205078,
+        -2.211627960205078
+      ]
+    },
+    {
+      "id": "Mercury_7086520",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.20981216430664062,
+        -2.9598121643066406,
+        -2.0848121643066406,
+        -4.334812164306641
+      ]
+    },
+    {
+      "id": "Mercury_SC_405827",
+      "correct": false,
+      "answer": "B",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.5995131731033325,
+        -2.849513292312622,
+        -3.349513292312622,
+        -0.3495132029056549
+      ]
+    },
+    {
+      "id": "VASoL_2010_3_39",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.07083208858966827,
+        -3.8208320140838623,
+        -4.570832252502441,
+        -3.3208320140838623
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_5_19",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -1.3564784526824951,
+        -1.3564784526824951,
+        -1.4814784526824951,
+        -1.3564784526824951
+      ]
+    },
+    {
+      "id": "Mercury_SC_400579",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.4996193051338196,
+        -3.374619245529175,
+        -1.1246192455291748,
+        -3.374619245529175
+      ]
+    },
+    {
+      "id": "Mercury_7160563",
+      "correct": true,
+      "answer": "C",
+      "prediction": "C",
+      "choice_logprobs": [
+        -2.931925058364868,
+        -4.306925296783447,
+        -0.18192514777183533,
+        -2.306925058364868
+      ]
+    },
+    {
+      "id": "Mercury_409645",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.050760239362716675,
+        -3.175760269165039,
+        -6.175760269165039,
+        -5.175760269165039
+      ]
+    },
+    {
+      "id": "Mercury_7218365",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.4814257025718689,
+        -1.3564257621765137,
+        -2.9814257621765137,
+        -2.6064257621765137
+      ]
+    },
+    {
+      "id": "Mercury_7116288",
+      "correct": true,
+      "answer": "C",
+      "prediction": "C",
+      "choice_logprobs": [
+        -5.13588285446167,
+        -6.13588285446167,
+        -0.010883023962378502,
+        -5.88588285446167
+      ]
+    },
+    {
+      "id": "AKDE&ED_2008_4_19",
+      "correct": true,
+      "answer": "C",
+      "prediction": "C",
+      "choice_logprobs": [
+        -3.6913552284240723,
+        -5.816355228424072,
+        -0.06635512411594391,
+        -3.3163552284240723
+      ]
+    },
+    {
+      "id": "Mercury_401312",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -3.0745720863342285,
+        -4.6995720863342285,
+        -2.0745720863342285,
+        -0.19957204163074493
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_1",
+      "correct": false,
+      "answer": "B",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.278229832649231,
+        -3.5282297134399414,
+        -2.2782297134399414,
+        -0.528229832649231
+      ]
+    },
+    {
+      "id": "Mercury_7018270",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.102078378200531,
+        -5.477078437805176,
+        -3.977078437805176,
+        -2.602078437805176
+      ]
+    },
+    {
+      "id": "MDSA_2012_8_6",
+      "correct": false,
+      "answer": "C",
+      "prediction": "D",
+      "choice_logprobs": [
+        -0.783899188041687,
+        -4.408899307250977,
+        -4.283899307250977,
+        -0.658899188041687
+      ]
+    },
+    {
+      "id": "Mercury_7016800",
+      "correct": false,
+      "answer": "D",
+      "prediction": "B",
+      "choice_logprobs": [
+        -3.7937848567962646,
+        -0.04378490149974823,
+        -4.418785095214844,
+        -4.793785095214844
+      ]
+    },
+    {
+      "id": "Mercury_7041143",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.07329829782247543,
+        -4.073298454284668,
+        -3.823298215866089,
+        -3.448298215866089
+      ]
+    },
+    {
+      "id": "Mercury_415082",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.016578180715441704,
+        -5.204078197479248,
+        -6.016578197479248,
+        -4.766578197479248
+      ]
+    },
+    {
+      "id": "Mercury_7102323",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.2651867866516113,
+        -3.8901867866516113,
+        -3.8901867866516113,
+        -0.3901868462562561
+      ]
+    },
+    {
+      "id": "Mercury_184363",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.0973680019378662,
+        -2.847368001937866,
+        -2.847368001937866,
+        -0.5973679423332214
+      ]
+    },
+    {
+      "id": "Mercury_407125",
+      "correct": true,
+      "answer": "C",
+      "prediction": "C",
+      "choice_logprobs": [
+        -2.054069995880127,
+        -4.679069995880127,
+        -0.4290698766708374,
+        -1.5540698766708374
+      ]
+    },
+    {
+      "id": "NAEP_2005_8_S11+1",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.960942268371582,
+        -1.710942268371582,
+        -1.460942268371582,
+        -1.585942268371582
+      ]
+    },
+    {
+      "id": "Mercury_SC_401262",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.24537666141986847,
+        -4.1203765869140625,
+        -3.6203765869140625,
+        -1.745376706123352
+      ]
+    },
+    {
+      "id": "Mercury_SC_413240",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.20379170775413513,
+        -3.328791618347168,
+        -3.266291618347168,
+        -2.203791618347168
+      ]
+    },
+    {
+      "id": "Mercury_405950",
+      "correct": true,
+      "answer": "C",
+      "prediction": "C",
+      "choice_logprobs": [
+        -1.9891138076782227,
+        -4.489113807678223,
+        -0.23911385238170624,
+        -2.7391138076782227
+      ]
+    },
+    {
+      "id": "Mercury_7207550",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -2.4230690002441406,
+        -2.7980690002441406,
+        -4.673069000244141,
+        -0.17306891083717346
+      ]
+    },
+    {
+      "id": "Mercury_7001295",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.1045597642660141,
+        -4.354559898376465,
+        -2.7295596599578857,
+        -3.8545596599578857
+      ]
+    },
+    {
+      "id": "Mercury_7116183",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.14593590795993805,
+        -2.8959360122680664,
+        -2.7709360122680664,
+        -4.020936012268066
+      ]
+    },
+    {
+      "id": "Mercury_7228358",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.49586617946624756,
+        -2.495866298675537,
+        -3.870866298675537,
+        -1.2458661794662476
+      ]
+    },
+    {
+      "id": "AIMS_2009_8_14",
+      "correct": false,
+      "answer": "A",
+      "prediction": "B",
+      "choice_logprobs": [
+        -0.9829298853874207,
+        -0.6079298853874207,
+        -3.7329299449920654,
+        -2.8579299449920654
+      ]
+    },
+    {
+      "id": "Mercury_SC_413439",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.302358478307724,
+        -2.302358388900757,
+        -3.427358388900757,
+        -2.052358388900757
+      ]
+    },
+    {
+      "id": "Mercury_7041423",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.2486274540424347,
+        -4.248627662658691,
+        -4.748627662658691,
+        -1.6236274242401123
+      ]
+    },
+    {
+      "id": "OHAT_2009_8_36",
+      "correct": true,
+      "answer": "C",
+      "prediction": "C",
+      "choice_logprobs": [
+        -5.141624927520752,
+        -4.891624927520752,
+        -0.01662507839500904,
+        -5.766624927520752
+      ]
+    },
+    {
+      "id": "Mercury_7223143",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -4.647291660308838,
+        -5.522291660308838,
+        -4.772291660308838,
+        -0.022291800007224083
+      ]
+    },
+    {
+      "id": "Mercury_7011323",
+      "correct": false,
+      "answer": "A",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.1861469745635986,
+        -2.5611469745635986,
+        -3.0611469745635986,
+        -0.5611470341682434
+      ]
+    },
+    {
+      "id": "Mercury_7222460",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.5017675161361694,
+        -3.626767635345459,
+        -1.1267675161361694,
+        -3.126767635345459
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_34",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.0446576327085495,
+        -3.2946577072143555,
+        -5.5446577072143555,
+        -5.9196577072143555
+      ]
+    },
+    {
+      "id": "MCAS_2000_8_22",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -4.030123233795166,
+        -4.905123233795166,
+        -5.405123233795166,
+        -0.030123412609100342
+      ]
+    },
+    {
+      "id": "Mercury_7136028",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.2577224671840668,
+        -5.9452223777771,
+        -5.7577223777771,
+        -1.5077224969863892
+      ]
+    },
+    {
+      "id": "Mercury_178325",
+      "correct": false,
+      "answer": "C",
+      "prediction": "D",
+      "choice_logprobs": [
+        -3.9078221321105957,
+        -6.532822132110596,
+        -4.532822132110596,
+        -0.03282221034169197
+      ]
+    },
+    {
+      "id": "Mercury_7123358",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.08326455950737,
+        -5.083264350891113,
+        -4.208264350891113,
+        -2.8332645893096924
+      ]
+    },
+    {
+      "id": "Mercury_7133245",
+      "correct": false,
+      "answer": "B",
+      "prediction": "D",
+      "choice_logprobs": [
+        -0.9595115184783936,
+        -3.2720115184783936,
+        -3.8345115184783936,
+        -0.5845115184783936
+      ]
+    },
+    {
+      "id": "Mercury_7007420",
+      "correct": false,
+      "answer": "C",
+      "prediction": "B",
+      "choice_logprobs": [
+        -1.2408071756362915,
+        -0.3658071756362915,
+        -4.490807056427002,
+        -5.115807056427002
+      ]
+    },
+    {
+      "id": "Mercury_7210123",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.5062537789344788,
+        -1.006253719329834,
+        -3.881253719329834,
+        -4.506253719329834
+      ]
+    },
+    {
+      "id": "Mercury_7109498",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.6842290759086609,
+        -1.5592291355133057,
+        -3.0592291355133057,
+        -1.4342291355133057
+      ]
+    },
+    {
+      "id": "Mercury_7057680",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.8537328839302063,
+        -1.3537328243255615,
+        -2.8537328243255615,
+        -1.3537328243255615
+      ]
+    },
+    {
+      "id": "Mercury_LBS11018",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.6304069757461548,
+        -0.8804069757461548,
+        -3.6304068565368652,
+        -3.6304068565368652
+      ]
+    },
+    {
+      "id": "Mercury_402563",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.3305931091308594,
+        -2.0180931091308594,
+        -2.4555931091308594,
+        -2.7680931091308594
+      ]
+    },
+    {
+      "id": "MCAS_1998_4_19",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -4.553664684295654,
+        -5.303664684295654,
+        -3.3036646842956543,
+        -0.053664665669202805
+      ]
+    },
+    {
+      "id": "Mercury_401728",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -4.149709701538086,
+        -5.274709701538086,
+        -5.649709701538086,
+        -0.024709684774279594
+      ]
+    },
+    {
+      "id": "LEAP__7_10339",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.2367498129606247,
+        -2.6117498874664307,
+        -3.4867498874664307,
+        -2.2367498874664307
+      ]
+    },
+    {
+      "id": "Mercury_SC_413542",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.31663620471954346,
+        -2.691636085510254,
+        -3.941636085510254,
+        -1.6916362047195435
+      ]
+    },
+    {
+      "id": "Mercury_7217368",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -1.7403099536895752,
+        -0.24030989408493042,
+        -3.740309953689575,
+        -4.240309715270996
+      ]
+    },
+    {
+      "id": "ACTAAP_2012_7_9",
+      "correct": true,
+      "answer": "C",
+      "prediction": "C",
+      "choice_logprobs": [
+        -1.1110588312149048,
+        -3.8610587120056152,
+        -0.4860588312149048,
+        -3.3610587120056152
+      ]
+    },
+    {
+      "id": "MCAS_2014_5_13",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.9405801892280579,
+        -1.065580129623413,
+        -3.565580129623413,
+        -1.440580129623413
+      ]
+    },
+    {
+      "id": "Mercury_7219678",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.06135890632867813,
+        -4.06135892868042,
+        -4.06135892868042,
+        -3.68635892868042
+      ]
+    },
+    {
+      "id": "MSA_2012_5_23",
+      "correct": false,
+      "answer": "C",
+      "prediction": "D",
+      "choice_logprobs": [
+        -4.367703914642334,
+        -5.367703914642334,
+        -2.367703914642334,
+        -0.117703877389431
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_8_15",
+      "correct": false,
+      "answer": "B",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.2913628816604614,
+        -3.416363000869751,
+        -3.416363000869751,
+        -0.4163629114627838
+      ]
+    },
+    {
+      "id": "Mercury_7210473",
+      "correct": true,
+      "answer": "C",
+      "prediction": "C",
+      "choice_logprobs": [
+        -2.4846885204315186,
+        -4.359688758850098,
+        -0.10968852788209915,
+        -4.859688758850098
+      ]
+    },
+    {
+      "id": "Mercury_SC_401656",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.20984049141407013,
+        -3.5848405361175537,
+        -2.9598405361175537,
+        -2.2098405361175537
+      ]
+    },
+    {
+      "id": "LEAP__7_10352",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -8.875300407409668,
+        -9.875300407409668,
+        -9.125300407409668,
+        -0.0003002431185450405
+      ]
+    },
+    {
+      "id": "Mercury_SC_402103",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.8650254011154175,
+        -2.365025281906128,
+        -2.865025281906128,
+        -0.3650253713130951
+      ]
+    },
+    {
+      "id": "OHAT_2010_8_35",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.04130054637789726,
+        -4.1663007736206055,
+        -5.2913007736206055,
+        -3.9163005352020264
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_27",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.21786201000213623,
+        -2.967862129211426,
+        -3.030362129211426,
+        -2.342862129211426
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_32",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.309644877910614,
+        -3.309644937515259,
+        -3.934644937515259,
+        -1.5596449375152588
+      ]
+    },
+    {
+      "id": "Mercury_7218820",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -2.3422577381134033,
+        -0.3422577977180481,
+        -2.4672577381134033,
+        -2.2172577381134033
+      ]
+    },
+    {
+      "id": "Mercury_7158935",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.3776251971721649,
+        -2.0026252269744873,
+        -1.8776252269744873,
+        -3.6276252269744873
+      ]
+    },
+    {
+      "id": "Mercury_401763",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.13516472280025482,
+        -2.510164737701416,
+        -4.697664737701416,
+        -3.322664737701416
+      ]
+    },
+    {
+      "id": "Mercury_7219328",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -1.3103774785995483,
+        -0.9353774785995483,
+        -3.435377597808838,
+        -1.1853774785995483
+      ]
+    },
+    {
+      "id": "Mercury_188335",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -1.048395037651062,
+        -0.673395037651062,
+        -2.0483951568603516,
+        -4.548395156860352
+      ]
+    },
+    {
+      "id": "Mercury_185010",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.04115423932671547,
+        -4.416154384613037,
+        -4.041154384613037,
+        -4.541154384613037
+      ]
+    },
+    {
+      "id": "MCAS_2000_8_29",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.4016350507736206,
+        -1.1516350507736206,
+        -4.65163516998291,
+        -5.27663516998291
+      ]
+    },
+    {
+      "id": "Mercury_7012740",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.13671423494815826,
+        -2.636714220046997,
+        -3.511714220046997,
+        -3.636714220046997
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_8_26",
+      "correct": true,
+      "answer": "D",
+      "prediction": "D",
+      "choice_logprobs": [
+        -3.0513217449188232,
+        -6.426321983337402,
+        -6.801321983337402,
+        -0.05132175609469414
+      ]
+    },
+    {
+      "id": "AKDE&ED_2012_8_20",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -1.4020047187805176,
+        -1.0270047187805176,
+        -3.2770047187805176,
+        -1.0270047187805176
+      ]
+    },
+    {
+      "id": "Mercury_184975",
+      "correct": false,
+      "answer": "C",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.7395270466804504,
+        -2.8645269870758057,
+        -3.1145269870758057,
+        -0.8645270466804504
+      ]
+    },
+    {
+      "id": "CSZ10358",
+      "correct": false,
+      "answer": "A",
+      "prediction": "C",
+      "choice_logprobs": [
+        -3.0913524627685547,
+        -1.5913523435592651,
+        -0.3413523733615875,
+        -3.2163524627685547
+      ]
+    },
+    {
+      "id": "Mercury_SC_405341",
+      "correct": false,
+      "answer": "A",
+      "prediction": "C",
+      "choice_logprobs": [
+        -3.2795639038085938,
+        -3.6545639038085938,
+        -0.15456387400627136,
+        -2.5295639038085938
+      ]
+    },
+    {
+      "id": "ACTAAP_2014_5_8",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.7451028227806091,
+        -0.7451028227806091,
+        -4.120102882385254,
+        -3.370102882385254
+      ]
+    },
+    {
+      "id": "Mercury_416651",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.29490143060684204,
+        -3.2949013710021973,
+        -2.0449013710021973,
+        -2.4199013710021973
+      ]
+    },
+    {
+      "id": "Mercury_7133945",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.09342187643051147,
+        -2.9684219360351562,
+        -3.9684219360351562,
+        -3.9684219360351562
+      ]
+    },
+    {
+      "id": "Mercury_7221620",
+      "correct": false,
+      "answer": "A",
+      "prediction": "D",
+      "choice_logprobs": [
+        -2.216717481613159,
+        -3.591717481613159,
+        -2.841717481613159,
+        -0.2167174071073532
+      ]
+    },
+    {
+      "id": "VASoL_2007_5_22",
+      "correct": false,
+      "answer": "B",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.3494543731212616,
+        -1.599454402923584,
+        -3.599454402923584,
+        -2.724454402923584
+      ]
+    },
+    {
+      "id": "Mercury_SC_401360",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.023949144408106804,
+        -4.648949146270752,
+        -5.398949146270752,
+        -4.648949146270752
+      ]
+    },
+    {
+      "id": "Mercury_175053",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.1787569522857666,
+        -3.6787569522857666,
+        -3.6787569522857666,
+        -2.1787569522857666
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_16",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -2.631406307220459,
+        -0.256406307220459,
+        -3.006406307220459,
+        -2.256406307220459
+      ]
+    },
+    {
+      "id": "Mercury_7008855",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -2.482206106185913,
+        -0.8572060465812683,
+        -1.607206106185913,
+        -1.232206106185913
+      ]
+    },
+    {
+      "id": "Mercury_402145",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -1.5427403450012207,
+        -0.7927404046058655,
+        -3.7927403450012207,
+        -1.1677403450012207
+      ]
+    },
+    {
+      "id": "Mercury_400744",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.1441671997308731,
+        -3.394167184829712,
+        -3.519167184829712,
+        -2.644167184829712
+      ]
+    },
+    {
+      "id": "MCAS_2014_8_6",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -1.633494257926941,
+        -0.6334942579269409,
+        -3.7584943771362305,
+        -1.383494257926941
+      ]
+    },
+    {
+      "id": "Mercury_7006160",
+      "correct": false,
+      "answer": "C",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.6636314392089844,
+        -2.2886314392089844,
+        -3.0386314392089844,
+        -0.4136313796043396
+      ]
+    },
+    {
+      "id": "MCAS_2004_9_5",
+      "correct": false,
+      "answer": "C",
+      "prediction": "D",
+      "choice_logprobs": [
+        -1.412914514541626,
+        -3.162914514541626,
+        -2.037914514541626,
+        -0.537914514541626
+      ]
+    },
+    {
+      "id": "Mercury_417593",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.2488175481557846,
+        -3.8738174438476562,
+        -1.9988175630569458,
+        -2.7488174438476562
+      ]
+    },
+    {
+      "id": "Mercury_7012880",
+      "correct": true,
+      "answer": "A",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.7362337708473206,
+        -0.9862337708473206,
+        -3.611233711242676,
+        -2.111233711242676
+      ]
+    },
+    {
+      "id": "Mercury_403232",
+      "correct": false,
+      "answer": "D",
+      "prediction": "A",
+      "choice_logprobs": [
+        -0.05967419967055321,
+        -3.4346742630004883,
+        -4.559674263000488,
+        -4.184674263000488
+      ]
+    },
+    {
+      "id": "Mercury_7211033",
+      "correct": true,
+      "answer": "B",
+      "prediction": "B",
+      "choice_logprobs": [
+        -0.8025819063186646,
+        -0.6775819063186646,
+        -3.552581787109375,
+        -4.177581787109375
+      ]
+    }
+  ],
+  "git_commit": "archived-revision-39",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "gpus": [
+    "NVIDIA GeForce RTX 3090"
+  ]
+}

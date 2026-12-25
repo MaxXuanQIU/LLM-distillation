@@ -1,0 +1,108 @@
+{
+  "neither": {
+    "slots": {
+      "broad": 5000
+    },
+    "modified": 0,
+    "unresolved": 0,
+    "tokens": 1642136,
+    "context_answer_tokens": 4728146
+  },
+  "both": {
+    "slots": {
+      "science": 1875,
+      "broad": 1250,
+      "format": 1875
+    },
+    "modified": 0,
+    "unresolved": 0,
+    "tokens": 1642136,
+    "context_answer_tokens": 1742127
+  },
+  "physics": {
+    "slots": {
+      "science": 1875,
+      "broad": 3125
+    },
+    "modified": 0,
+    "unresolved": 0,
+    "tokens": 1642136,
+    "context_answer_tokens": 3475804
+  },
+  "json": {
+    "slots": {
+      "broad": 3125,
+      "format": 1875
+    },
+    "modified": 0,
+    "unresolved": 0,
+    "tokens": 1642136,
+    "context_answer_tokens": 2994469
+  },
+  "short-sampled": {
+    "slots": {
+      "science": 1875,
+      "broad": 1250,
+      "format": 1875
+    },
+    "modified": 102,
+    "unresolved": 16,
+    "tokens": 1275740,
+    "context_answer_tokens": 1275740
+  },
+  "short-gold": {
+    "slots": {
+      "science": 1875,
+      "broad": 1250,
+      "format": 1875
+    },
+    "modified": 102,
+    "unresolved": 16,
+    "tokens": 1275740,
+    "context_answer_tokens": 1275740
+  },
+  "worked-sampled": {
+    "slots": {
+      "science": 1875,
+      "broad": 1250,
+      "format": 1875
+    },
+    "modified": 102,
+    "unresolved": 16,
+    "tokens": 1331717,
+    "context_answer_tokens": 1331717
+  },
+  "worked-gold": {
+    "slots": {
+      "science": 1875,
+      "broad": 1250,
+      "format": 1875
+    },
+    "modified": 102,
+    "unresolved": 16,
+    "tokens": 1331717,
+    "context_answer_tokens": 1331717
+  },
+  "context-sampled": {
+    "slots": {
+      "science": 1875,
+      "broad": 1250,
+      "format": 1875
+    },
+    "modified": 102,
+    "unresolved": 16,
+    "tokens": 1275740,
+    "context_answer_tokens": 1331717
+  },
+  "context-gold": {
+    "slots": {
+      "science": 1875,
+      "broad": 1250,
+      "format": 1875
+    },
+    "modified": 102,
+    "unresolved": 16,
+    "tokens": 1275740,
+    "context_answer_tokens": 1331717
+  }
+}

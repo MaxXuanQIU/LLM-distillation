@@ -1,0 +1,21 @@
+{
+  "pair": "q25",
+  "groups": {
+    "science": {
+      "n": 1875,
+      "tokens": 9883,
+      "capped": 0,
+      "strict_correct": 88,
+      "number_only": 1873,
+      "value_wrong": 1787,
+      "value_correct": 88
+    },
+    "format": {
+      "n": 1875,
+      "tokens": 79213,
+      "capped": 0,
+      "strict_correct": 0
+    }
+  },
+  "strict_success": 0.023466666666666667
+}

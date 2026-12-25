@@ -1,0 +1,44 @@
+{
+  "name": "q3-75-16384-20261117-budget-157",
+  "inputs": {
+    "tokens_sha256": "fc5408bf6d80daf85a584a078360042e249d1b5669071db5993f9fdc9bc730aa",
+    "weights": [
+      [
+        "model.safetensors",
+        2384234968,
+        1796867758956191245
+      ]
+    ],
+    "batch": 32,
+    "token_budget": 8192,
+    "loss_chunk": 128,
+    "reference": "Teacher"
+  },
+  "result": {
+    "retokenized_length_differences": 0,
+    "teacher": "Teacher",
+    "covered": {
+      "ce_nats": 0.22007041114176706,
+      "examples": 128,
+      "tokens": 18976
+    },
+    "broad": {
+      "ce_nats": 0.9190410014463295,
+      "examples": 200,
+      "tokens": 185826
+    }
+  },
+  "seconds": 11.943874213844538,
+  "git_commit": "archived-revision-33",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "gpus": [
+    "NVIDIA GeForce RTX 3090"
+  ]
+}

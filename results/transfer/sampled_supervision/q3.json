@@ -1,0 +1,22 @@
+{
+  "pair": "q3",
+  "groups": {
+    "science": {
+      "n": 1875,
+      "tokens": 475682,
+      "capped": 5,
+      "strict_correct": 0,
+      "number_only": 0,
+      "value_correct": 1757,
+      "value_wrong": 102,
+      "unresolved": 16
+    },
+    "format": {
+      "n": 1875,
+      "tokens": 65872,
+      "capped": 0,
+      "strict_correct": 0
+    }
+  },
+  "strict_success": 0.0
+}

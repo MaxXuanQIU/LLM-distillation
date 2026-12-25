@@ -1,0 +1,51 @@
+{
+  "banks": {
+    "train/covered": {
+      "n": 3750,
+      "sha256": "e50e758bd37a18a557d453f32631d6feef6b231a38df034ec3b10cb0c5018819"
+    },
+    "train/rule": {
+      "n": 1024,
+      "sha256": "f1d9f4f2f9885bacc1b0bb6e86229e4e40f734f55c4cc1745b3baa8bb586f42e"
+    },
+    "dev/covered": {
+      "n": 128,
+      "sha256": "bc05fc7e59d999dc887bef61685940dd1dc9cad0caf4914ede9d7d6b8bdb7b1f"
+    },
+    "dev/rule": {
+      "n": 32,
+      "sha256": "4cab6a8e9c839d8bd18b8d9443bba7fa6f07fa03de873a9efc58275164fa7a43"
+    },
+    "dev/checklist": {
+      "n": 64,
+      "sha256": "4bc81e69e11e06d1f2904e95dd1899bfbdfa2bd8c378be4a0518f012109a0622"
+    },
+    "confirm/covered": {
+      "n": 384,
+      "sha256": "e044d0c52719ffcf5f2933b096c6a5ef7506a26d42850b1b552815d439e858a3"
+    },
+    "confirm/rule": {
+      "n": 32,
+      "sha256": "d4fc28ec014bc0555ca890958d61072d9f75117e33891fe755d6f473e6aee214"
+    },
+    "confirm/checklist": {
+      "n": 128,
+      "sha256": "70277abb5e66d1c0f3495497a77ee63aad0d5fa2369e5433b2f5ce90f4da4873"
+    }
+  },
+  "archived_teacher_training": {
+    "256": {
+      "tokens": 1187750,
+      "answers_clipped": 4208
+    },
+    "1024": {
+      "tokens": 3626471,
+      "answers_clipped": 1886
+    },
+    "16384": {
+      "tokens": 4728146,
+      "answers_clipped": 0
+    }
+  },
+  "original_prompt_ids": "2d4fa307cae1c9493e9f4b18364877bcd7417015e3d99030cad0b51b1480aaeb"
+}

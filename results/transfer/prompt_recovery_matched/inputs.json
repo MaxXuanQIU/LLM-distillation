@@ -1,0 +1,281 @@
+{
+  "instructions": {
+    "number_only": "Give your final value as a number with no units or explanation.",
+    "answer_box": "Enter one numeric answer in the answer box. Do not include a unit.",
+    "reasoning": "Work through the problem step by step. Give your final numerical answer without a unit.",
+    "delimited": "Explain how you solve the problem. End with a separate line of the form Final answer: <number>, with no unit."
+  },
+  "models": {
+    "E0": {
+      "weights": [
+        [
+          "model.safetensors",
+          1503300328,
+          1788766389092843457
+        ]
+      ],
+      "native_sha256": [
+        "f7e904f16e0c256c6ffd6ba8952b5cded7cbfaf90c354ecab46e10e9663fe7c2",
+        "df24190f29130300db11b654c2de97c3dcde14df28b5b287abd4d714a4c51d11",
+        "19ab58351871cc3d53c0437188efddfa1c81573411d90dfc012016a183ddd45b",
+        "9f48163585df92a887d5ee4e6f5334281b5d68ada1cd1bf66b78a2edf00a4637",
+        "45683d3c512344c080116a7773a141899f5ae54e163aca438d28ea26be5c8e59",
+        "d538a450e9e20137b927f85239a43d9506c7590b39fb8c01da78fe6a6e6ad299",
+        "98eb3dc7b54e4c890cbc3e6802b70238c691f1e649b6ebbb78fc04e498f6a531",
+        "a04318aec83caafae925d45e45b0744e4f5aa88cf4070238595a17c48f0361fc",
+        "bb566b982a93c6332a76ed8195d3bd227f5d2d1de5c3094b9b5b71b62bd04f65",
+        "b9e54eb23cceb0c1c8dd9da00d4016a8327ba569a6437561a317161288a64afb",
+        "52153688a9948f44b520cf09e2f589992a98cdebb7bc557fb52c8523a9ee6895",
+        "382a501c3b636fa033a9374b549e4ff6a9036a559994b9091b553c7bf1b72697",
+        "0f4bf474301dc2874921b14691828cbd2b57568b81a120e83a4f8606798a2542",
+        "9292994d85cd8a3cf197cfb5dbc2e18fc10cef1fdfd865373c7ba452888d7025",
+        "0de4affcd09c9f4652ba9cd4c7fe3d23833032ff4eece34f49a765b772cab349",
+        "f84ec7b332c294ff22ef8670f392f3cde4db0dc6b1802318bb8a4ae469149333",
+        "83068f1379639a71690fb729f6bde035e79537dc1c6c5e748dfbe7f6e074d8e3",
+        "1c03469ae2e045f725cddbb150baa524a00637c7dd804c85bac33f288b00cf8f",
+        "8eab6a5be3d33f9b9fe99167f01dcdb11f3cfbfd43380312cf00ea52b27a0f33",
+        "e834133317c6e384a92bfc9b974bf72d9a425f91391b1cc549d9b77b9db457b3",
+        "f2ac168485ccc19b7c305404ebc863801383e09549818e467d3166456d38b3e9",
+        "be112f29c30180b586e23586e943d7129aa9de67c301902c8f1cbe81044f7eba",
+        "f7f9098b9052691da21045d251005629cc9b954a9488c1bdf7493b4425382769",
+        "e31a6a3f6aa5cc5d9d181863f78a3e4637e0adccf30a4d86b467f765e7ad34bc"
+      ]
+    },
+    "q3-0-16384-20261117-budget-157": {
+      "weights": [
+        [
+          "model.safetensors",
+          2384234968,
+          1796862600487768814
+        ]
+      ],
+      "native_sha256": [
+        "4b722643e0e1f167b5179e3d02b2ad8d2a807352f16a0e9b147e4bcdb403d680",
+        "70b96170be83af71d38d217e852a23b39c5b83676d08ae94adeb39d0b4724aec",
+        "aa179380edb291d9ac6e895d9ca438b8aa7fdb5daecdbebf5f87094043a9ea4c",
+        "87fe70a7c1d18c3094f13aec0f080c1490132fb48915411e403a1e42bf3c2483",
+        "b2d698c558d0bc2ffdc9ca9994a7e5728d871e481cd19ce542f50746097fd126",
+        "70464329dbbb3e3805dfaf9b8d49bbf2727d9b6fb042bd10a0cabf0d12ed0862",
+        "ccc067dd0d58bc1fa333e2d4a8d8662d83c6603ad28fa409b77fbfca0d0bfaed",
+        "684626aceb64621d100a1d91f494a35e025685f7adcce606e2423119c0b3116f",
+        "dda81f68a0713c2379637840b525de689af0ee6d58e82fe73c3a24dce36fee3a",
+        "969318a818379959129767d7e30fea70d24c48949093564dcd1709fa31192f86",
+        "98eae190357f2c436d3fbafee86850a9197787ad977aaff05825995984f04f42",
+        "ba6daabdf79236567de369a36cdd5f8bf277f6bba0a0e97b46e5d939d6a91ef4",
+        "6817531f23d7d3192712fac9d8cd5cfc13ae424361c5a4413af1d10566e6571b",
+        "127d19a2c8e9c1d1335f12a13a019ccb436793de37dc8999da732bee5294d2a7",
+        "c0f4e28409c1be32a2cab5eb99d12d23b8abae1f90e39d9c44305fc318ae5c5e",
+        "981ad9db2a88883182eee97f37b7777b3a12d52642ef1f66b3de8847eeb246ae",
+        "b585e29ce36171ae2bd32ef08457b09e2ac5a9f3a2a95055ba9b2063c4040800",
+        "6c8bd084b417a57fc3bd7ab9c09e306495e98a18eb8725307ab9be38bdc75c26",
+        "c4f9e370ba002139245ec28cae5ae79728baa6c9a2f09b70bfd827084b62c2fd",
+        "e9786e00bdd0d611db01264a85daed47b34b08e7d7d0c1159ab78cf954e447e1",
+        "ab973fbcfa1bfca388fed408ef26f2bbfc770f05f8bb8b16df7f9e3e0176027f",
+        "da14e6de6191ab1f7884e7802cc8731ca8a602914b32402af3c48ab3f44b95d7",
+        "969c5a485705b948aa69b0dfcf0610253523cbbf70984c690327804d85632689",
+        "9e62a1498db538e76eb7ea947d49ca0f3ff96f5f5df3948c3d4e66c6a1b59aae"
+      ]
+    },
+    "q3-0-16384-20261118-budget-157": {
+      "weights": [
+        [
+          "model.safetensors",
+          2384234968,
+          1796862645368388265
+        ]
+      ],
+      "native_sha256": [
+        "85f63c40d54cc76fd212a5fdca7547eae7eb9fb5572cf930e21457965e49d9f7",
+        "a14bf31062e522847bec3a93c22ae305e5a3325f4b9c2270997b8d1bb05beec9",
+        "9a5ebeb073a7f2f8de09498cce056807adb98d152aa30673266110d656a1e27b",
+        "f057b8c9c0c139fbb91449a44e93eed3f5a5b62b75d67a14058237a4ab97aca6",
+        "a4868ce587af935f0daf380777d976a91539abacde359fa7977c691ba6f51e4d",
+        "f68437f15b857db8abbf200952d408d7023c89c8901482b02ac822e6c7460fe6",
+        "5078966aac4e687c3d62d53116050a9d5fdad3bf06ae09cefc3209f17a9d596f",
+        "07ea020f5a9596c77ef11f7f7176fa52c4d2ead867d52fa1a61508aacdc49820",
+        "37a5ff8db1933af316d4bd1f856e8ee4b4cb801efd81f3e95b447a841953e95a",
+        "8d5e375d1846237ffb36419c07423491d7a4a6411d43db2bd7b14db397b67826",
+        "728fda0ab07ceb44656de98ed585a3da4e8b2e5bb59e5389009bb87055d9ea66",
+        "c7a4724d1c4e71102cffa3e67815aceb2fa93ff5c26ee0bf76bec2394b5b31ec",
+        "46c42d87680f17c5c556d65e626f68af10d5dc32e6e77d32987fdaed33a2229d",
+        "fcbe0e353dfa4f2d26df29c8722f6a0dc69bc365f552e1745c46709ca0243f24",
+        "3d875745f1465df4051204837a8227351964e6862406ef1aa555fd55beee9bdf",
+        "14b0b474218dea835d26c17309d8acb3ea357f492a053e9c866358e6de3f1c93",
+        "0bf7cbf1cc8f97acf134e61ec9892967fcddc97ebb7aad9398e881e862b629df",
+        "2349a8d77454abd4adf2e891b986cbb75a354e9fff8924c06d0ec539c8d32d55",
+        "64bfcf7b5b3db4704dc477a412b369693f9e2f0d548af8a6fed299de78ba8831",
+        "92ba900cd2b674e1837468cb89e75ea19bab6ff4afd9cb67e6174057b2cb59ad",
+        "0ae0d8259d2ceacc55aca5e94fc70f7688f714c8e43f4f146ba3405d6d2434e4",
+        "ec98c13d886231705d5513ee6db55e9342ed60ffc30d155bdf129dc811fdf82d",
+        "f9b4f72a1db77454182cab38afb03bfea962de0eadfd83b4df995e5fd113ac66",
+        "dc70eda179496089c9f1ab3a3328149afd496780aca7735bdfc0e729abea811a"
+      ]
+    },
+    "q3-0-16384-20261119-budget-157": {
+      "weights": [
+        [
+          "model.safetensors",
+          2384234968,
+          1796865087718719918
+        ]
+      ],
+      "native_sha256": [
+        "f37bd6d1d02c6f3eccad654b6b44679d903b17b93fa71c735a3561b1997ae60a",
+        "f79d520c9032eb72cd6bf72fb82615749cd23fdd218db501430ba8964c29b884",
+        "380787135217f13772539833c540166e982bcd789e8a8a3cff973e707cdf44e7",
+        "4d5debd7f673ace2f3b18dcd19ffa19ea259c67459e98e2fcf871f1bdf6426e5",
+        "83847db27f478a50fe32531acc538772185e492a89789eeada5270feeb0ce1b3",
+        "ee6147c7d4436995ca7ed70625ad946eadc6fc8a2c5d3a403f7db4e394e67915",
+        "edf0ba10ebfb3d70b9a0bf7a50898ae81a23f3abdbd2acbb3e840603ddaed716",
+        "2da2a12cd5bdf1d7116196f43afdba01be70f4fdc21d611685459ca1348edd6d",
+        "92759dd384674c635f84fac4d5815dd67a58d34273c44cf7d4dbe6323ef71b07",
+        "97c4d0bc78899594e98e471491e38c58d216d5c56a96cc2dd745f2f2568845f6",
+        "8dcac7ecf92e923eb62b350237206cb5aa639dca4e1405e301c5021b80d69990",
+        "98dadbce718fad339cef173bd628751032aeaa113fee9080665ebb6222deef29",
+        "de96af52ac73549336ae7de624082d0b08baf95744b2c87dbb432615ce5555dd",
+        "3a868f18f54676783fed6ea60509de345706c5aee9492dec8e691605e7739122",
+        "a1e515cf01ea112d31f28aa6e2857cad5fd614b7f050f54c94b85f57f7e10ba4",
+        "49fa1ef91fc81367ed54146fe550b3b501eddc3fa6056a8c894c94e0b26e9582",
+        "e360cadb17b1430cefc3720c1c47e17b19bb5d54d1ddbb33b1166c78163dbe61",
+        "5d900ca06354c44d3ff160466602fa50d2eacde4af34b4550d5956a184f5bb0b",
+        "1c35e6d5e95d1333836d574e9957f857b4209329369356d87a901b0254aa006e",
+        "62dbf11289fb07207b0e1ff16057223e42f5485436dce6efd3309d9e62ffe22e",
+        "2f49d135bd9e39b55ffce82435bd32d5a82c035e2b4bbe8bfa43e9dcd0e20bfc",
+        "1538c56276975e6a070f664f8fdfd28f1fe5017cda8b96407c298e2d2b91762b",
+        "91c0eb89ab405f78ad6528e8089fcb004adc292f0ef9a0f97acac7eea507e3c5",
+        "c7cf0532b477d26c4ed8c255d9de5ea8fff10fd291ebdacaf0f023f18a29c308"
+      ]
+    },
+    "q3-75-16384-20261117-budget-157": {
+      "weights": [
+        [
+          "model.safetensors",
+          2384234968,
+          1796867758956191245
+        ]
+      ],
+      "native_sha256": [
+        "fa55521c6560c9db6ea241d85042c97ab2d424986e778d66070ea7c1248b042e",
+        "c901719fdfa3b24b77fa5530c40eb462ef057e62b2c72843d3929847d84582e5",
+        "921ab684188bad4e8b1c9f4d9b2fdca38c84397100ccf79821cd3047bfe9d477",
+        "32b89c960bd54030f6a9e31fdc54d13e4e963257d81cf0f163a2933a2f8bef02",
+        "0fe02b97d7d0ee8770fcf424428a681ae7a34b5d1a9f28946ca5f5cdb2c1bd35",
+        "06b5051a8e6a6abc639cca8984fecc2cace8c8aa3ecb2668f5c1899d012cdf9d",
+        "be10b208fdd78cd9375bad14fb350c4ef468b80eb256850d6e271a088a117d6c",
+        "31033826fd129cde205d7497eca864a3c17960eb137366f7cc5a066775895bd0",
+        "c4429dbb988004d81cf9bddfc00c9f9f80c7652b2012382cfc4b7f0e02ac719d",
+        "6b999688ada08d8b940ecaf44c07338690d997e65e863ddf50d965ed25e154ff",
+        "ebc3815f68a310f2abd311558c3c20e83db56e319098677c0f522598caf8313a",
+        "f9205bf51659c44be6af5438a9c893fc04f167b89770857fa438ee5399850e9b",
+        "90243041021b9bb48b228040ca068ee815a83603e8f093ae9b572832448635cb",
+        "013517cb1af8fdff6795c842359495cfe078b844016a3708c43969db13874d4b",
+        "e659dd1fd2c1b10c76177fc8d82279b146e945088ef2984f9142873d2c1da2f4",
+        "2b3d34f34fc19184a216d4076c8fea085a85297e6fcd85b1b6aa32986206e9a0",
+        "59fdab74faea6f6fe7de2d22c0c969cad241200e747c2b30082a40bf485c6e47",
+        "76d961874c286367e7a56a3f4d80f022930674af97d95f7f650c4bb324d6d23d",
+        "dc02f49c3dbc731a0c2985a7f3823d3a510efd590d00947b3b52bdbb0cba808b",
+        "25ec205324bf4007df728ad9ac3ff086fb13e9ce9bb01ec5612a96679adadf2d",
+        "2fe256ea12a1ea6bf0f78faa6eb863afbf7d31f1e2856875a9220c856a2a98f0",
+        "aad0c116df6a7b64bbba15d63aa026bbcdac0878804c1a3582b79411cf64fd43",
+        "c4a2f2ee052c3a3ccdeb5c26848cd28286fa4bc608776d9bb524c233dfca5b2e",
+        "7ee17465bd42f1287096955792c66d499220e83ba43b416cbacb66347b05f0c4"
+      ]
+    },
+    "q3-75-16384-20261118-budget-157": {
+      "weights": [
+        [
+          "model.safetensors",
+          2384234968,
+          1796874410125755407
+        ]
+      ],
+      "native_sha256": [
+        "058453b25fad535e7d5e3f206e475b131ccad9bccce467c6106d69b2ad1b936b",
+        "9b240e16b5364c9c2ed8f4140ba4e36167e2d16a595cc79bd7e1fe59fc198c4e",
+        "e24a7b0e5be796adec057fcb498fc3369484569f434cd4518a3b2c1a38c49064",
+        "e2ef93ee3724e5d59ef355e5fa5779300b043b65ec39bc977e41efe1cd5ae6fc",
+        "ff997525f0d0543dbac18a47e5b0343f423f3f3cfd6ced2bb66a498af37e386d",
+        "8624d40caaa5bb5e248de2d6a254d8131ff152ed59fbdc30e32050c9e82ba72a",
+        "8497c4d23596c792e843ddaab5ab5edadca6beae757485010cc019ccf535733d",
+        "16394638b54eebdd29eec4258dbfec8258a5b22eab50b0949e5c532fe5305110",
+        "e6788e101d999ca35cd58ce79276fe655bc0a378473c327ffbde65c2fb82cc0b",
+        "3cb19f11d86da3a8f7d3a5c2bfbe8181c9db02001fb13fe0db2f2dde5a2242ec",
+        "da507e7b720b742bf00c824ee28bf18f8e8bd02231bcea3da5f980bba1a71af5",
+        "ef51d2cfecfea233d2c35902efb4e62dc7392c00f3b03b8c7be8989692878c43",
+        "84099b9be7d8f03a8b2f3d8f6bbebc6c0f70fcda19634578dc692bf8a0345223",
+        "4c17a27e5209b7852fb0af83912ffba33f70fb5e5255af85cfd9365fe4c60789",
+        "ecdff79093d623520a3d40bf2e57d03e55b9f90eeecfa801700e64b47d8fc030",
+        "751a25ee45c2a5ea7262bc4261d8ec8283c70c963563ba4bd3d0c500483ae4c1",
+        "92d80b65ddf971555af2abf334dc0b36109b708a9474926249a8d4d2b15d9c11",
+        "4896312ea7880fba296c581b1030551bc2ebb398411020c6960ec87f2c150b80",
+        "ac4453c7752a46b90ac61fce52f7ed4ddde4c289b1fde4d7c4098c515dc2a16e",
+        "f786c29062c2216c4863712c4e848b2cbed9c2591309033f35ea65cc87c75ebf",
+        "77bf61b2bfbb1e5e0cce0ac18318fe4b29881b40e372a6d9ffa0301fa240f85f",
+        "e22226a81b631f047854436cdce66db1d9545b701d5e4478eb16462871aeade3",
+        "d253131152c418ffb2b68303390b1b5b87e90cb62c523cef025012c1e2ccfa41",
+        "dcbd0fb24346a808f43a68ccb02350d33019053d8312a88d417c610378966aec"
+      ]
+    },
+    "q3-75-16384-20261119-budget-157": {
+      "weights": [
+        [
+          "model.safetensors",
+          2384234968,
+          1796875618148224471
+        ]
+      ],
+      "native_sha256": [
+        "33b1369971d820aa503dc87e57340ccd0fdf6dcc0a01a2cfcb879ad80b93f9ec",
+        "1c2d6bffd245d14ecd3b8ffe5afba43a1018ae58a9eaf4a6e38bcf18e8680664",
+        "31f8aa1792540b62bb5413b851b68ffb05be9c84aef5b52b26ad079697062893",
+        "b69ca54a63647ba57b6d64c3be51ba6d47e751e747f4d104a9204fbb798ccdda",
+        "9cec4c3dc2683f154bd68bd6e4027f3aadf2fe1dda0bfdeee29ced44c41466e8",
+        "1c5c769d21b30e32212a500728b6a635cccadb1ef561c1944949bf3c6c12f7c3",
+        "2f7bcba7d7621e76fa5f389de45946c69618e5c3fb79429f64187092f1f175de",
+        "7db4678eaadb945dced7011525b28248d1f6afa7545f4865a869a41fb3f7f315",
+        "c8ea65a6a30b697b4713324198a53d31ea22a69673735b36009044e4957221bb",
+        "6f51e5c67c116051f0c7cfebaa11e3dace6b5c7ac368711a1084cf34269d7636",
+        "79ce574d4eb2b1a3cfb9a8069abf67ed29e92830f31a4af3f3aa236696d6415c",
+        "47935590e1e6cb3259a917737bba8179c72bc4ad3d1b9640eb2af330acc6e75a",
+        "163d89bebaa6c7639eb0a4058d1bb9dcd9a5f8b6b64cc90cdfdb2c3555ef8c42",
+        "c48b89e9e4fd08ba9db5877e5006e04a96c8a6690f8cc2e9c0b00ce234d1d872",
+        "bfc975d0f6f10fac6272f537d8a107d9323a2291cbe9548a9aed7d7c8832e2b8",
+        "8c95f48574b0e0c1baf18fa4ce0893d950759eb356385dd64eb657c6494b17ca",
+        "f0c4196470f943225b357dbeb6fce84f6237c0dc2e7a488efb20e9bd09d2907c",
+        "aac48f0c6af2a1a66fca8590b14fd5a76c35d64bb36f5a79c052c6f2bcc5afb9",
+        "5479f8564f8a5d043f8ea579b9623e7e46456042cf7d2847a34cfd33fc7284a2",
+        "34e972b3bc497a1171b8faa435f4d2fb39363a54e664113eee05f5cffd67c791",
+        "2b087ed5351cdbee9d196765399cc13551b8408a6c98760f7e432d9b925e4c57",
+        "383728956a1d747b8ff915335bfd0b23f816f2954870ba59f355d0bb6dd27dfa",
+        "c7e1dd53e6c8128e3b1ef5c69aa311652aa35b3178767166dec43e1b8d587ff6",
+        "79d686db4e2aa1d6ea17d8e335c323b1af742805410082c43d1fd16595a975f9"
+      ]
+    }
+  },
+  "prompt_sha256": {
+    "number_only": "3f4a254fcf66e5ffb3f829a290670cd3883cc1ebc60a1048e0f784f409847d4b",
+    "answer_box": "5fc1689205487b0581a7f8f921a59c3f07632f6c7a0baace443ba58d12ba9919",
+    "reasoning": "9fb6e5229a3328aa7a1009344c598891b9f4846f3a590bc19b6c1d2dad4c6d30",
+    "delimited": "3080003eaf291e64f1b6b1786646f736c09bad80e85622fa36baabc9fa44b333"
+  },
+  "evaluation": {
+    "batch": 16,
+    "max_new_tokens": 16384,
+    "greedy": true,
+    "seed": 20261117,
+    "max_generation_batch_tokens": 20000
+  },
+  "primary": "(mixed minus broad under delimited) minus (mixed minus broad under answer_box)",
+  "scope": "exploratory use of an existing held-out bank; prompts and primary contrast fixed before new generations",
+  "retention": "For each prompt, use the original student's correctness under that prompt. Report differences in retained and acquired answers per 100 questions, mixed minus broad.",
+  "git_commit": "archived-revision-85",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "gpus": []
+}

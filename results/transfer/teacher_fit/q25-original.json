@@ -1,0 +1,39 @@
+{
+  "name": "q25-original",
+  "inputs": {
+    "tokens_sha256": "a5a1818cafe36524a85d32ab9d92bc49dda157c254c7b742390015d4a5d02292",
+    "weights": [
+      [
+        "model.safetensors",
+        988097824,
+        1796650401482693726
+      ]
+    ],
+    "batch": 32,
+    "token_budget": 8192,
+    "loss_chunk": 128,
+    "reference": "q25-teacher"
+  },
+  "result": {
+    "retokenized_length_differences": 0,
+    "teacher": "q25-teacher",
+    "covered": {
+      "ce_nats": 1.9222853950832202,
+      "examples": 128,
+      "tokens": 1840
+    }
+  },
+  "seconds": 0.7721843738108873,
+  "git_commit": "archived-revision-90",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "gpus": [
+    "NVIDIA GeForce RTX 3090"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "scope": "GPU follow-ups, excluding preparation, reused baseline generations and CPU analysis. Stage windows overlap. GPU-hours sum recorded worker runtimes multiplied by their device counts.",
+  "gpu_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "retries": 0,
+  "all": {
+    "jobs": 149,
+    "start_utc": "2026-12-20T18:38:14+00:00",
+    "end_utc": "2026-12-22T08:42:03+00:00",
+    "elapsed_hours": 38.0638,
+    "gpu_hours": 135.3832
+  },
+  "stages": {
+    "prompt_matched": {
+      "jobs": 6,
+      "start_utc": "2026-12-20T18:38:14+00:00",
+      "end_utc": "2026-12-21T00:34:22+00:00",
+      "elapsed_hours": 5.9355,
+      "gpu_hours": 10.7767
+    },
+    "prompt_full": {
+      "jobs": 10,
+      "start_utc": "2026-12-20T18:38:14+00:00",
+      "end_utc": "2026-12-21T02:46:48+00:00",
+      "elapsed_hours": 8.1428,
+      "gpu_hours": 19.659
+    },
+    "train": {
+      "jobs": 40,
+      "start_utc": "2026-12-21T02:47:48+00:00",
+      "end_utc": "2026-12-22T05:15:40+00:00",
+      "elapsed_hours": 26.4644,
+      "gpu_hours": 43.8419
+    },
+    "evaluate": {
+      "jobs": 69,
+      "start_utc": "2026-12-21T03:18:45+00:00",
+      "end_utc": "2026-12-22T08:42:03+00:00",
+      "elapsed_hours": 29.3884,
+      "gpu_hours": 31.7121
+    },
+    "sample": {
+      "jobs": 24,
+      "start_utc": "2026-12-21T05:35:24+00:00",
+      "end_utc": "2026-12-21T16:54:01+00:00",
+      "elapsed_hours": 11.3103,
+      "gpu_hours": 29.3934
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "n": 180,
+  "counts": {
+    "tp": 77,
+    "tn": 98,
+    "fp": 0,
+    "fn": 5,
+    "same_value_or_both_unresolved": 171,
+    "same_correctness": 175
+  },
+  "disagreements": [
+    {
+      "code": "12fff08b96876a3b",
+      "manual": 4250,
+      "arm": "matched-0",
+      "kind": "neither",
+      "model": "q3-0-16384-20261118-budget-157",
+      "item": "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29",
+      "gold": 7990,
+      "automatic": null
+    },
+    {
+      "code": "8c36ecded1b6f55f",
+      "manual": 6900,
+      "arm": "matched-0",
+      "kind": "gain",
+      "model": "q3-0-16384-20261117-budget-157",
+      "item": "18e9110e12fefb7b69a782a9ef3835e8cd0c95ca3f8be3638b62e1866390d71d",
+      "gold": 6900,
+      "automatic": null
+    },
+    {
+      "code": "ce9d07a704360565",
+      "manual": 3111,
+      "arm": "full-0",
+      "kind": "gain",
+      "model": "q3-0-16384-20261117-kl-157",
+      "item": "2ecb23a9222e68214d90e38e04fea265d464040c95c2a894cb00069b13efbaa0",
+      "gold": 3100,
+      "automatic": null
+    },
+    {
+      "code": "7da6be36a459291c",
+      "manual": 32800,
+      "arm": "full-0",
+      "kind": "gain",
+      "model": "q3-0-16384-20261120-kl-157",
+      "item": "a2feb76eba6e659abe5f3c489d1b16c9e107e4ef4f26bb0770097bc09a2dd913",
+      "gold": 32800,
+      "automatic": null
+    },
+    {
+      "code": "6ca0b7f42908ff61",
+      "manual": 38720,
+      "arm": "full-0",
+      "kind": "neither",
+      "model": "q3-0-16384-20261118-kl-157",
+      "item": "e5a8cf647435679b190411ab5debe6af96fbee37b0d293ace9341a6a16f52f87",
+      "gold": 38720,
+      "automatic": null
+    },
+    {
+      "code": "974724a6e452869e",
+      "manual": 7800,
+      "arm": "matched-0",
+      "kind": "gain",
+      "model": "q3-0-16384-20261117-budget-157",
+      "item": "ceaa9931d12672b7c43c803d2f948eb538429a7d0d6adc21be11a6702fd454d0",
+      "gold": 7800,
+      "automatic": null
+    },
+    {
+      "code": "a72e30f669531bd4",
+      "manual": 16710,
+      "arm": "full-0",
+      "kind": "neither",
+      "model": "q3-0-16384-20261117-kl-157",
+      "item": "289fe18805fdf86423be3d1a0b5430267e043cb7994a408faa592a5028322995",
+      "gold": 17010,
+      "automatic": null
+    },
+    {
+      "code": "e570b9e5a8848120",
+      "manual": 12600,
+      "arm": "full-0",
+      "kind": "gain",
+      "model": "q3-0-16384-20261117-kl-157",
+      "item": "a0e465ea446d6befb8471280eee354131e8c9e21c9329076c1bea4bd5cc823c7",
+      "gold": 12600,
+      "automatic": null
+    },
+    {
+      "code": "13fa1b5f909ed5ff",
+      "manual": 3600,
+      "arm": "matched-0",
+      "kind": "gain",
+      "model": "q3-0-16384-20261117-budget-157",
+      "item": "6de911afc0bda3b39600b1be632bce9a25a37cf7129a8c0e8b8f95b7a67a5267",
+      "gold": 4410,
+      "automatic": null
+    }
+  ],
+  "scope": "Unweighted results describe the stratified audit sample only."
+}

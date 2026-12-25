@@ -1,0 +1,1557 @@
+{
+  "items": {
+    "3d449bf4de8f497c165a1e30733980d7f28982a0d1eb4a7d41eaffbe416e048a": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "0a0dabb4ec7f39fc0da679f62de26bc9afa3359a69440509abf89a67725526c1": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "813c7d3a16d5e37d596dfbd916648fd1de0c65268c37679206216fa070660989": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "a8ffe7b6e6bbbe38cb5d02f53ddfe6e4719fe1260095df779ae9c584a8115725": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "3cda794b480a81e7b9ad1a223f08afca3ead1106bd547fafb70122ef6d77549a": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "97f1b1a5379bebb9e68967c601d7215750fd43e2d4cc27703344719791aac2ae": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "7c3967a8cdb266fdcbf45f715b310801063c9ecdeb0e37d7804c4d569a008975": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "58dfdf3cbdf83dfac7d0f811687ca6ae1263ebbeeb63732134f4814917c0076d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "ba864feb949b9350bc620c61b6af491be6ccf5b0b3cb625ad9efafef155fb36b": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "07efdfa25472af37e275e9c49a4d3cf8e4feaacacfdfe076ad7b32dc7931bf23": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "e18e93d9510e1d55a40f63a836d873f944846919184caf3ca9eb06dcc89d0345": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "c0a01146f0771517d3f6d17b86d02c65b4f7158ef9a6ad386a010e2ad3bbf4cf": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "1c9877bdbe40dd3e16b3863a3b4be50947783574c5ca20da85cd3ccb517ac38f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "42f5fdbfdd28a9b4d4cda05ca86a6b891ff1840b730a9f4ca54e74e953185352": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "351c99813259b6ddd2192027c8217d5ad1205df8d873993ab38997fb4225cfea": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "ceaa9931d12672b7c43c803d2f948eb538429a7d0d6adc21be11a6702fd454d0": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "1cb2e93f52f34bed307847a0c4b6a4a80742de89c7ef6a488c5ab2d462c2a2ba": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "83c4bb660a35b677841cfd954889e0e0938502ee9d3f6813d19da30fb6613c6b": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "31fc5d5c639291d5cef3df4d345e6d378677a2b007972b1e556506135bcba96c": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "608dcfba9464e2d7950c464bdb36fde3291f92c3a986a066c41d8099b3bc96a7": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "971abbe98f81d1cda9ac4c4b4d96487fbf32651be847469ac625aac9d362f55b": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "97076592c3c75d6c278c5eb58b836f2192e912e53234d7e60e4f1645f222e47d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "2579fb74c6ce03e3a7d26ba5887cac8db8a4681bc075a38e091b536c43596c62": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "d2a329cf6a2b52c4925103cdd447053b87b547b49467b36d525c2d2937cea659": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "319b5fd1254cfffaac7fb8e61cb05cce9d24b36a505703ec926c1441b6ee3832": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "be09af783f56ff53336f4c5ec50839fad784a6b77bb2eef9e58f6347024d96d8": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "f0998df49729a358cf0ab891bb8794feb53c027d6fb2068cdf4735b01c705fbb": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "5f6f53e6aa4ecd093c8f22d93c782d7ed3924a076accc343233dfdf0b391ccdd": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "66e161d75dda06618241e830b077a20363bc575ec9e910c43615dd58d0645fc6": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "c0f0390685c5a87670d5395bd933f68111c9bcd5f416ce735be166373dddce2f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "92eec34365b82ca6f449f40c8e51a5b86d5fbcc69c87da5f26ff12d569584449": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "4b8f3d487f03570127e2c43e6b078c4c32e3c247239043bfa04336b89fa3d6d6": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "7ea2dd48a1b03ebc28f3b1933a3c0658d1e81ced404ebe85cd1eab58fefa001f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "e0ccfbb153c72a574ba379457ed2c49793640abcff7592688e99f6f643362825": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "249919f500d4ddde1e1d3fe0ccc9f6a2c9cfac839ec312a799690195297ae33d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "8384abd3c9afad984d566110f6b4c460f69ae7811fd3763360ed99db87b6395c": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "8b546f18638513139c09b519bc73af74c6242c03decf7aaea535cc25288a4df4": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "5309d92726302a7de19045562a410f79a688177f0f7e57ad1db20fe6b5f166f3": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "9947d775cf9ca262d370bed6961540dbadb0ca1002bbb61b2baf80720116f67e": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "20c6d199bf5240d01d6375b50b00ad42aae3404bae6b8b9a1af7ed8a24348f2d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "d9282fd59eb52e32a02cc7f82ca9945b5d0ed879e685526b66750c35f4aff25f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "12e79b8fd7e654355833c9e99d6426b6fabb69dc21b79c119eedffeac586c5f8": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "57e8eba24b2f9e84a0fe07e00d72f82bbb57c08ebd3a79d4d04b37abff30910e": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "a50a6d51a4af90b49900b441733452daa8d4dcea161c71ecad4ca7a09c7a11d9": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "71f49d283947edad95345b2474d9442a8078ef49501af2cb893d03a959b0dff8": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "ddd8c5325a1759f924ef62ea15f8d8f56dab60b591634db8762300503c631aaf": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "8d69c1b858da0b4d78000c667f7bf2c364eedb556399756e69f2d04764cf281d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "365b313ab8e95d30d8118be4e8d30959defd0f89bab36d1791a668b3351b9fde": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "954f33a93a1fa645bdabda239ea4312f0b1294b8b000dd9ab8ad2ba02e6d70fc": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "a5cdbd759d80265edb98b321935951d0415619b1111e6702b63d1c2c22d183d1": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "93236b75a43d9c5aafcee70c8ea54d93c11d9cfedd01c8c008746d9246a94fc2": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "4fcc8343fcbfc72fa5fa73311fd9f1551475bf7d25c2648f1e73ae47607941bf": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "5e47f9c62f69589eff602d98062689759282dea86c0a4a02e037ce03f47b29b8": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "8d3073eb29bea087d4754a15cb88fd08a6234f8f636c3233ca1a982734be2c9c": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "b6fd454dd58d8028198c879c2e07a1b05845b12dd472333f778fe307861e116f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "27a7d55d087b0b4998496ccfae849d1e481d5e505adf5e5efd05817c4fe8bbc2": {
+      "correct": true,
+      "number_only": true,
+      "strict": true,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "b89ffb99042c23587bb1a867a19706cc266fd341d57385e25bb5642dca369eb3": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "a805fb8199622dd2fe19cd00af642382d2e53aa4a3fdfa6e47e521cd5ad09ec1": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "1158131584ccbd63032968e7ab8e4beb0f5a76a8639ce400ffa68e7700ef4407": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "a2d58b0966b3e03f242acde2f263d94266447609c584d7d1f8d26fd81bb2f64d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "2a5561cb4af3fb0a78eccedb56c95159fad55ae0af607b97b00fabddf429c080": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "5e37c3c1f40990c370b799a9c0e9b0fe85db82031cef89ed50d462a38207ce95": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "f8771bd33c3fd935fc8a8d25cb99bd4d94af59ba5030877dae8b5a55d76cc1dd": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "c2e6373bc79ea832dd44a27e5495db0fe38655203da0188929518683a296c760": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "70adbdf2e7f120d2672c670544f58d517005c6c4af791b085902ed4df7d59d3b": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "382add801532896ef469a90883266c1909e09bf24b0c1fe53e86f831a5478225": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "9caae9f3c6cd7f39de106f055fbe30852e383292d6dd76cc7f5fd41ce84d6db6": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "3e5b5b14548ef5075f54ee3bd1d707efeb00f28ee256a041db953c630bdadca7": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "90cdffccbbc5b01a0869ad65c2fcf7e831921dccc6fef9e07e472c70381a90a7": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "7a9de1c258fa69d12cb996daf26f556fcea1471839c51bc7abe80342b9dc16dc": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "688da956edcab11258ce0bd389f53ad8ac6799898e16bc7c7f910e6cd8b016b2": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "66029137570fa2ff97dbee536b0447c830a385f09e0d79d4c531d92bc96fef46": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "e0d11f6fff50602835ae4a0de95b510ec5bf23ce60e3fdf192b6d6d4fea45475": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "3edf4fd86b53f21aa81138db7edad85fe0bf40b107ce444f1e841459417975b8": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "18e9110e12fefb7b69a782a9ef3835e8cd0c95ca3f8be3638b62e1866390d71d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "ad887da5a021c158bd34464a14257a467c716b1f12c72250583c0e3ade510b19": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "bdf5739709109e45d0a3f3b31b42224ea617cd9f9c377191ce1461d00a058118": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "bcb13bc70521ab61909c774c0b771941edd1400b6502fbd6d6f6ca477c392361": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "509fd7c33cf65abd78f5ffed9b48a948494a9641ddad968dcebe1f64a4156bc6": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "f94bf5cd00f4cbdbe96b282024ebb63193670e7d68e98169d4756570d3b4a979": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "1b13d59d5b743eec4342c0ef53d82d32bfc419a2cbeccfcc77943f3ec892a717": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "99445d35ab3d387e9db0b31f056d7c37a3c42d87f81c18f03ea195fb099829ca": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "f3097fb6ecc734d8aa75b19acdd428147ff7bbf9a86f8807c6a7697f9440a7b5": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "0935939aa33548cf268995621912f99914f646c9a26350ba9550cfbf3cc0aadc": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "cfc005bb81262aae0d5fd34d48811df08dbd226fa443aff4c12f9d4b4a647289": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "e1855b70b4fdfd3333369e278f20ac669842268dbe9cc9ed936b23f97ff65213": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "85eb3df282a55bef2d252ee6c4f81e342e36af4c051d593165bf70a3723879a3": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "fb3ea1199c39df930661699c7bd95743dffb6d30f907edbee86b00addd7ce9de": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "8e7203da74d20cadb294f6474814fc02000dfc96be9fc8a8cd6155e3e7aa6eaa": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "bf36f947fc62af9d74fd55a9a52336333c91bb344e055dee21a63aa484c90eb0": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "8bcea9489b39ba746557cab5acf647e0f2ac0dd6a6af6cdb2f0f1b6c5ed529db": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "a5689b49352510ef6b0452d690c9d72ed3ab3f768edd00decdf5d3e419695acf": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "4716292660e7933380473fd6e6b9f2baf826e62aa5530d163556aa2109145dee": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "bed6b901f351fd1e6120b1c015d07d1a7e0ec8193ad062ca8ff5fe79ea451888": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "a8939f28c44e89ee249b2277218b4832a40ca26da0f881a6e87d7218508d4c27": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "e9caf9e868473f4e413309c6e1a7403c971014776e87adc86ba25922575ae51e": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "33857dd2fdee9ab65b884e4932960019dab7c8090370505b5b8a87731ef28166": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "604be92d18022daaffe36b5ebb58a3cc9e50b2981104fb73e1da50f411331580": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "58585d5b0cce984900d3fdc3ce9cb41f94acb149fa343a95a27e73f1d4040584": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "cf8667f4073bdb2bdd9c88f440adc2af31c031f092dd6ab39fd3ee67b9f41984": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "ead63d963df40fa2eef64c1a4acb73e675155b5772b4bbdf992c2ce02a1bb2e9": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "fb40c700a894efa9a4eb8badb06309e42b07303d718f8e7dd2e4bc4228e5ae98": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "328399bd2dd991bdf5df92f6f91a02cb4cdd284f0034438e2f66b329afccf26c": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "9d4981df12e43de864e534d99f51ed65ed727f1552b8a43d0958aab0b2f18f80": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "c634c70f33989e2164c96efa8c8b4aea8c79c020aa2891dd88216a3c54e83474": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "d7dd5d53ac52684153173774b2cc214e4bab7f2220726f805ff3b7ad990573df": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "32f68f5957242c27d1b91fe141cc019f22a5a38ef450ebafe676a660016c8edf": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "f40cb76fe91201effb9c16bee01f05978417d0a86c719cde192eb0d8d2cf7e3c": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "c82593ae3d452a74013711bc0a539d992c73337ac904021faf3bc3dc4e96ec6d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "86474f5421694c5e5634295189b19fc530240ed92ca65923e2e510befc88a9bb": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "08b2d5aed00941c8d0558c9ccb80aa14e4b77e5a59ebbbcbe3e16de6b6ea9138": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "63b07791d57e0d746788ce6560533e7ecd52f679934d2119e36d6bc3161386ff": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "695a63a0e19f1e269bcb64c0045591a8e1ddbb11dba80eb38cd8671ec9c3e3ef": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "55fd3d7663f2a94d337865eebc3fa3a0c4c81df88d1a696b04c8f495c7cd366e": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "f85817a8a102a4ea4b70cabfa777aec1a4ff15e52f4ca1c83efca640d4ef1aec": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "622a1d1d301e5ab0bac5b4ed5e25ec7790bc56c53eb44a62fe4959dc05b81d06": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "780301e710f39ae745103a1273eb0fd073e33b31cbd6ee8936fac6bab2b56a05": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "4dc99759f6440c230c2e6a30b6db0c7e0d5102a66354355734bfbdedc3c53188": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "a4dc5f6612a4e6ccae92dc55f1f8e96b2bfbc6c1ed98fe0768ae5a88603e8e98": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "addacb8af5a83569023611b094ebc220fed1c627a19361cddc09d77a3fcdc7ad": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "791b97d526f9c5122b922ace6352c01d65f4d27727e6e670f92d12869abffb1f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "85541115365e19938547bbcd0265c5796114427cb102cb1c239f69f07d25fedd": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "e5a8cf647435679b190411ab5debe6af96fbee37b0d293ace9341a6a16f52f87": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "8420e1f98504adce729884ab1d58d9ceca9338ac2032a36408c072d611939106": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "0806cd5505447dc2c9132ea49ccb2b257a0fbe797fd7656f1ca006fef6c1738f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "c6fe61e57ce18535c6dc43790f055e8b8dad09b1eefbdac682a343ded3d130fb": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "95e7f9d7a318b0068842b4dc360e092611315b45edd0db45572ab798cc2f3a8d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "1be4e5c2a2a7c6a885e8e17d05d72a74757a01c8af09d8286a6b9c70af13f2b1": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "10fed163bbe972474285a35e1b0d4e17a5e77cabeb6f7ba270f6f299eaa65860": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "1e88717a4f27b76bc38d375fb19550d2fbc59981053667feb03284179c16c47b": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "860875f00ded9b9b365ac195a3536e7c458c6f700f0a4e6d11977158bed0c098": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "b8af411ebf3a8706608b72ad6549450e18063aaa1fec5923482934963e78acce": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "91fa63895367e43fe884ff03d4de11cd5695fdb352859f09477aad8800bbd43f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "f42d4befd5ff5a2a1c08652582516d3e6eaa38fc90702fb938f4689bea4b91eb": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "3b491b0cb3f9180fdc0366c009d72dfad71f1970c499f560bfffadd07f18a566": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "6ee89331ed1ac46574abdea0a0d5f23ef5fb4d74557dae3083c378109fdeb10c": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "019f13643e8416cf0130d4f5573946f51868239efc7611470a7be887bdb498a9": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "b5cb4b7509b94d87f27a338daa3aef4c6fc87bab2329bcb8aa9229d0c29a1f73": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "6de911afc0bda3b39600b1be632bce9a25a37cf7129a8c0e8b8f95b7a67a5267": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "f3d6a7614e231e0574b0fe68c90f5ce604249696def833e4a0a992b05770daca": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "45a3e34175f8d8ba1f32dc43a0be804abe66c35a0ad3251aca269f353e77dea4": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "cbe60b444a0472630f4cca928f4b78928393e326b3bc6a3ba36b5daa65f821d0": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "3b0cc162b56684862589155cdc98e6c16d641143be066c89edce3536b865cd05": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "71e4fd4cfba701fd2b38c11451754cb388a446f248e78a6f42c2b0a5476bb5a5": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "94945dc76fe86d37b5fe8c6125acbe9bf31a8dce8a3e2fe1c6415c6066dadcbc": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "59dfcf2e3d3ecb0b681420dfc71721719890619d4624e86d82e4f67306580a28": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "a25b0bd2a9dbb96bcd54357abdfa44f2152f02f094c4e458d327e11a008cf59b": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "e69415a883ca33ada7740240880bfad5934d6f41094687c38a61b8fe0feb3f19": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "b36c1bc63a5300e0dcbd1c7b07daa8460c6956a10f3578da48e0023823e920af": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "f19fdb9e7febd0c4f63c3507795ef21ce1bfe52346d115b04801d670d7179626": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "4f3e53a2a2e11d1f2ce4468366e06f2b361ab4ab60045f9d32a6ad61ab8e7886": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "4cf7ab69760dc424ac5721069cb9ddca193d40345aa3ad31de2e384903e11a21": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "142cc3aedff71c2dc72556bc4e73e7236aea2daa84d06c2a7d89217f0c4f59a9": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "3ac36f649f4aa3d9cedbeaa9caa7039e6996d93036e683d1db0b5245ae18cb02": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "517e11b25918483324dd35a888abbcea2c4c943966a3aaa19834dd500c081fec": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "20d4693bda6aab3f8a6941f23ff1361188ba60425334bc11c3d39c6c1dce966d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "53d11b9d44400e3dc74f0b75c47b6170d56f4ee5edc7f40e13b3aebf676b586a": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "5b087de46fd1270496f1d144ff370bb7f39c5bc6257c7b94cd976b7eda23b135": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "650f03159d41cc8d47e8638fc9a6b09e218d161aa1d303bf56abb1d8b9a8b7d7": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "788b7d06f64b093ab950fe2e27a772a318c94f3ab40c7aec8576fc50680dd711": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "43577d476be69f892f3f499a1433ce94f2197a107e06c5432c639fa274669c2a": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "be58a11c77e79ffe7e55607f84f24a62619032f792ac0b63496287a3f8675490": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "289fe18805fdf86423be3d1a0b5430267e043cb7994a408faa592a5028322995": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "e336cba428dfc1979653aa2bb10de27622cfc28dabf38a52fb3d934563a9973f": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "f220d7432cc821181d84c84ecfdb19fb996605ab3a22ad9183e1ad7a3a313b59": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "ad5d7145802d5ef0103e5a23b1fb0cfd70d4b9c53603292ed530b1291cbf9a86": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "159e878e63d4d990b4269722b7dc1f259351ee3e9b5ca6ceebcacc27c8c26cdf": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "4d07d773230f08284d9eacf106b2b14aa312a63bba12f39b1ce38abbaedfa4e1": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "44922df6361f6b74de4a58a45101566932abd54754dbe486406830f9284d3119": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "71d99f639165e7ac90778c6103a9324b0cf147cb0beab4dc17bafa4e2e0f714d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "f6d541913ffee075a5debd440f61902370ee28613b93d749fab145bd068e3af6": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "4d9cfb8bab533a79e62882e2dbd1fc18926ca07b75d98eaed6c9fae175fe0282": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "2cb63fba8c539278d9f18367ca7f199c1065366630926936dad5ffad0124334c": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "5a7417f827f9cc3fc1011853b6a029ea47afc7047b3c61ada020ebe15a9db2d9": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "2ecb23a9222e68214d90e38e04fea265d464040c95c2a894cb00069b13efbaa0": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "848a8132c68a88e50add41bcaa7ae94e821660295b51521e85af2cef63b68ef7": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "30387d120cfc0b0e061d370357309efd74571728d39694e705a1066007b925f6": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "8b9411e9b15498a24e271370c6c516a4ad7d91bb626f4354399a1a4cf3d910e4": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "a2feb76eba6e659abe5f3c489d1b16c9e107e4ef4f26bb0770097bc09a2dd913": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "eb87c7d61e12558fa028b4e8dab7f7670ffbd9f7655148a192a62e728e9b9c5e": {
+      "correct": true,
+      "number_only": true,
+      "strict": true,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "b475254dbad8899567b0aaa9ee7c7bf2fc6459760ca120aae08ac65ce83e062d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "40d5a77e13a574a576aa055e032ffccf4f905903f0483f9e43a29877ab2898e3": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "3e10dd360a3ce6a8beffa49d65e92b8edf93d10e4635f9ae0b08c84673737956": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "26249133de86db1c62e881a23666da038d974994593a550e14d4a6c77fa99484": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "1480c95bca9e61312d31a3da849de6845a645e27250fcb299d332dc6a0edd26d": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "b36bc1eac03bee38bf77f8e05bdb41d0a281c05f71fa3884cab3df850c92d847": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "756579b17095f13950ab1f2a8e19076b64fa1d1778d23f09d8b8cabae5a7bb81": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 4,
+      "capped": false
+    },
+    "70c4a111bb0f053ed23b205f57a09e776d7049c6874e8fbc65fe047b8ab24a70": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 3,
+      "capped": false
+    },
+    "f84f6b50adfac44619a785781209d3c67fafc36caa87a7b37758c49a75767fae": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 6,
+      "capped": false
+    },
+    "0f914f173fec01e773a06be84e94d0f1de32db5b97f29c2b375fa0e669576e20": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    },
+    "a0e465ea446d6befb8471280eee354131e8c9e21c9329076c1bea4bd5cc823c7": {
+      "correct": false,
+      "number_only": true,
+      "strict": false,
+      "unresolved": false,
+      "tokens": 5,
+      "capped": false
+    }
+  },
+  "teacher_ce": {
+    "science": 0.3503180813667265,
+    "format": 0.3792236261577492,
+    "all": 0.35871165116359977
+  },
+  "git_commit": "archived-revision-86",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "gpus": [
+    "NVIDIA GeForce RTX 3090"
+  ]
+}

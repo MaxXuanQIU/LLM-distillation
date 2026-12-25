@@ -1,0 +1,5126 @@
+{
+  "dev": [
+    {
+      "id": "505c56efdef748971c0a13cc8e2fc9b43cd964386a1d13d5490218e36d385084",
+      "gold": 688,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 311,
+        "capped": false
+      }
+    },
+    {
+      "id": "571082073a529905beb3990bb5d0da0176086076cc900ed585ff42b28ce41eb7",
+      "gold": 22184,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 230,
+        "capped": false
+      }
+    },
+    {
+      "id": "d814e83776e13f0f90bcb6187fb97dd6dfaaa890ed0a9505c385fd898f13e7ae",
+      "gold": 6125,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 266,
+        "capped": false
+      }
+    },
+    {
+      "id": "e978c880b827a46ccd034900f161df301e4ab6f6b17d4a4418799819a1ff0593",
+      "gold": 26640,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 259,
+        "capped": false
+      }
+    },
+    {
+      "id": "4fcf342f524f977b7b36eb73c8a4869f22ec84936e3b493bf30fbaba3d1f73e7",
+      "gold": 420,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 316,
+        "capped": false
+      }
+    },
+    {
+      "id": "07e4b274e06ab364a7781b49fd4720cc8c8aa66ec118b57cceb13337e5f3f151",
+      "gold": 3750,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "dcf184de192c396803cc5600b57c370d15478ed55d1afa67eea9cf43ca3d9f20",
+      "gold": 10584,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 271,
+        "capped": false
+      }
+    },
+    {
+      "id": "5954dcd05f84b9f66042d0e528eb9734dd1bca8d836ca21e3635b77444fb6fea",
+      "gold": 6490,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 386,
+        "capped": false
+      }
+    },
+    {
+      "id": "5c0cea0cbd3b1b88b16ae60e71845dad30c5e6c101bcfa5dfd77a6b4d577645c",
+      "gold": 85,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 308,
+        "capped": false
+      }
+    },
+    {
+      "id": "e05766de021c418e2499da89c7d8903db0c2cf30d15847cc262b7a1c9f023cfd",
+      "gold": 7560,
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 225,
+        "capped": false
+      }
+    },
+    {
+      "id": "ff01986b8ad2e1077f4b3a70f24a8460287896d4ab131ad01ac9a21c81107580",
+      "gold": 19920,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 325,
+        "capped": false
+      }
+    },
+    {
+      "id": "420660903c81dc2d7983a392fbfde9b6aba77e281ec93193231ccf41d6bc3a76",
+      "gold": 4720,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 367,
+        "capped": false
+      }
+    },
+    {
+      "id": "3a6d249e14a6e4f6d6d61836fa157ed5d17ee567fcd40555615ce5586d17e218",
+      "gold": 705,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 313,
+        "capped": false
+      }
+    },
+    {
+      "id": "f703ee0ed74537d59cdafd84eaf888ca52348fb9612806215df7a75009a1b246",
+      "gold": 1230,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 226,
+        "capped": false
+      }
+    },
+    {
+      "id": "a3b14efe86ccb621a350200d57f56e7ed4798fd53c2850bfa65b01119134b930",
+      "gold": 48576,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 231,
+        "capped": false
+      }
+    },
+    {
+      "id": "e06814658b0c67d5252fd1cb9c0e725468b780fbc4b751df4958fe29fdd531e0",
+      "gold": 15540,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 259,
+        "capped": false
+      }
+    },
+    {
+      "id": "71e8123f8a0177ba24d66e1e4ff43a880910fff73cd18ea8f0e74f9bd637e164",
+      "gold": 66,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 307,
+        "capped": false
+      }
+    },
+    {
+      "id": "b27d28aba390fb653c0f0122483a3ca6ee8b70bbb71b1403712c9b07813c7029",
+      "gold": 9520,
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 227,
+        "capped": false
+      }
+    },
+    {
+      "id": "77d36ca4c2f003756b4d81671814c10d2381029ee173767b39ddbc39a45b8eec",
+      "gold": 44800,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 334,
+        "capped": false
+      }
+    },
+    {
+      "id": "ffdb2c61c7baead0c1c269c312605746284bf0f9aa7ad70332a325e85a26786c",
+      "gold": 9620,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 369,
+        "capped": false
+      }
+    },
+    {
+      "id": "46bd7cad8012012740e4d0d0e248f2adac7cfc58403e26c348923a09360dbbab",
+      "gold": 680,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 310,
+        "capped": false
+      }
+    },
+    {
+      "id": "887ddef2c09f96d36aed86b8d30150aa51c408f1f61f6bfaf9fc86834fac4791",
+      "gold": 640,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "e8635c67edd6a7d154232b83b6e18cef7fee2b12730d3b8751beb7fb268a0356",
+      "gold": 7020,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 252,
+        "capped": false
+      }
+    },
+    {
+      "id": "7b1982d283704a4db11e5532d14bf8614674adb5b5fb7382a998b921e083d1ef",
+      "gold": 6300,
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 369,
+        "capped": false
+      }
+    },
+    {
+      "id": "0339daf21304d95209ab50d4887597c59a25b3aefcf3bd1a4cb01a2ce593478f",
+      "gold": 680,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 314,
+        "capped": false
+      }
+    },
+    {
+      "id": "793496cfcac58fca6cb78a742df221be698f676cb0e4130e4c2edbfa971c5572",
+      "gold": 6424,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 228,
+        "capped": false
+      }
+    },
+    {
+      "id": "7724f82441489f11971e48808d15c374d4992395019365c135be20b824de5b1b",
+      "gold": 8496,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 252,
+        "capped": false
+      }
+    },
+    {
+      "id": "22408c1c738929ee3828a38dc6d009a6057aaa12d26612451efe20ba62b7ac4b",
+      "gold": 36520,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 280,
+        "capped": false
+      }
+    },
+    {
+      "id": "1be250ed1335e03cf447ba2210a5574c90637a251b0628cd34ff047e35ea071f",
+      "gold": 595,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 306,
+        "capped": false
+      }
+    },
+    {
+      "id": "bc4be67498cdf043b2cf522ff8584b002a008d0c4d53b91388b6fb64f977b8f6",
+      "gold": 20304,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 230,
+        "capped": false
+      }
+    },
+    {
+      "id": "e7c6908acff7c24d3016570caa4b5aacc7965547a0dea05f1b1c3b002f5e6a15",
+      "gold": 61440,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 314,
+        "capped": false
+      }
+    },
+    {
+      "id": "35f05addaa090d24428171eb8227ec281940a58ce66abeba2e46587acdb029cd",
+      "gold": 16240,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 251,
+        "capped": false
+      }
+    },
+    {
+      "id": "460896d28426ddb9403fac040449cbc2d95efbc2c1aa68d750ef33122846f9c1",
+      "gold": 110,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 316,
+        "capped": false
+      }
+    },
+    {
+      "id": "7d72e0033b49ba831486b35b1b40e23d532228c9cea6ad5fb39f93282cc7e506",
+      "gold": 3528,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 227,
+        "capped": false
+      }
+    },
+    {
+      "id": "c0f68c1c482f087f35789a627dff2a233806dfa20548d3587b7bc0e89eebff25",
+      "gold": 2312,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 225,
+        "capped": false
+      }
+    },
+    {
+      "id": "343698ba16bec97a0a1f267633ca851f6ed274fe9a7109a307a0f07dea884378",
+      "gold": 11840,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 259,
+        "capped": false
+      }
+    },
+    {
+      "id": "4cf07a1e3bad487df13c37d2904e7980cdead3689c3bed2808b996ee485341ec",
+      "gold": 840,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 314,
+        "capped": false
+      }
+    },
+    {
+      "id": "5248ea5b563e51da7ff6816b7b6ef7506b325fab09237414a7bada8ca95a1507",
+      "gold": 10440,
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 229,
+        "capped": false
+      }
+    },
+    {
+      "id": "fc1f96199410e77ff2fc51ce49c56683b0a48135082b5cd6683b5c2a34ba4122",
+      "gold": 16320,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 273,
+        "capped": false
+      }
+    },
+    {
+      "id": "0c7fc233946a5c64caa97fa5c691d124a990afcd8474bbe0d8bc2116e1b0a95a",
+      "gold": 25080,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 280,
+        "capped": false
+      }
+    },
+    {
+      "id": "ff9f680813ece876aa4b49d0fdfd6c0c6b48026d1c73ea05570dbbfbb9b1667f",
+      "gold": 684,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 312,
+        "capped": false
+      }
+    },
+    {
+      "id": "8e5722ed3575a4048f887f84a3111dc7c0ac8bedecb8c622dc1dc67d7910a199",
+      "gold": 9758,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 227,
+        "capped": false
+      }
+    },
+    {
+      "id": "9c8270b1f3deafa6cb78df8234b8155741a20d5c952c0288f9ddf1f9fbd88f9e",
+      "gold": 55566,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 244,
+        "capped": false
+      }
+    },
+    {
+      "id": "c3b89000b4d66d60155c74bbcedc5e80b62e4af5d8b95773c5ad19f0f9aeb944",
+      "gold": 21150,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 249,
+        "capped": false
+      }
+    },
+    {
+      "id": "3cc4e84e1f510cf431c500c817134f5aa48ae419292d3df229df9bbc8f21deb9",
+      "gold": 320,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 314,
+        "capped": false
+      }
+    },
+    {
+      "id": "63e19a40582207b4bed217275d48cec47bc3bd1b004ea1780029ceb5ae3ac3cb",
+      "gold": 2397,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 226,
+        "capped": false
+      }
+    },
+    {
+      "id": "e9364c5b65974f5479c0592f6d0c65911b621426e196b8aeb38286ec6cb39a3e",
+      "gold": 6912,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 283,
+        "capped": false
+      }
+    },
+    {
+      "id": "23549a7ca7672e89f4e6d0f5504a0f413c69308ba5cbe4712b21f96dc881a323",
+      "gold": 1750,
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 370,
+        "capped": false
+      }
+    },
+    {
+      "id": "8d4f44f23ec4ccb61db8a1db92c071e6133f654e30d8a6ca8d24a9f727b23a66",
+      "gold": 440,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 312,
+        "capped": false
+      }
+    },
+    {
+      "id": "3313a8f490cbe173b35d93e22cff46634c3a374803ba1725411e42a984736d0e",
+      "gold": 13068,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "d7306eb50ecc333d801472d937a7a362a441f4ade4917f3ee83af744167dd487",
+      "gold": 32805,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 257,
+        "capped": false
+      }
+    },
+    {
+      "id": "5cd74cc04770bbb017b8f7c16c1056bdf79c3248d64b354328d4192a4bf696b9",
+      "gold": 10320,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 372,
+        "capped": false
+      }
+    },
+    {
+      "id": "a5229a06f4abfb0db7aaf6947ec53b74728da525b15aba321cd473e2a119cc73",
+      "gold": 39,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 314,
+        "capped": false
+      }
+    },
+    {
+      "id": "631936d64e62d9c3af6438293763add8ac96703d614822fa7f3a5b0027108288",
+      "gold": 3280,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 223,
+        "capped": false
+      }
+    },
+    {
+      "id": "236ffc26464538362624c059fd2b00d70b72f30b1218c27a0b4bf3a62e559a8e",
+      "gold": 4752,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 285,
+        "capped": false
+      }
+    },
+    {
+      "id": "a28fee408dcde0360b9fd6fbf81b10bebc7f81d5de738fb2966d526e1ef09568",
+      "gold": 10750,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "df9f564d7dc4e397ba116ee8664227ad9a0110d5a1863f156d16924dec40cd08",
+      "gold": 280,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 302,
+        "capped": false
+      }
+    },
+    {
+      "id": "82dd7a34206342f3e935d7dfe80c9fd03efc2f7a5b9dedd946f99365ca55654e",
+      "gold": 19800,
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": true,
+        "tokens": 252,
+        "capped": false
+      }
+    },
+    {
+      "id": "f680cce661f0a51a9579a91c15f76a77c2dfecb03b9d124eec8daf5f1c302702",
+      "gold": 1680,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 288,
+        "capped": false
+      }
+    },
+    {
+      "id": "49b72028b307ac97c729a971c1b8c7ee6c80468185aeb5f16678ae11593495e8",
+      "gold": 36080,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 285,
+        "capped": false
+      }
+    },
+    {
+      "id": "7b99d4df17a33f4ba8e21e758d60611d922bd8cf88db50f1fdfdbcac3c279d8f",
+      "gold": 1106,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 317,
+        "capped": false
+      }
+    },
+    {
+      "id": "6a87deee0a223560cd474142082481864f117e4ce4db83a87be596085ea84796",
+      "gold": 5610,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 228,
+        "capped": false
+      }
+    },
+    {
+      "id": "7419f2f7c971868852f3c3af70219e98797956a6b587675e94eddf6567f4c17d",
+      "gold": 864,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 248,
+        "capped": false
+      }
+    },
+    {
+      "id": "67461e3102aae80a55edf39fdae41cda9c7d8930e76d5adbbfae74c970cdf5de",
+      "gold": 26460,
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      },
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 373,
+        "capped": false
+      }
+    }
+  ],
+  "confirm": [
+    {
+      "id": "3d449bf4de8f497c165a1e30733980d7f28982a0d1eb4a7d41eaffbe416e048a",
+      "gold": 784,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 252,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "0a0dabb4ec7f39fc0da679f62de26bc9afa3359a69440509abf89a67725526c1",
+      "gold": 12936,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 267,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "813c7d3a16d5e37d596dfbd916648fd1de0c65268c37679206216fa070660989",
+      "gold": 12480,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 241,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "a8ffe7b6e6bbbe38cb5d02f53ddfe6e4719fe1260095df779ae9c584a8115725",
+      "gold": 25900,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "3cda794b480a81e7b9ad1a223f08afca3ead1106bd547fafb70122ef6d77549a",
+      "gold": 664,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 305,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "97f1b1a5379bebb9e68967c601d7215750fd43e2d4cc27703344719791aac2ae",
+      "gold": 6930,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 252,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "7c3967a8cdb266fdcbf45f715b310801063c9ecdeb0e37d7804c4d569a008975",
+      "gold": 4320,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 270,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "58dfdf3cbdf83dfac7d0f811687ca6ae1263ebbeeb63732134f4814917c0076d",
+      "gold": 27200,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "ba864feb949b9350bc620c61b6af491be6ccf5b0b3cb625ad9efafef155fb36b",
+      "gold": 784,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 306,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "07efdfa25472af37e275e9c49a4d3cf8e4feaacacfdfe076ad7b32dc7931bf23",
+      "gold": 36603,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 257,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "e18e93d9510e1d55a40f63a836d873f944846919184caf3ca9eb06dcc89d0345",
+      "gold": 35275,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 274,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "c0a01146f0771517d3f6d17b86d02c65b4f7158ef9a6ad386a010e2ad3bbf4cf",
+      "gold": 7800,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 332,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "1c9877bdbe40dd3e16b3863a3b4be50947783574c5ca20da85cd3ccb517ac38f",
+      "gold": 136,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 290,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "42f5fdbfdd28a9b4d4cda05ca86a6b891ff1840b730a9f4ca54e74e953185352",
+      "gold": 6900,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "351c99813259b6ddd2192027c8217d5ad1205df8d873993ab38997fb4225cfea",
+      "gold": 70551,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 308,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "ceaa9931d12672b7c43c803d2f948eb538429a7d0d6adc21be11a6702fd454d0",
+      "gold": 7800,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 332,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "1cb2e93f52f34bed307847a0c4b6a4a80742de89c7ef6a488c5ab2d462c2a2ba",
+      "gold": 864,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 306,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "83c4bb660a35b677841cfd954889e0e0938502ee9d3f6813d19da30fb6613c6b",
+      "gold": 4350,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 258,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "31fc5d5c639291d5cef3df4d345e6d378677a2b007972b1e556506135bcba96c",
+      "gold": 2331,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 230,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "608dcfba9464e2d7950c464bdb36fde3291f92c3a986a066c41d8099b3bc96a7",
+      "gold": 2880,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 332,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "971abbe98f81d1cda9ac4c4b4d96487fbf32651be847469ac625aac9d362f55b",
+      "gold": 671,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 305,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false
+      }
+    },
+    {
+      "id": "97076592c3c75d6c278c5eb58b836f2192e912e53234d7e60e4f1645f222e47d",
+      "gold": 3843,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 255,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "2579fb74c6ce03e3a7d26ba5887cac8db8a4681bc075a38e091b536c43596c62",
+      "gold": 2960,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 237,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "d2a329cf6a2b52c4925103cdd447053b87b547b49467b36d525c2d2937cea659",
+      "gold": 11050,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 334,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "319b5fd1254cfffaac7fb8e61cb05cce9d24b36a505703ec926c1441b6ee3832",
+      "gold": 142,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 306,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "be09af783f56ff53336f4c5ec50839fad784a6b77bb2eef9e58f6347024d96d8",
+      "gold": 2380,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 254,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "f0998df49729a358cf0ab891bb8794feb53c027d6fb2068cdf4735b01c705fbb",
+      "gold": 16856,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 302,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "5f6f53e6aa4ecd093c8f22d93c782d7ed3924a076accc343233dfdf0b391ccdd",
+      "gold": 14280,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 352,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "66e161d75dda06618241e830b077a20363bc575ec9e910c43615dd58d0645fc6",
+      "gold": 852,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 256,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "c0f0390685c5a87670d5395bd933f68111c9bcd5f416ce735be166373dddce2f",
+      "gold": 8526,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 255,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "92eec34365b82ca6f449f40c8e51a5b86d5fbcc69c87da5f26ff12d569584449",
+      "gold": 472,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 198,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "4b8f3d487f03570127e2c43e6b078c4c32e3c247239043bfa04336b89fa3d6d6",
+      "gold": 10880,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 334,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "7ea2dd48a1b03ebc28f3b1933a3c0658d1e81ced404ebe85cd1eab58fefa001f",
+      "gold": 574,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 304,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "e0ccfbb153c72a574ba379457ed2c49793640abcff7592688e99f6f643362825",
+      "gold": 19656,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 267,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "249919f500d4ddde1e1d3fe0ccc9f6a2c9cfac839ec312a799690195297ae33d",
+      "gold": 576,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 234,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "8384abd3c9afad984d566110f6b4c460f69ae7811fd3763360ed99db87b6395c",
+      "gold": 5040,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 332,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "8b546f18638513139c09b519bc73af74c6242c03decf7aaea535cc25288a4df4",
+      "gold": 852,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 303,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "5309d92726302a7de19045562a410f79a688177f0f7e57ad1db20fe6b5f166f3",
+      "gold": 5372,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "9947d775cf9ca262d370bed6961540dbadb0ca1002bbb61b2baf80720116f67e",
+      "gold": 3744,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 312,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "20c6d199bf5240d01d6375b50b00ad42aae3404bae6b8b9a1af7ed8a24348f2d",
+      "gold": 12300,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "d9282fd59eb52e32a02cc7f82ca9945b5d0ed879e685526b66750c35f4aff25f",
+      "gold": 100,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 302,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "12e79b8fd7e654355833c9e99d6426b6fabb69dc21b79c119eedffeac586c5f8",
+      "gold": 3692,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 259,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "57e8eba24b2f9e84a0fe07e00d72f82bbb57c08ebd3a79d4d04b37abff30910e",
+      "gold": 7168,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 313,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "a50a6d51a4af90b49900b441733452daa8d4dcea161c71ecad4ca7a09c7a11d9",
+      "gold": 11250,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 334,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "71f49d283947edad95345b2474d9442a8078ef49501af2cb893d03a959b0dff8",
+      "gold": 403,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 304,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "ddd8c5325a1759f924ef62ea15f8d8f56dab60b591634db8762300503c631aaf",
+      "gold": 2420,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 259,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "8d69c1b858da0b4d78000c667f7bf2c364eedb556399756e69f2d04764cf281d",
+      "gold": 2250,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 214,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "365b313ab8e95d30d8118be4e8d30959defd0f89bab36d1791a668b3351b9fde",
+      "gold": 11520,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 328,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "954f33a93a1fa645bdabda239ea4312f0b1294b8b000dd9ab8ad2ba02e6d70fc",
+      "gold": 174,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 301,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "a5cdbd759d80265edb98b321935951d0415619b1111e6702b63d1c2c22d183d1",
+      "gold": 4032,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 252,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "93236b75a43d9c5aafcee70c8ea54d93c11d9cfedd01c8c008746d9246a94fc2",
+      "gold": 4096,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 234,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "4fcc8343fcbfc72fa5fa73311fd9f1551475bf7d25c2648f1e73ae47607941bf",
+      "gold": 15910,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "5e47f9c62f69589eff602d98062689759282dea86c0a4a02e037ce03f47b29b8",
+      "gold": 585,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 306,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 19,
+        "capped": false
+      }
+    },
+    {
+      "id": "8d3073eb29bea087d4754a15cb88fd08a6234f8f636c3233ca1a982734be2c9c",
+      "gold": 10325,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 257,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "b6fd454dd58d8028198c879c2e07a1b05845b12dd472333f778fe307861e116f",
+      "gold": 1664,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 233,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "a793375f9344eacf7c8433d6f7099a4fcb070a317166036358719798e4da3b29",
+      "gold": 7990,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 326,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "27a7d55d087b0b4998496ccfae849d1e481d5e505adf5e5efd05817c4fe8bbc2",
+      "gold": 24,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 298,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "b89ffb99042c23587bb1a867a19706cc266fd341d57385e25bb5642dca369eb3",
+      "gold": 3672,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "a805fb8199622dd2fe19cd00af642382d2e53aa4a3fdfa6e47e521cd5ad09ec1",
+      "gold": 10368,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 309,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "1158131584ccbd63032968e7ab8e4beb0f5a76a8639ce400ffa68e7700ef4407",
+      "gold": 11200,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "a2d58b0966b3e03f242acde2f263d94266447609c584d7d1f8d26fd81bb2f64d",
+      "gold": 1027,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 310,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "2a5561cb4af3fb0a78eccedb56c95159fad55ae0af607b97b00fabddf429c080",
+      "gold": 3570,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 255,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "5e37c3c1f40990c370b799a9c0e9b0fe85db82031cef89ed50d462a38207ce95",
+      "gold": 62720,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 279,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "f8771bd33c3fd935fc8a8d25cb99bd4d94af59ba5030877dae8b5a55d76cc1dd",
+      "gold": 6400,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 326,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "c2e6373bc79ea832dd44a27e5495db0fe38655203da0188929518683a296c760",
+      "gold": 300,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "70adbdf2e7f120d2672c670544f58d517005c6c4af791b085902ed4df7d59d3b",
+      "gold": 6090,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 255,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "382add801532896ef469a90883266c1909e09bf24b0c1fe53e86f831a5478225",
+      "gold": 30723,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 280,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "9caae9f3c6cd7f39de106f055fbe30852e383292d6dd76cc7f5fd41ce84d6db6",
+      "gold": 4320,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 325,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "3e5b5b14548ef5075f54ee3bd1d707efeb00f28ee256a041db953c630bdadca7",
+      "gold": 1248,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 308,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "90cdffccbbc5b01a0869ad65c2fcf7e831921dccc6fef9e07e472c70381a90a7",
+      "gold": 15120,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 263,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "7a9de1c258fa69d12cb996daf26f556fcea1471839c51bc7abe80342b9dc16dc",
+      "gold": 4212,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 250,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "688da956edcab11258ce0bd389f53ad8ac6799898e16bc7c7f910e6cd8b016b2",
+      "gold": 4300,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 330,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 8,
+        "capped": false
+      }
+    },
+    {
+      "id": "66029137570fa2ff97dbee536b0447c830a385f09e0d79d4c531d92bc96fef46",
+      "gold": 196,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 307,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "e0d11f6fff50602835ae4a0de95b510ec5bf23ce60e3fdf192b6d6d4fea45475",
+      "gold": 5724,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "3edf4fd86b53f21aa81138db7edad85fe0bf40b107ce444f1e841459417975b8",
+      "gold": 11520,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 264,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "18e9110e12fefb7b69a782a9ef3835e8cd0c95ca3f8be3638b62e1866390d71d",
+      "gold": 6900,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 332,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "ad887da5a021c158bd34464a14257a467c716b1f12c72250583c0e3ade510b19",
+      "gold": 24,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 305,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "bdf5739709109e45d0a3f3b31b42224ea617cd9f9c377191ce1461d00a058118",
+      "gold": 7560,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 252,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "bcb13bc70521ab61909c774c0b771941edd1400b6502fbd6d6f6ca477c392361",
+      "gold": 34506,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 235,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "509fd7c33cf65abd78f5ffed9b48a948494a9641ddad968dcebe1f64a4156bc6",
+      "gold": 1120,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 330,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "f94bf5cd00f4cbdbe96b282024ebb63193670e7d68e98169d4756570d3b4a979",
+      "gold": 624,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 246,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "1b13d59d5b743eec4342c0ef53d82d32bfc419a2cbeccfcc77943f3ec892a717",
+      "gold": 1458,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 292,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "99445d35ab3d387e9db0b31f056d7c37a3c42d87f81c18f03ea195fb099829ca",
+      "gold": 15435,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 234,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "f3097fb6ecc734d8aa75b19acdd428147ff7bbf9a86f8807c6a7697f9440a7b5",
+      "gold": 3850,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 327,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "0935939aa33548cf268995621912f99914f646c9a26350ba9550cfbf3cc0aadc",
+      "gold": 160,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 299,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "cfc005bb81262aae0d5fd34d48811df08dbd226fa443aff4c12f9d4b4a647289",
+      "gold": 486,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 283,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "e1855b70b4fdfd3333369e278f20ac669842268dbe9cc9ed936b23f97ff65213",
+      "gold": 2610,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 207,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "85eb3df282a55bef2d252ee6c4f81e342e36af4c051d593165bf70a3723879a3",
+      "gold": 3800,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 332,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "fb3ea1199c39df930661699c7bd95743dffb6d30f907edbee86b00addd7ce9de",
+      "gold": 216,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 305,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "8e7203da74d20cadb294f6474814fc02000dfc96be9fc8a8cd6155e3e7aa6eaa",
+      "gold": 7242,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "bf36f947fc62af9d74fd55a9a52336333c91bb344e055dee21a63aa484c90eb0",
+      "gold": 1920,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 229,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "8bcea9489b39ba746557cab5acf647e0f2ac0dd6a6af6cdb2f0f1b6c5ed529db",
+      "gold": 9680,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 332,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "a5689b49352510ef6b0452d690c9d72ed3ab3f768edd00decdf5d3e419695acf",
+      "gold": 190,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 302,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "4716292660e7933380473fd6e6b9f2baf826e62aa5530d163556aa2109145dee",
+      "gold": 24480,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 257,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "bed6b901f351fd1e6120b1c015d07d1a7e0ec8193ad062ca8ff5fe79ea451888",
+      "gold": 33792,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 226,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "a8939f28c44e89ee249b2277218b4832a40ca26da0f881a6e87d7218508d4c27",
+      "gold": 6160,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 330,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "e9caf9e868473f4e413309c6e1a7403c971014776e87adc86ba25922575ae51e",
+      "gold": 1224,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 326,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "33857dd2fdee9ab65b884e4932960019dab7c8090370505b5b8a87731ef28166",
+      "gold": 8140,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "604be92d18022daaffe36b5ebb58a3cc9e50b2981104fb73e1da50f411331580",
+      "gold": 3500,
+      "confirm": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "58585d5b0cce984900d3fdc3ce9cb41f94acb149fa343a95a27e73f1d4040584",
+      "gold": 4140,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 330,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "cf8667f4073bdb2bdd9c88f440adc2af31c031f092dd6ab39fd3ee67b9f41984",
+      "gold": 104,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 299,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "ead63d963df40fa2eef64c1a4acb73e675155b5772b4bbdf992c2ce02a1bb2e9",
+      "gold": 136,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 249,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "fb40c700a894efa9a4eb8badb06309e42b07303d718f8e7dd2e4bc4228e5ae98",
+      "gold": 7200,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 237,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "328399bd2dd991bdf5df92f6f91a02cb4cdd284f0034438e2f66b329afccf26c",
+      "gold": 4400,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 326,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "9d4981df12e43de864e534d99f51ed65ed727f1552b8a43d0958aab0b2f18f80",
+      "gold": 1078,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 234,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "c634c70f33989e2164c96efa8c8b4aea8c79c020aa2891dd88216a3c54e83474",
+      "gold": 17480,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 267,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "d7dd5d53ac52684153173774b2cc214e4bab7f2220726f805ff3b7ad990573df",
+      "gold": 52650,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 294,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "32f68f5957242c27d1b91fe141cc019f22a5a38ef450ebafe676a660016c8edf",
+      "gold": 20100,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "f40cb76fe91201effb9c16bee01f05978417d0a86c719cde192eb0d8d2cf7e3c",
+      "gold": 495,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 281,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "c82593ae3d452a74013711bc0a539d992c73337ac904021faf3bc3dc4e96ec6d",
+      "gold": 280,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 246,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "86474f5421694c5e5634295189b19fc530240ed92ca65923e2e510befc88a9bb",
+      "gold": 28160,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 316,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "08b2d5aed00941c8d0558c9ccb80aa14e4b77e5a59ebbbcbe3e16de6b6ea9138",
+      "gold": 160,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 318,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "63b07791d57e0d746788ce6560533e7ecd52f679934d2119e36d6bc3161386ff",
+      "gold": 132,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 376,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "695a63a0e19f1e269bcb64c0045591a8e1ddbb11dba80eb38cd8671ec9c3e3ef",
+      "gold": 11438,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 257,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "55fd3d7663f2a94d337865eebc3fa3a0c4c81df88d1a696b04c8f495c7cd366e",
+      "gold": 7200,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 314,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "f85817a8a102a4ea4b70cabfa777aec1a4ff15e52f4ca1c83efca640d4ef1aec",
+      "gold": 8740,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 326,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "622a1d1d301e5ab0bac5b4ed5e25ec7790bc56c53eb44a62fe4959dc05b81d06",
+      "gold": 1134,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 307,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "780301e710f39ae745103a1273eb0fd073e33b31cbd6ee8936fac6bab2b56a05",
+      "gold": 6300,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 255,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "4dc99759f6440c230c2e6a30b6db0c7e0d5102a66354355734bfbdedc3c53188",
+      "gold": 1827,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 235,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "a4dc5f6612a4e6ccae92dc55f1f8e96b2bfbc6c1ed98fe0768ae5a88603e8e98",
+      "gold": 3250,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 330,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "addacb8af5a83569023611b094ebc220fed1c627a19361cddc09d77a3fcdc7ad",
+      "gold": 210,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 301,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "791b97d526f9c5122b922ace6352c01d65f4d27727e6e670f92d12869abffb1f",
+      "gold": 21294,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 257,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "85541115365e19938547bbcd0265c5796114427cb102cb1c239f69f07d25fedd",
+      "gold": 18304,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 308,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "e5a8cf647435679b190411ab5debe6af96fbee37b0d293ace9341a6a16f52f87",
+      "gold": 38720,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 341,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "8420e1f98504adce729884ab1d58d9ceca9338ac2032a36408c072d611939106",
+      "gold": 42,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 303,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "0806cd5505447dc2c9132ea49ccb2b257a0fbe797fd7656f1ca006fef6c1738f",
+      "gold": 7992,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "c6fe61e57ce18535c6dc43790f055e8b8dad09b1eefbdac682a343ded3d130fb",
+      "gold": 14400,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 313,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "95e7f9d7a318b0068842b4dc360e092611315b45edd0db45572ab798cc2f3a8d",
+      "gold": 5500,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 332,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "1be4e5c2a2a7c6a885e8e17d05d72a74757a01c8af09d8286a6b9c70af13f2b1",
+      "gold": 304,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 294,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "10fed163bbe972474285a35e1b0d4e17a5e77cabeb6f7ba270f6f299eaa65860",
+      "gold": 10152,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 260,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "1e88717a4f27b76bc38d375fb19550d2fbc59981053667feb03284179c16c47b",
+      "gold": 48195,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 317,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "860875f00ded9b9b365ac195a3536e7c458c6f700f0a4e6d11977158bed0c098",
+      "gold": 4160,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 327,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "b8af411ebf3a8706608b72ad6549450e18063aaa1fec5923482934963e78acce",
+      "gold": 696,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 306,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 7,
+        "capped": false
+      }
+    },
+    {
+      "id": "91fa63895367e43fe884ff03d4de11cd5695fdb352859f09477aad8800bbd43f",
+      "gold": 16016,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 259,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "f42d4befd5ff5a2a1c08652582516d3e6eaa38fc90702fb938f4689bea4b91eb",
+      "gold": 2376,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 232,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "3b491b0cb3f9180fdc0366c009d72dfad71f1970c499f560bfffadd07f18a566",
+      "gold": 10800,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 328,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "6ee89331ed1ac46574abdea0a0d5f23ef5fb4d74557dae3083c378109fdeb10c",
+      "gold": 435,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 305,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "019f13643e8416cf0130d4f5573946f51868239efc7611470a7be887bdb498a9",
+      "gold": 1104,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "b5cb4b7509b94d87f27a338daa3aef4c6fc87bab2329bcb8aa9229d0c29a1f73",
+      "gold": 36864,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 319,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "6de911afc0bda3b39600b1be632bce9a25a37cf7129a8c0e8b8f95b7a67a5267",
+      "gold": 4410,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 413,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "f3d6a7614e231e0574b0fe68c90f5ce604249696def833e4a0a992b05770daca",
+      "gold": 320,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 242,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "45a3e34175f8d8ba1f32dc43a0be804abe66c35a0ad3251aca269f353e77dea4",
+      "gold": 1536,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 255,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "cbe60b444a0472630f4cca928f4b78928393e326b3bc6a3ba36b5daa65f821d0",
+      "gold": 7488,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 237,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "3b0cc162b56684862589155cdc98e6c16d641143be066c89edce3536b865cd05",
+      "gold": 14400,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false
+      }
+    },
+    {
+      "id": "71e4fd4cfba701fd2b38c11451754cb388a446f248e78a6f42c2b0a5476bb5a5",
+      "gold": 300,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 327,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "94945dc76fe86d37b5fe8c6125acbe9bf31a8dce8a3e2fe1c6415c6066dadcbc",
+      "gold": 276,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 283,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "59dfcf2e3d3ecb0b681420dfc71721719890619d4624e86d82e4f67306580a28",
+      "gold": 4224,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 245,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "a25b0bd2a9dbb96bcd54357abdfa44f2152f02f094c4e458d327e11a008cf59b",
+      "gold": 2000,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 327,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "e69415a883ca33ada7740240880bfad5934d6f41094687c38a61b8fe0feb3f19",
+      "gold": 1216,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 311,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "b36c1bc63a5300e0dcbd1c7b07daa8460c6956a10f3578da48e0023823e920af",
+      "gold": 8064,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "f19fdb9e7febd0c4f63c3507795ef21ce1bfe52346d115b04801d670d7179626",
+      "gold": 9450,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 269,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "4f3e53a2a2e11d1f2ce4468366e06f2b361ab4ab60045f9d32a6ad61ab8e7886",
+      "gold": 630,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 323,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "4cf7ab69760dc424ac5721069cb9ddca193d40345aa3ad31de2e384903e11a21",
+      "gold": 182,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 283,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "142cc3aedff71c2dc72556bc4e73e7236aea2daa84d06c2a7d89217f0c4f59a9",
+      "gold": 520,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 252,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "3ac36f649f4aa3d9cedbeaa9caa7039e6996d93036e683d1db0b5245ae18cb02",
+      "gold": 7800,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 237,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "517e11b25918483324dd35a888abbcea2c4c943966a3aaa19834dd500c081fec",
+      "gold": 16450,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "20d4693bda6aab3f8a6941f23ff1361188ba60425334bc11c3d39c6c1dce966d",
+      "gold": 474,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 301,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "53d11b9d44400e3dc74f0b75c47b6170d56f4ee5edc7f40e13b3aebf676b586a",
+      "gold": 5406,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 262,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "5b087de46fd1270496f1d144ff370bb7f39c5bc6257c7b94cd976b7eda23b135",
+      "gold": 55080,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 235,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "650f03159d41cc8d47e8638fc9a6b09e218d161aa1d303bf56abb1d8b9a8b7d7",
+      "gold": 15960,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 334,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "788b7d06f64b093ab950fe2e27a772a318c94f3ab40c7aec8576fc50680dd711",
+      "gold": 406,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 281,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 9,
+        "capped": false
+      }
+    },
+    {
+      "id": "43577d476be69f892f3f499a1433ce94f2197a107e06c5432c639fa274669c2a",
+      "gold": 12400,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 257,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "be58a11c77e79ffe7e55607f84f24a62619032f792ac0b63496287a3f8675490",
+      "gold": 12900,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 239,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "289fe18805fdf86423be3d1a0b5430267e043cb7994a408faa592a5028322995",
+      "gold": 17010,
+      "confirm": {
+        "correct": false,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "e336cba428dfc1979653aa2bb10de27622cfc28dabf38a52fb3d934563a9973f",
+      "gold": 138,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 302,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "f220d7432cc821181d84c84ecfdb19fb996605ab3a22ad9183e1ad7a3a313b59",
+      "gold": 6440,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 255,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "ad5d7145802d5ef0103e5a23b1fb0cfd70d4b9c53603292ed530b1291cbf9a86",
+      "gold": 26880,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 239,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "159e878e63d4d990b4269722b7dc1f259351ee3e9b5ca6ceebcacc27c8c26cdf",
+      "gold": 6210,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 330,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "4d07d773230f08284d9eacf106b2b14aa312a63bba12f39b1ce38abbaedfa4e1",
+      "gold": 238,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 299,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 14,
+        "capped": false
+      }
+    },
+    {
+      "id": "44922df6361f6b74de4a58a45101566932abd54754dbe486406830f9284d3119",
+      "gold": 21924,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 264,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "71d99f639165e7ac90778c6103a9324b0cf147cb0beab4dc17bafa4e2e0f714d",
+      "gold": 1100,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 228,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "f6d541913ffee075a5debd440f61902370ee28613b93d749fab145bd068e3af6",
+      "gold": 3600,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 330,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "4d9cfb8bab533a79e62882e2dbd1fc18926ca07b75d98eaed6c9fae175fe0282",
+      "gold": 288,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 307,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "2cb63fba8c539278d9f18367ca7f199c1065366630926936dad5ffad0124334c",
+      "gold": 4140,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 259,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "5a7417f827f9cc3fc1011853b6a029ea47afc7047b3c61ada020ebe15a9db2d9",
+      "gold": 19208,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 307,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "2ecb23a9222e68214d90e38e04fea265d464040c95c2a894cb00069b13efbaa0",
+      "gold": 3100,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 327,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "848a8132c68a88e50add41bcaa7ae94e821660295b51521e85af2cef63b68ef7",
+      "gold": 720,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 224,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "30387d120cfc0b0e061d370357309efd74571728d39694e705a1066007b925f6",
+      "gold": 7050,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 255,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "8b9411e9b15498a24e271370c6c516a4ad7d91bb626f4354399a1a4cf3d910e4",
+      "gold": 1404,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 230,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "a2feb76eba6e659abe5f3c489d1b16c9e107e4ef4f26bb0770097bc09a2dd913",
+      "gold": 32800,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 333,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "eb87c7d61e12558fa028b4e8dab7f7670ffbd9f7655148a192a62e728e9b9c5e",
+      "gold": 290,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 307,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "b475254dbad8899567b0aaa9ee7c7bf2fc6459760ca120aae08ac65ce83e062d",
+      "gold": 180,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 248,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "40d5a77e13a574a576aa055e032ffccf4f905903f0483f9e43a29877ab2898e3",
+      "gold": 37908,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 335,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "3e10dd360a3ce6a8beffa49d65e92b8edf93d10e4635f9ae0b08c84673737956",
+      "gold": 700,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 323,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "26249133de86db1c62e881a23666da038d974994593a550e14d4a6c77fa99484",
+      "gold": 21,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 274,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 4,
+        "capped": false
+      }
+    },
+    {
+      "id": "1480c95bca9e61312d31a3da849de6845a645e27250fcb299d332dc6a0edd26d",
+      "gold": 16058,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 257,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "b36bc1eac03bee38bf77f8e05bdb41d0a281c05f71fa3884cab3df850c92d847",
+      "gold": 140,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 213,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 3,
+        "capped": false
+      }
+    },
+    {
+      "id": "756579b17095f13950ab1f2a8e19076b64fa1d1778d23f09d8b8cabae5a7bb81",
+      "gold": 14400,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 337,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "70c4a111bb0f053ed23b205f57a09e776d7049c6874e8fbc65fe047b8ab24a70",
+      "gold": 322,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 305,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "f84f6b50adfac44619a785781209d3c67fafc36caa87a7b37758c49a75767fae",
+      "gold": 2508,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 259,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    },
+    {
+      "id": "0f914f173fec01e773a06be84e94d0f1de32db5b97f29c2b375fa0e669576e20",
+      "gold": 6860,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 273,
+        "capped": false
+      },
+      "dev": {
+        "correct": false,
+        "number_only": true,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 5,
+        "capped": false
+      }
+    },
+    {
+      "id": "a0e465ea446d6befb8471280eee354131e8c9e21c9329076c1bea4bd5cc823c7",
+      "gold": 12600,
+      "confirm": {
+        "correct": true,
+        "number_only": false,
+        "strict": false,
+        "unresolved": false,
+        "tokens": 334,
+        "capped": false
+      },
+      "dev": {
+        "correct": true,
+        "number_only": true,
+        "strict": true,
+        "unresolved": false,
+        "tokens": 6,
+        "capped": false
+      }
+    }
+  ]
+}

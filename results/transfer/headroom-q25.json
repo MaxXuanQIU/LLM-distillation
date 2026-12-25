@@ -1,0 +1,37 @@
+{
+  "eligible": true,
+  "covered_delta": 0.046875,
+  "arc_delta": 0.578125,
+  "by_task": {
+    "science": {
+      "n": 64,
+      "gained": 6,
+      "lost": 0,
+      "delta": 0.09375
+    },
+    "format": {
+      "n": 64,
+      "gained": 0,
+      "lost": 0,
+      "delta": 0.0
+    },
+    "general": {
+      "n": 64,
+      "gained": 46,
+      "lost": 2,
+      "delta": 0.6875
+    },
+    "rule": {
+      "n": 32,
+      "gained": 0,
+      "lost": 0,
+      "delta": 0.0
+    },
+    "arc": {
+      "n": 128,
+      "gained": 75,
+      "lost": 1,
+      "delta": 0.578125
+    }
+  }
+}

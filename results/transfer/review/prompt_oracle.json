@@ -1,0 +1,21 @@
+{
+  "scope": "Retrospective recovery against the broad-only answer-box baseline. The any-prompt count uses gold answers and permits a different prompt for each order-question pair.",
+  "full": {
+    "lost_at_answer_box": 271,
+    "recovered_by_fixed_prompt": {
+      "number_only": 20,
+      "reasoning": 115,
+      "delimited": 34
+    },
+    "recovered_by_any_prompt": 130
+  },
+  "matched": {
+    "lost_at_answer_box": 201,
+    "recovered_by_fixed_prompt": {
+      "number_only": 4,
+      "reasoning": 64,
+      "delimited": 7
+    },
+    "recovered_by_any_prompt": 68
+  }
+}

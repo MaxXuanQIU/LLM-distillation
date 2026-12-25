@@ -1,0 +1,32 @@
+{
+  "as_of_utc": "2026-12-08T06:03:04.719998+00:00",
+  "seeds": {
+    "20261117": {
+      "prompts_done": 541,
+      "strict_prompts": 255,
+      "max_final_prompts": 255,
+      "instructions_done": 834,
+      "strict_instructions": 479,
+      "max_final_instructions": 479
+    },
+    "20261118": {
+      "prompts_done": 528,
+      "strict_prompts": 249,
+      "max_final_prompts": 262,
+      "instructions_done": 818,
+      "strict_instructions": 479,
+      "max_final_instructions": 495
+    },
+    "20261119": {
+      "prompts_done": 464,
+      "strict_prompts": 216,
+      "max_final_prompts": 293,
+      "instructions_done": 719,
+      "strict_instructions": 427,
+      "max_final_instructions": 542
+    }
+  },
+  "original_instructions": 570,
+  "original_prompts": 317,
+  "interpretation": "Observed correct is a lower bound. The upper bound counts every unscored requirement or prompt as correct."
+}

@@ -1,0 +1,137 @@
+{
+  "model": "q25-teacher",
+  "scope": "exploratory after seeing native split scores",
+  "splits": {
+    "dev": {
+      "n": 64,
+      "conditions": {
+        "dev": {
+          "correct": 6,
+          "number_only": 64,
+          "strict": 6,
+          "unresolved": 0,
+          "capped": 0,
+          "tokens": 324,
+          "mean_tokens": 5.0625,
+          "median_tokens": 5.0
+        },
+        "confirm": {
+          "correct": 53,
+          "number_only": 4,
+          "strict": 0,
+          "unresolved": 1,
+          "capped": 0,
+          "tokens": 17061,
+          "mean_tokens": 266.578125,
+          "median_tokens": 276.5
+        }
+      },
+      "answer_box_minus_no_explanation": {
+        "correct": {
+          "difference": 73.4375,
+          "ci95": [
+            60.9375,
+            84.375
+          ]
+        },
+        "tokens": {
+          "difference": 261.515625,
+          "ci95": [
+            240.796484375,
+            280.046875
+          ]
+        },
+        "number_only": {
+          "difference": -93.75,
+          "ci95": [
+            -98.4375,
+            -87.5
+          ]
+        },
+        "strict": {
+          "difference": -9.375,
+          "ci95": [
+            -17.1875,
+            -3.125
+          ]
+        }
+      },
+      "gained": 48,
+      "lost": 1,
+      "unchanged_companions": 64,
+      "companions": 64
+    },
+    "confirm": {
+      "n": 192,
+      "conditions": {
+        "dev": {
+          "correct": 21,
+          "number_only": 192,
+          "strict": 21,
+          "unresolved": 0,
+          "capped": 0,
+          "tokens": 1020,
+          "mean_tokens": 5.3125,
+          "median_tokens": 5.0
+        },
+        "confirm": {
+          "correct": 174,
+          "number_only": 1,
+          "strict": 0,
+          "unresolved": 0,
+          "capped": 0,
+          "tokens": 54937,
+          "mean_tokens": 286.1302083333333,
+          "median_tokens": 296.0
+        }
+      },
+      "answer_box_minus_no_explanation": {
+        "correct": {
+          "difference": 79.6875,
+          "ci95": [
+            73.95833333333333,
+            84.90885416666647
+          ]
+        },
+        "tokens": {
+          "difference": 280.8177083333333,
+          "ci95": [
+            274.46861979166664,
+            286.854296875
+          ]
+        },
+        "number_only": {
+          "difference": -99.47916666666667,
+          "ci95": [
+            -100.0,
+            -98.4375
+          ]
+        },
+        "strict": {
+          "difference": -10.9375,
+          "ci95": [
+            -15.625,
+            -6.770833333333333
+          ]
+        }
+      },
+      "gained": 153,
+      "lost": 0,
+      "unchanged_companions": 192,
+      "companions": 192
+    }
+  },
+  "current_invocation_seconds": 159.53111382201314,
+  "git_commit": "archived-revision-05",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "gpus": [
+    "NVIDIA GeForce RTX 3090"
+  ]
+}

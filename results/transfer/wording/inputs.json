@@ -1,0 +1,100 @@
+{
+  "model": "models/Qwen2.5-7B-Instruct",
+  "weights": [
+    [
+      "model-00001-of-00004.safetensors",
+      3945441440,
+      1780224629719042589
+    ],
+    [
+      "model-00002-of-00004.safetensors",
+      3864726352,
+      1780224524171827352
+    ],
+    [
+      "model-00003-of-00004.safetensors",
+      3864726424,
+      1780224512272803173
+    ],
+    [
+      "model-00004-of-00004.safetensors",
+      3556377672,
+      1780226518470664571
+    ]
+  ],
+  "batch": 16,
+  "token_limit": 16384,
+  "sampling": false,
+  "config": {
+    "seed": 20261117,
+    "student": "models/Qwen3-0.6B",
+    "teacher": "models/Qwen3-4B",
+    "train_size": 5000,
+    "validation_size": 200,
+    "max_prompt_tokens": 512,
+    "max_completion_tokens": 16384,
+    "eval_max_new_tokens": 16384,
+    "micro_batch_size": 32,
+    "effective_batch_size": 32,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "max_grad_norm": 1.0,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "kd_temperature": 1.0,
+    "loss_chunk_size": 128,
+    "eval_batch_size": 16,
+    "generation_batch_size": 16,
+    "arc_size": 400,
+    "max_training_batch_tokens": 8192,
+    "max_generation_batch_tokens": 20000
+  },
+  "instructions": {
+    "dev": "Give your final value as a number with no units or explanation.",
+    "confirm": "Enter one numeric answer in the answer box. Do not include a unit."
+  },
+  "native_digests": {
+    "dev": [
+      "51e288bb31c13c4767009fc5433895b3bf7d3bf6118581926747e04c4fe3ec40",
+      "24fc273090783c64d0c8eb60bddc25b98d9d96b7c9ab3a468efee0140cda70b3",
+      "bc05e5b53d8405016601df2734236084557def8f3649d2a77026298e15171104",
+      "95d6f56293fa81ae3956becb60a70d5ceaa1431cef5dca52eb93f16904925bcc",
+      "30c33dd38417b2675749bf2ae8f335bcdf837d22194cda19b97253dd93054c08",
+      "e8b8b16f597c3d41aa9340bb622ae33f6012df98cfdfbc801d79a3efb49e7e0e",
+      "66b0ee9a75ac2b60d2a05f3d7551bf4923e6483b255a4b27d0b318cb412a3ee3",
+      "a1b63356feb3cbdbcb7b62b2a6cdec28c3ae40009084814f26efa8542d1238d1"
+    ],
+    "confirm": [
+      "2e3cfe5dfd2b45a75f77e8f278655829ae500a9130c8d8a6f227c844eda24b67",
+      "6ebc45a58f0c962e440d75501ede91f0d1b20906a96bfe2949fb972c809a161d",
+      "a43ee73078126e25fb984a15daa2c0d5f37807b9b7be88f54345a1335aad5137",
+      "06a5ebdc5af1ccec49b1b35d9fdde51f52266eec428e745d6487e75b1253d1a2",
+      "0d05563e13c1ab933f6308786e3444cb67430619147860dad134ca2261f1e912",
+      "f1d7d3833765f1d8596bac18601e6fe955ff450f6743056d4f582ae1beb3c723",
+      "572922aa2b33a6d3476d578be004c62a0fe34e261317ff57eaacd3da13137c52",
+      "a3064f8104b4c0f902672b0b4b324a4150566fa9b08afb21b79dcb0be8d9fa82",
+      "f1cda9febfbaf6c2084d5714e365a9e746db4768784fcb96d400e86de2131ba6",
+      "b0ab179dc0cae043baa71c5658147a4053846ec44f017eb09760ccba15bd31c5",
+      "30699f3c841516536354ea16d03bf3032552f177aa4d58521bf35ef64ef8f9fc",
+      "c2a66f77debd4d64d55fdf613d24d34992893d1ac42f0ff4973607cdc74690a1",
+      "ea265cc8ddeabc2db8245a499c4abf2188bcebb68185b7953e8c61caf6f53d52",
+      "6d0873c3a45905c91440a7078bea1d5869a8d7721aa5bc883bd0a827bff69bbb",
+      "d44f362f3fe3d3f08b67bc61a5b171d8cb672b342beb6beb87e0a0692f0a0307",
+      "2c16dde44a008ecfa9fa0d4d9320e512627f1729ccd81e851592d2f415e02e1a",
+      "0ef2900c05217199198d457e0441d12b93a5efb88da95b22270662c8fe7c839d",
+      "c0932f634fba956efaf7ced5aa9ac4ec629bea0dce22c86e917803c24e17b6aa",
+      "aebf2ee29643f2608b724963be59da521202f6550dab0a10e081343b40db758d",
+      "2651b4a521b6c08a7a0ad5fee6bd65ad0de33ede6388450946e2316d81d53828",
+      "75ee188468dacb22886604531f8d1908c9e03de869fd45128e9f050d0c028861",
+      "3bb7870ae1a4f482edb508747d60b2fb420dd0b153170d8e9b9eb50390189d81",
+      "35c8f8b361e326be3f02c85856998da2b93bd53f98ae1b6cfa1bc66c5f4ea5ef",
+      "8e5ce860012cec044714b5237b6799e521ac9da0cfcaf39dd64cf96069dd090b"
+    ]
+  },
+  "prompt_pairs": {
+    "dev": "e12f6e955c48983f32c44cf6f9035af139375df031c24ae799bc3b2a2a0c3f96",
+    "confirm": "a7c73dff1d38f1cf35fd353cfc43e3ef541950914b2764844e33e45c8282f082"
+  }
+}

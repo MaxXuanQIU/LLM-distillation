@@ -1,0 +1,46 @@
+{
+  "original_ce": 0.9865586768565587,
+  "original_arc_correct": 188,
+  "arc_n": 400,
+  "seeds": [
+    {
+      "seed": 20261117,
+      "teacher_answer_ce": 0.8965410745731642,
+      "arc_correct": 147,
+      "arc_gained": 15,
+      "arc_lost": 56,
+      "training_gpu_hours": 1.5358058062485522,
+      "optimizer_steps": 157,
+      "training_tokens": 4728146
+    },
+    {
+      "seed": 20261118,
+      "teacher_answer_ce": 0.8970103534880244,
+      "arc_correct": 167,
+      "arc_gained": 20,
+      "arc_lost": 41,
+      "training_gpu_hours": 1.5744574976546897,
+      "optimizer_steps": 157,
+      "training_tokens": 4728146
+    },
+    {
+      "seed": 20261119,
+      "teacher_answer_ce": 0.8969270373761526,
+      "arc_correct": 165,
+      "arc_gained": 18,
+      "arc_lost": 41,
+      "training_gpu_hours": 1.5239497204466412,
+      "optimizer_steps": 157,
+      "training_tokens": 4728146
+    }
+  ],
+  "paired": {
+    "mean_delta_pp": -7.083333333333333,
+    "item_ci95": [
+      -10.666666666666666,
+      -3.5
+    ],
+    "lost_each_seed": 33,
+    "gained_each_seed": 10
+  }
+}

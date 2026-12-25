@@ -1,0 +1,276 @@
+{
+  "name": "q3-0-16384-20261117-rule-32",
+  "split": "dev",
+  "n": 32,
+  "correct": 32,
+  "items": [
+    {
+      "id": "rule-dev-0",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-1",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-2",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-3",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-4",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-5",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-6",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-7",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-8",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-9",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-10",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-11",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-12",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-13",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-14",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-15",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-16",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-17",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-18",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-19",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-20",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-21",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-22",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-23",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-24",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-25",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-26",
+      "tokens": 3,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-27",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-28",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-29",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-30",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    },
+    {
+      "id": "rule-dev-31",
+      "tokens": 2,
+      "capped": false,
+      "checks": [
+        true
+      ]
+    }
+  ],
+  "git_commit": "archived-revision-89",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "gpus": [
+    "NVIDIA GeForce RTX 3090"
+  ]
+}

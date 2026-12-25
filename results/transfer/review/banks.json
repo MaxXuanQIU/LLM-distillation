@@ -1,0 +1,24 @@
+{
+  "prompts": {
+    "extend": {
+      "count": 3750,
+      "sha256": "d732a875c94d49893eb39c2314c10e4f0c718be11f336fed949499d8afd66147"
+    },
+    "draw1": {
+      "count": 8750,
+      "sha256": "dcfed778c9ae3afed6702ea4bf5e5bb8587e89937443fdcf0fc48792ef56dab5"
+    },
+    "draw2": {
+      "count": 8750,
+      "sha256": "e2dc88ab5eac545d9ebc47b5d83b6324e72aeb05645b817b6075be4750c9050d"
+    }
+  },
+  "eval_sha256": {
+    "heldout": "a1e8837767d1d3009405a67f5f8e3af14b11b55853a1b519eb11ccc5f5fec4af",
+    "extra": "9d8b9be8b338768b5c6090825d39b8ec6fdd99ca420d5d0379a1096cae37c684",
+    "gsm": "7868a84c2e93d9c036bc3ae5485face911c4684e032c1927807c1d258f064d3b"
+  },
+  "shards": 8,
+  "larger_student": "Qwen3-1.7B",
+  "generation_limit": 16384
+}

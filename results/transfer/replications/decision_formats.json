@@ -1,0 +1,229 @@
+{
+  "archive": {
+    "means": {
+      "E0": {
+        "mass_kl": 3.6688201733280557,
+        "weighted_letter_kl": 1.7535725291550643,
+        "weighted_other_kl": 0.0060156728993034465,
+        "decision_kl": 5.428408375382423,
+        "letter_kl": 1.8090989175346932,
+        "letter_mass_pp": 7.532370988286857,
+        "letter_accuracy_pp": 47,
+        "text_accuracy_pp": 46,
+        "letter_minus_text_pp": 1
+      },
+      "E2": {
+        "mass_kl": 5.002084881851532,
+        "weighted_letter_kl": 1.6244686366216627,
+        "weighted_other_kl": 0.0090173003738506,
+        "decision_kl": 6.635570818847046,
+        "letter_kl": 1.7017152791650734,
+        "letter_mass_pp": 1.1090809451070527,
+        "letter_accuracy_pp": 36.75,
+        "text_accuracy_pp": 45.25,
+        "letter_minus_text_pp": -8.5
+      },
+      "q3-0-16384-20261118-kl-157": {
+        "mass_kl": 4.091914690244158,
+        "weighted_letter_kl": 1.5522182636134665,
+        "weighted_other_kl": 0.009662032352208052,
+        "decision_kl": 5.6537949862098325,
+        "letter_kl": 1.632700541041122,
+        "letter_mass_pp": 2.715930396667318,
+        "letter_accuracy_pp": 41.75,
+        "text_accuracy_pp": 48.25,
+        "letter_minus_text_pp": -6.5
+      },
+      "q3-0-16384-20261119-kl-157": {
+        "mass_kl": 4.153322524505774,
+        "weighted_letter_kl": 1.5890621034918193,
+        "weighted_other_kl": 0.008884054924643588,
+        "decision_kl": 5.751268682922237,
+        "letter_kl": 1.672251188511873,
+        "letter_mass_pp": 2.4574073387084354,
+        "letter_accuracy_pp": 41.25,
+        "text_accuracy_pp": 46.5,
+        "letter_minus_text_pp": -5.25
+      }
+    },
+    "off_policy_minus_original": {
+      "mass_kl": {
+        "mean": 0.7469538588724322,
+        "paired_item_ci95": [
+          0.6257820082901362,
+          0.8720007420335483
+        ],
+        "seed_differences": [
+          1.3332647085234766,
+          0.4230945169161022,
+          0.48450235117771845
+        ]
+      },
+      "weighted_letter_kl": {
+        "mean": -0.1649895279127482,
+        "paired_item_ci95": [
+          -0.27191247104174826,
+          -0.054595483003895474
+        ],
+        "seed_differences": [
+          -0.1291038925334016,
+          -0.20135426554159785,
+          -0.16451042566324503
+        ]
+      },
+      "weighted_other_kl": {
+        "mean": 0.0031721229842639666,
+        "paired_item_ci95": [
+          -0.0038139466392533993,
+          0.01308388278717426
+        ],
+        "seed_differences": [
+          0.003001627474547154,
+          0.0036463594529046054,
+          0.0028683820253401415
+        ]
+      },
+      "decision_kl": {
+        "mean": 0.585136453943948,
+        "paired_item_ci95": [
+          0.43155957641079995,
+          0.7428135276896256
+        ],
+        "seed_differences": [
+          1.2071624434646226,
+          0.2253866108274094,
+          0.32286030753981354
+        ]
+      },
+      "letter_kl": {
+        "mean": -0.14020991462867036,
+        "paired_item_ci95": [
+          -0.2505319720530375,
+          -0.026808533678801413
+        ],
+        "seed_differences": [
+          -0.10738363836961984,
+          -0.17639837649357126,
+          -0.13684772902282027
+        ]
+      },
+      "letter_mass_pp": {
+        "mean": -5.438231428125921,
+        "paired_item_ci95": [
+          -6.636052420293711,
+          -4.3290799098043244
+        ],
+        "seed_differences": [
+          -6.423290043179804,
+          -4.816440591619539,
+          -5.074963649578422
+        ]
+      },
+      "letter_accuracy_pp": {
+        "mean": -7.083333333333333,
+        "paired_item_ci95": [
+          -10.666666666666664,
+          -3.5000000000000013
+        ],
+        "seed_differences": [
+          -10.25,
+          -5.25,
+          -5.75
+        ]
+      },
+      "text_accuracy_pp": {
+        "mean": 0.6666666666666673,
+        "paired_item_ci95": [
+          -2.583333333333333,
+          3.9999999999999996
+        ],
+        "seed_differences": [
+          -0.75,
+          2.25,
+          0.5
+        ]
+      },
+      "letter_minus_text_pp": {
+        "mean": -7.75,
+        "paired_item_ci95": [
+          -12.583333333333337,
+          -3.0
+        ],
+        "seed_differences": [
+          -9.5,
+          -7.5,
+          -6.25
+        ]
+      }
+    }
+  },
+  "heldout": {
+    "n_responses": 200,
+    "n_tokens": 185826,
+    "token_kl": {
+      "Teacher": 0.0,
+      "E0": 0.6977149917608473,
+      "E2": 0.6089299061553306,
+      "q3-0-16384-20261118-kl-157": 0.6094866582269431,
+      "q3-0-16384-20261119-kl-157": 0.609258015881819
+    },
+    "mean_change": -0.08849013167281639,
+    "prompt_ci95": [
+      -0.09529011037244796,
+      -0.08195507482270589
+    ]
+  },
+  "transitions_by_teacher": {
+    "20261117": {
+      "strata": {
+        "teacher_correct": {
+          "original_correct": 179,
+          "original_wrong": 168,
+          "gains": 13,
+          "losses": 54
+        },
+        "teacher_wrong": {
+          "original_correct": 9,
+          "original_wrong": 44,
+          "gains": 2,
+          "losses": 2
+        }
+      },
+      "losses_matching_wrong_teacher_choice": 1
+    },
+    "20261118": {
+      "strata": {
+        "teacher_correct": {
+          "original_correct": 179,
+          "original_wrong": 168,
+          "gains": 16,
+          "losses": 40
+        },
+        "teacher_wrong": {
+          "original_correct": 9,
+          "original_wrong": 44,
+          "gains": 4,
+          "losses": 1
+        }
+      },
+      "losses_matching_wrong_teacher_choice": 0
+    },
+    "20261119": {
+      "strata": {
+        "teacher_correct": {
+          "original_correct": 179,
+          "original_wrong": 168,
+          "gains": 14,
+          "losses": 40
+        },
+        "teacher_wrong": {
+          "original_correct": 9,
+          "original_wrong": 44,
+          "gains": 4,
+          "losses": 1
+        }
+      },
+      "losses_matching_wrong_teacher_choice": 0
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "original": {
+    "strict_prompts": 317,
+    "strict_instructions": 570,
+    "capped": 23
+  },
+  "seeds": {
+    "20261117": {
+      "strict_prompts": {
+        "units": 541,
+        "denominator": 541.0,
+        "gained": 28.0,
+        "lost": 90.0,
+        "retained": 227.0,
+        "delta_pp": -11.460258780036968,
+        "delta_ci95": [
+          -15.341959334565619,
+          -7.763401109057301
+        ]
+      },
+      "strict_instructions": {
+        "units": 541,
+        "denominator": 834.0,
+        "gained": 54.0,
+        "lost": 145.0,
+        "retained": 425.0,
+        "delta_pp": -10.911270983213429,
+        "delta_ci95": [
+          -14.148709569799571,
+          -7.823859488522464
+        ]
+      },
+      "teacher_passed_instructions": {
+        "units": 541,
+        "denominator": 724.0,
+        "gained": 47.0,
+        "lost": 129.0,
+        "retained": 392.0,
+        "delta_pp": -11.32596685082873,
+        "delta_ci95": [
+          -14.899408311678599,
+          -7.817099205686616
+        ]
+      },
+      "teacher_failed_instructions": {
+        "units": 541,
+        "denominator": 110.0,
+        "gained": 7.0,
+        "lost": 16.0,
+        "retained": 33.0,
+        "delta_pp": -8.181818181818182,
+        "delta_ci95": [
+          -16.363636363636363,
+          0.0
+        ]
+      },
+      "capped": 121
+    },
+    "20261118": {
+      "strict_prompts": {
+        "units": 541,
+        "denominator": 541.0,
+        "gained": 31.0,
+        "lost": 90.0,
+        "retained": 227.0,
+        "delta_pp": -10.905730129390019,
+        "delta_ci95": [
+          -14.78743068391867,
+          -7.208872458410351
+        ]
+      },
+      "strict_instructions": {
+        "units": 541,
+        "denominator": 834.0,
+        "gained": 67.0,
+        "lost": 147.0,
+        "retained": 423.0,
+        "delta_pp": -9.59232613908873,
+        "delta_ci95": [
+          -12.96098439808309,
+          -6.424159550318885
+        ]
+      },
+      "teacher_passed_instructions": {
+        "units": 541,
+        "denominator": 724.0,
+        "gained": 56.0,
+        "lost": 131.0,
+        "retained": 390.0,
+        "delta_pp": -10.359116022099448,
+        "delta_ci95": [
+          -13.98307879790707,
+          -6.882591093117409
+        ]
+      },
+      "teacher_failed_instructions": {
+        "units": 541,
+        "denominator": 110.0,
+        "gained": 11.0,
+        "lost": 16.0,
+        "retained": 33.0,
+        "delta_pp": -4.545454545454546,
+        "delta_ci95": [
+          -14.15929203539823,
+          4.761904761904762
+        ]
+      },
+      "capped": 124
+    },
+    "20261119": {
+      "strict_prompts": {
+        "units": 541,
+        "denominator": 541.0,
+        "gained": 28.0,
+        "lost": 90.0,
+        "retained": 227.0,
+        "delta_pp": -11.460258780036968,
+        "delta_ci95": [
+          -15.341959334565619,
+          -7.763401109057301
+        ]
+      },
+      "strict_instructions": {
+        "units": 541,
+        "denominator": 834.0,
+        "gained": 63.0,
+        "lost": 134.0,
+        "retained": 436.0,
+        "delta_pp": -8.513189448441247,
+        "delta_ci95": [
+          -11.581627996667343,
+          -5.630314646105586
+        ]
+      },
+      "teacher_passed_instructions": {
+        "units": 541,
+        "denominator": 724.0,
+        "gained": 51.0,
+        "lost": 115.0,
+        "retained": 406.0,
+        "delta_pp": -8.839779005524862,
+        "delta_ci95": [
+          -12.104539202200826,
+          -5.72197583786516
+        ]
+      },
+      "teacher_failed_instructions": {
+        "units": 541,
+        "denominator": 110.0,
+        "gained": 12.0,
+        "lost": 19.0,
+        "retained": 30.0,
+        "delta_pp": -6.363636363636363,
+        "delta_ci95": [
+          -16.10169491525424,
+          3.191702127659571
+        ]
+      },
+      "capped": 130
+    }
+  },
+  "seed_mean": {
+    "strict_prompts": {
+      "units": 541,
+      "denominator": 541.0,
+      "gained": 28.999999999999993,
+      "lost": 90.0,
+      "retained": 227.00000000000006,
+      "delta_pp": -11.275415896487987,
+      "delta_ci95": [
+        -14.849044978434993,
+        -7.886629698089961
+      ]
+    },
+    "strict_instructions": {
+      "units": 541,
+      "denominator": 834.0,
+      "gained": 61.33333333333333,
+      "lost": 142.0,
+      "retained": 428.00000000000006,
+      "delta_pp": -9.672262190247801,
+      "delta_ci95": [
+        -12.569723427807833,
+        -6.972994760177341
+      ]
+    },
+    "teacher_passed_instructions": {
+      "units": 541,
+      "denominator": 724.0,
+      "gained": 51.33333333333333,
+      "lost": 124.99999999999999,
+      "retained": 396.0000000000002,
+      "delta_pp": -10.174953959484345,
+      "delta_ci95": [
+        -13.3422046370577,
+        -7.149356485475982
+      ]
+    },
+    "teacher_failed_instructions": {
+      "units": 541,
+      "denominator": 110.0,
+      "gained": 10.000000000000002,
+      "lost": 16.999999999999996,
+      "retained": 31.999999999999993,
+      "delta_pp": -6.363636363636359,
+      "delta_ci95": [
+        -14.783413848631245,
+        1.6501650165016515
+      ]
+    }
+  },
+  "changes_by_number_of_seeds": {
+    "gains": [
+      168,
+      37,
+      30,
+      29
+    ],
+    "losses": [
+      371,
+      61,
+      49,
+      89
+    ],
+    "gains_teacher_passed": [
+      125,
+      27,
+      26,
+      25
+    ],
+    "losses_teacher_passed": [
+      344,
+      57,
+      42,
+      78
+    ]
+  },
+  "by_observed_termination": {
+    "all_finished": {
+      "units": 353,
+      "denominator": 534.0,
+      "gained": 32.0,
+      "lost": 68.33333333333334,
+      "retained": 304.66666666666674,
+      "delta_pp": -6.803995006242199,
+      "delta_ci95": [
+        -10.142189079878664,
+        -3.6487322201607952
+      ],
+      "original": 373,
+      "per_seed_correct": [
+        332,
+        343,
+        335
+      ],
+      "contribution_pp": -4.3565147881694655
+    },
+    "any_capped": {
+      "units": 188,
+      "denominator": 300.0,
+      "gained": 29.333333333333332,
+      "lost": 73.66666666666669,
+      "retained": 123.33333333333333,
+      "delta_pp": -14.777777777777786,
+      "delta_ci95": [
+        -20.066316289502247,
+        -9.617262703459543
+      ],
+      "original": 197,
+      "per_seed_correct": [
+        147,
+        147,
+        164
+      ],
+      "contribution_pp": -5.31574740207834
+    }
+  },
+  "uncertainty": "Paired bootstrap over 541 prompts. All constraints and all training seeds stay together."
+}

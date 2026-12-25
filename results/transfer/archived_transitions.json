@@ -1,0 +1,1546 @@
+{
+  "E1": {
+    "rotation_correctness_transitions": {
+      "all": {
+        "all": 35,
+        "some": 41,
+        "none": 0
+      },
+      "some": {
+        "all": 6,
+        "some": 259,
+        "none": 11
+      },
+      "none": {
+        "all": 0,
+        "some": 23,
+        "none": 25
+      }
+    },
+    "jointly_correct_at_every_rotation": {
+      "all": 33,
+      "some": 38,
+      "none": 0
+    },
+    "ifeval": {
+      "all": {
+        "units": 541,
+        "denominator": 834.0,
+        "gained": 65.0,
+        "lost": 150.0,
+        "retained": 420.0,
+        "delta_pp": -10.191846522781775,
+        "delta_ci95": [
+          -13.545383731657644,
+          -6.941039240412435
+        ]
+      },
+      "punctuation:no_comma": {
+        "units": 66,
+        "denominator": 66.0,
+        "gained": 3.0,
+        "lost": 15.0,
+        "retained": 18.0,
+        "delta_pp": -18.181818181818183,
+        "delta_ci95": [
+          -30.303030303030305,
+          -6.0606060606060606
+        ]
+      },
+      "teacher_pass": {
+        "units": 506,
+        "denominator": 724.0,
+        "gained": 54.0,
+        "lost": 130.0,
+        "retained": 391.0,
+        "delta_pp": -10.497237569060774,
+        "delta_ci95": [
+          -14.173482165015905,
+          -6.920879999080101
+        ]
+      },
+      "detectable_format:number_highlighted_sections": {
+        "units": 48,
+        "denominator": 48.0,
+        "gained": 1.0,
+        "lost": 9.0,
+        "retained": 36.0,
+        "delta_pp": -16.666666666666668,
+        "delta_ci95": [
+          -29.166666666666668,
+          -4.166666666666667
+        ]
+      },
+      "length_constraints:number_words": {
+        "units": 50,
+        "denominator": 52.0,
+        "gained": 9.0,
+        "lost": 9.0,
+        "retained": 19.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -15.384615384615385,
+          15.09433962264151
+        ]
+      },
+      "teacher_fail": {
+        "units": 100,
+        "denominator": 110.0,
+        "gained": 11.0,
+        "lost": 20.0,
+        "retained": 29.0,
+        "delta_pp": -8.181818181818182,
+        "delta_ci95": [
+          -18.01801801801802,
+          1.7857142857142858
+        ]
+      },
+      "detectable_content:number_placeholders": {
+        "units": 27,
+        "denominator": 27.0,
+        "gained": 2.0,
+        "lost": 5.0,
+        "retained": 15.0,
+        "delta_pp": -11.11111111111111,
+        "delta_ci95": [
+          -29.62962962962963,
+          7.407407407407407
+        ]
+      },
+      "combination:repeat_prompt": {
+        "units": 41,
+        "denominator": 41.0,
+        "gained": 2.0,
+        "lost": 3.0,
+        "retained": 24.0,
+        "delta_pp": -2.4390243902439024,
+        "delta_ci95": [
+          -14.634146341463415,
+          7.317073170731708
+        ]
+      },
+      "detectable_format:title": {
+        "units": 37,
+        "denominator": 37.0,
+        "gained": 0.0,
+        "lost": 1.0,
+        "retained": 34.0,
+        "delta_pp": -2.7027027027027026,
+        "delta_ci95": [
+          -8.108108108108109,
+          0.0
+        ]
+      },
+      "change_case:english_lowercase": {
+        "units": 39,
+        "denominator": 39.0,
+        "gained": 4.0,
+        "lost": 7.0,
+        "retained": 20.0,
+        "delta_pp": -7.6923076923076925,
+        "delta_ci95": [
+          -23.076923076923077,
+          7.6923076923076925
+        ]
+      },
+      "detectable_format:number_bullet_lists": {
+        "units": 31,
+        "denominator": 31.0,
+        "gained": 3.0,
+        "lost": 7.0,
+        "retained": 17.0,
+        "delta_pp": -12.903225806451612,
+        "delta_ci95": [
+          -32.25806451612903,
+          6.451612903225806
+        ]
+      },
+      "change_case:english_capital": {
+        "units": 25,
+        "denominator": 25.0,
+        "gained": 2.0,
+        "lost": 1.0,
+        "retained": 13.0,
+        "delta_pp": 4.0,
+        "delta_ci95": [
+          -8.0,
+          20.0
+        ]
+      },
+      "detectable_format:multiple_sections": {
+        "units": 14,
+        "denominator": 14.0,
+        "gained": 0.0,
+        "lost": 7.0,
+        "retained": 7.0,
+        "delta_pp": -50.0,
+        "delta_ci95": [
+          -78.57142857142857,
+          -21.428571428571427
+        ]
+      },
+      "change_case:capital_word_frequency": {
+        "units": 20,
+        "denominator": 25.0,
+        "gained": 2.0,
+        "lost": 6.0,
+        "retained": 10.0,
+        "delta_pp": -16.0,
+        "delta_ci95": [
+          -33.333333333333336,
+          0.0
+        ]
+      },
+      "startend:quotation": {
+        "units": 40,
+        "denominator": 41.0,
+        "gained": 3.0,
+        "lost": 18.0,
+        "retained": 14.0,
+        "delta_pp": -36.58536585365854,
+        "delta_ci95": [
+          -55.0,
+          -17.073170731707318
+        ]
+      },
+      "keywords:existence": {
+        "units": 39,
+        "denominator": 39.0,
+        "gained": 5.0,
+        "lost": 3.0,
+        "retained": 26.0,
+        "delta_pp": 5.128205128205129,
+        "delta_ci95": [
+          -10.256410256410257,
+          17.94871794871795
+        ]
+      },
+      "detectable_format:json_format": {
+        "units": 17,
+        "denominator": 17.0,
+        "gained": 0.0,
+        "lost": 3.0,
+        "retained": 13.0,
+        "delta_pp": -17.647058823529413,
+        "delta_ci95": [
+          -35.294117647058826,
+          0.0
+        ]
+      },
+      "length_constraints:number_paragraphs": {
+        "units": 27,
+        "denominator": 27.0,
+        "gained": 1.0,
+        "lost": 7.0,
+        "retained": 5.0,
+        "delta_pp": -22.22222222222222,
+        "delta_ci95": [
+          -40.74074074074074,
+          -3.7037037037037037
+        ]
+      },
+      "combination:two_responses": {
+        "units": 24,
+        "denominator": 24.0,
+        "gained": 2.0,
+        "lost": 9.0,
+        "retained": 4.0,
+        "delta_pp": -29.166666666666668,
+        "delta_ci95": [
+          -54.166666666666664,
+          -4.166666666666667
+        ]
+      },
+      "language:response_language": {
+        "units": 31,
+        "denominator": 31.0,
+        "gained": 4.0,
+        "lost": 3.0,
+        "retained": 18.0,
+        "delta_pp": 3.225806451612903,
+        "delta_ci95": [
+          -12.903225806451612,
+          19.35483870967742
+        ]
+      },
+      "keywords:letter_frequency": {
+        "units": 33,
+        "denominator": 33.0,
+        "gained": 3.0,
+        "lost": 2.0,
+        "retained": 15.0,
+        "delta_pp": 3.0303030303030303,
+        "delta_ci95": [
+          -9.090909090909092,
+          15.151515151515152
+        ]
+      },
+      "startend:end_checker": {
+        "units": 26,
+        "denominator": 26.0,
+        "gained": 1.0,
+        "lost": 6.0,
+        "retained": 17.0,
+        "delta_pp": -19.23076923076923,
+        "delta_ci95": [
+          -38.46153846153846,
+          0.0
+        ]
+      },
+      "keywords:forbidden_words": {
+        "units": 49,
+        "denominator": 49.0,
+        "gained": 3.0,
+        "lost": 7.0,
+        "retained": 17.0,
+        "delta_pp": -8.16326530612245,
+        "delta_ci95": [
+          -20.408163265306122,
+          4.081632653061225
+        ]
+      },
+      "keywords:frequency": {
+        "units": 39,
+        "denominator": 42.0,
+        "gained": 8.0,
+        "lost": 8.0,
+        "retained": 11.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -17.073170731707318,
+          16.27906976744186
+        ]
+      },
+      "length_constraints:number_sentences": {
+        "units": 46,
+        "denominator": 52.0,
+        "gained": 5.0,
+        "lost": 8.0,
+        "retained": 34.0,
+        "delta_pp": -5.769230769230769,
+        "delta_ci95": [
+          -19.23076923076923,
+          7.017543859649122
+        ]
+      },
+      "detectable_content:postscript": {
+        "units": 26,
+        "denominator": 26.0,
+        "gained": 1.0,
+        "lost": 5.0,
+        "retained": 20.0,
+        "delta_pp": -15.384615384615385,
+        "delta_ci95": [
+          -34.61538461538461,
+          0.0
+        ]
+      },
+      "length_constraints:nth_paragraph_first_word": {
+        "units": 12,
+        "denominator": 12.0,
+        "gained": 1.0,
+        "lost": 1.0,
+        "retained": 4.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -25.0,
+          25.0
+        ]
+      },
+      "detectable_format:constrained_response": {
+        "units": 10,
+        "denominator": 10.0,
+        "gained": 0.0,
+        "lost": 0.0,
+        "retained": 9.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "arc": {
+      "units": 400,
+      "denominator": 400.0,
+      "gained": 14.0,
+      "lost": 51.0,
+      "retained": 137.0,
+      "delta_pp": -9.25,
+      "delta_ci95": [
+        -13.25,
+        -5.5
+      ]
+    },
+    "rotated": {
+      "units": 400,
+      "denominator": 400.0,
+      "gained": 19.25,
+      "lost": 45.11666666666667,
+      "retained": 150.41666666666669,
+      "delta_pp": -6.466666666666666,
+      "delta_ci95": [
+        -8.495937500000002,
+        -4.508125000000002
+      ]
+    }
+  },
+  "E2": {
+    "rotation_correctness_transitions": {
+      "all": {
+        "all": 30,
+        "some": 46,
+        "none": 0
+      },
+      "some": {
+        "all": 6,
+        "some": 263,
+        "none": 7
+      },
+      "none": {
+        "all": 0,
+        "some": 25,
+        "none": 23
+      }
+    },
+    "jointly_correct_at_every_rotation": {
+      "all": 28,
+      "some": 43,
+      "none": 0
+    },
+    "ifeval": {
+      "all": {
+        "units": 541,
+        "denominator": 834.0,
+        "gained": 54.0,
+        "lost": 145.0,
+        "retained": 425.0,
+        "delta_pp": -10.911270983213429,
+        "delta_ci95": [
+          -14.148709569799571,
+          -7.823859488522464
+        ]
+      },
+      "punctuation:no_comma": {
+        "units": 66,
+        "denominator": 66.0,
+        "gained": 2.0,
+        "lost": 16.0,
+        "retained": 17.0,
+        "delta_pp": -21.21212121212121,
+        "delta_ci95": [
+          -33.333333333333336,
+          -10.606060606060606
+        ]
+      },
+      "teacher_pass": {
+        "units": 506,
+        "denominator": 724.0,
+        "gained": 47.0,
+        "lost": 129.0,
+        "retained": 392.0,
+        "delta_pp": -11.32596685082873,
+        "delta_ci95": [
+          -14.99312242090784,
+          -7.724690554489815
+        ]
+      },
+      "detectable_format:number_highlighted_sections": {
+        "units": 48,
+        "denominator": 48.0,
+        "gained": 1.0,
+        "lost": 9.0,
+        "retained": 36.0,
+        "delta_pp": -16.666666666666668,
+        "delta_ci95": [
+          -29.166666666666668,
+          -4.166666666666667
+        ]
+      },
+      "length_constraints:number_words": {
+        "units": 50,
+        "denominator": 52.0,
+        "gained": 8.0,
+        "lost": 10.0,
+        "retained": 18.0,
+        "delta_pp": -3.8461538461538463,
+        "delta_ci95": [
+          -19.23076923076923,
+          11.320754716981131
+        ]
+      },
+      "teacher_fail": {
+        "units": 100,
+        "denominator": 110.0,
+        "gained": 7.0,
+        "lost": 16.0,
+        "retained": 33.0,
+        "delta_pp": -8.181818181818182,
+        "delta_ci95": [
+          -16.216216216216218,
+          0.0
+        ]
+      },
+      "detectable_content:number_placeholders": {
+        "units": 27,
+        "denominator": 27.0,
+        "gained": 1.0,
+        "lost": 4.0,
+        "retained": 16.0,
+        "delta_pp": -11.11111111111111,
+        "delta_ci95": [
+          -29.62962962962963,
+          3.7037037037037037
+        ]
+      },
+      "combination:repeat_prompt": {
+        "units": 41,
+        "denominator": 41.0,
+        "gained": 2.0,
+        "lost": 3.0,
+        "retained": 24.0,
+        "delta_pp": -2.4390243902439024,
+        "delta_ci95": [
+          -14.634146341463415,
+          7.317073170731708
+        ]
+      },
+      "detectable_format:title": {
+        "units": 37,
+        "denominator": 37.0,
+        "gained": 0.0,
+        "lost": 0.0,
+        "retained": 35.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "change_case:english_lowercase": {
+        "units": 39,
+        "denominator": 39.0,
+        "gained": 3.0,
+        "lost": 3.0,
+        "retained": 24.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -12.820512820512821,
+          12.820512820512821
+        ]
+      },
+      "detectable_format:number_bullet_lists": {
+        "units": 31,
+        "denominator": 31.0,
+        "gained": 4.0,
+        "lost": 6.0,
+        "retained": 18.0,
+        "delta_pp": -6.451612903225806,
+        "delta_ci95": [
+          -25.806451612903224,
+          12.903225806451612
+        ]
+      },
+      "change_case:english_capital": {
+        "units": 25,
+        "denominator": 25.0,
+        "gained": 1.0,
+        "lost": 5.0,
+        "retained": 9.0,
+        "delta_pp": -16.0,
+        "delta_ci95": [
+          -36.0,
+          0.0
+        ]
+      },
+      "detectable_format:multiple_sections": {
+        "units": 14,
+        "denominator": 14.0,
+        "gained": 0.0,
+        "lost": 4.0,
+        "retained": 10.0,
+        "delta_pp": -28.571428571428573,
+        "delta_ci95": [
+          -50.0,
+          -7.142857142857143
+        ]
+      },
+      "change_case:capital_word_frequency": {
+        "units": 20,
+        "denominator": 25.0,
+        "gained": 3.0,
+        "lost": 5.0,
+        "retained": 11.0,
+        "delta_pp": -8.0,
+        "delta_ci95": [
+          -27.272727272727273,
+          11.538461538461538
+        ]
+      },
+      "startend:quotation": {
+        "units": 40,
+        "denominator": 41.0,
+        "gained": 2.0,
+        "lost": 15.0,
+        "retained": 17.0,
+        "delta_pp": -31.70731707317073,
+        "delta_ci95": [
+          -48.78048780487805,
+          -14.634146341463415
+        ]
+      },
+      "keywords:existence": {
+        "units": 39,
+        "denominator": 39.0,
+        "gained": 6.0,
+        "lost": 4.0,
+        "retained": 25.0,
+        "delta_pp": 5.128205128205129,
+        "delta_ci95": [
+          -10.256410256410257,
+          20.512820512820515
+        ]
+      },
+      "detectable_format:json_format": {
+        "units": 17,
+        "denominator": 17.0,
+        "gained": 0.0,
+        "lost": 4.0,
+        "retained": 12.0,
+        "delta_pp": -23.529411764705884,
+        "delta_ci95": [
+          -47.05882352941177,
+          -5.882352941176471
+        ]
+      },
+      "length_constraints:number_paragraphs": {
+        "units": 27,
+        "denominator": 27.0,
+        "gained": 3.0,
+        "lost": 9.0,
+        "retained": 3.0,
+        "delta_pp": -22.22222222222222,
+        "delta_ci95": [
+          -44.44444444444444,
+          0.0
+        ]
+      },
+      "combination:two_responses": {
+        "units": 24,
+        "denominator": 24.0,
+        "gained": 0.0,
+        "lost": 9.0,
+        "retained": 4.0,
+        "delta_pp": -37.5,
+        "delta_ci95": [
+          -58.333333333333336,
+          -20.833333333333332
+        ]
+      },
+      "language:response_language": {
+        "units": 31,
+        "denominator": 31.0,
+        "gained": 2.0,
+        "lost": 3.0,
+        "retained": 18.0,
+        "delta_pp": -3.225806451612903,
+        "delta_ci95": [
+          -16.129032258064516,
+          9.67741935483871
+        ]
+      },
+      "keywords:letter_frequency": {
+        "units": 33,
+        "denominator": 33.0,
+        "gained": 3.0,
+        "lost": 3.0,
+        "retained": 14.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -15.151515151515152,
+          15.151515151515152
+        ]
+      },
+      "startend:end_checker": {
+        "units": 26,
+        "denominator": 26.0,
+        "gained": 1.0,
+        "lost": 7.0,
+        "retained": 16.0,
+        "delta_pp": -23.076923076923077,
+        "delta_ci95": [
+          -42.30769230769231,
+          -3.8461538461538463
+        ]
+      },
+      "keywords:forbidden_words": {
+        "units": 49,
+        "denominator": 49.0,
+        "gained": 3.0,
+        "lost": 5.0,
+        "retained": 19.0,
+        "delta_pp": -4.081632653061225,
+        "delta_ci95": [
+          -16.3265306122449,
+          6.122448979591836
+        ]
+      },
+      "keywords:frequency": {
+        "units": 39,
+        "denominator": 42.0,
+        "gained": 5.0,
+        "lost": 8.0,
+        "retained": 11.0,
+        "delta_pp": -7.142857142857143,
+        "delta_ci95": [
+          -23.076923076923077,
+          7.504807692307622
+        ]
+      },
+      "length_constraints:number_sentences": {
+        "units": 46,
+        "denominator": 52.0,
+        "gained": 3.0,
+        "lost": 8.0,
+        "retained": 34.0,
+        "delta_pp": -9.615384615384615,
+        "delta_ci95": [
+          -21.568627450980394,
+          1.7543859649122806
+        ]
+      },
+      "detectable_content:postscript": {
+        "units": 26,
+        "denominator": 26.0,
+        "gained": 1.0,
+        "lost": 2.0,
+        "retained": 23.0,
+        "delta_pp": -3.8461538461538463,
+        "delta_ci95": [
+          -15.384615384615385,
+          7.6923076923076925
+        ]
+      },
+      "length_constraints:nth_paragraph_first_word": {
+        "units": 12,
+        "denominator": 12.0,
+        "gained": 0.0,
+        "lost": 3.0,
+        "retained": 2.0,
+        "delta_pp": -25.0,
+        "delta_ci95": [
+          -50.0,
+          0.0
+        ]
+      },
+      "detectable_format:constrained_response": {
+        "units": 10,
+        "denominator": 10.0,
+        "gained": 0.0,
+        "lost": 0.0,
+        "retained": 9.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "arc": {
+      "units": 400,
+      "denominator": 400.0,
+      "gained": 15.0,
+      "lost": 56.0,
+      "retained": 132.0,
+      "delta_pp": -10.25,
+      "delta_ci95": [
+        -14.25,
+        -6.25
+      ]
+    },
+    "rotated": {
+      "units": 400,
+      "denominator": 400.0,
+      "gained": 20.2,
+      "lost": 52.11666666666667,
+      "retained": 143.41666666666669,
+      "delta_pp": -7.979166666666668,
+      "delta_ci95": [
+        -10.145833333333334,
+        -5.875
+      ]
+    }
+  },
+  "E3": {
+    "rotation_correctness_transitions": {
+      "all": {
+        "all": 36,
+        "some": 40,
+        "none": 0
+      },
+      "some": {
+        "all": 7,
+        "some": 262,
+        "none": 7
+      },
+      "none": {
+        "all": 0,
+        "some": 26,
+        "none": 22
+      }
+    },
+    "jointly_correct_at_every_rotation": {
+      "all": 34,
+      "some": 37,
+      "none": 0
+    },
+    "ifeval": {
+      "all": {
+        "units": 541,
+        "denominator": 834.0,
+        "gained": 57.0,
+        "lost": 129.0,
+        "retained": 441.0,
+        "delta_pp": -8.633093525179856,
+        "delta_ci95": [
+          -11.916101634134769,
+          -5.392625026810873
+        ]
+      },
+      "punctuation:no_comma": {
+        "units": 66,
+        "denominator": 66.0,
+        "gained": 2.0,
+        "lost": 16.0,
+        "retained": 17.0,
+        "delta_pp": -21.21212121212121,
+        "delta_ci95": [
+          -33.333333333333336,
+          -10.568181818182369
+        ]
+      },
+      "teacher_pass": {
+        "units": 506,
+        "denominator": 724.0,
+        "gained": 51.0,
+        "lost": 113.0,
+        "retained": 408.0,
+        "delta_pp": -8.56353591160221,
+        "delta_ci95": [
+          -12.188451030243236,
+          -5.091874534279917
+        ]
+      },
+      "detectable_format:number_highlighted_sections": {
+        "units": 48,
+        "denominator": 48.0,
+        "gained": 1.0,
+        "lost": 11.0,
+        "retained": 34.0,
+        "delta_pp": -20.833333333333332,
+        "delta_ci95": [
+          -33.333333333333336,
+          -8.333333333333334
+        ]
+      },
+      "length_constraints:number_words": {
+        "units": 50,
+        "denominator": 52.0,
+        "gained": 4.0,
+        "lost": 11.0,
+        "retained": 17.0,
+        "delta_pp": -13.461538461538462,
+        "delta_ci95": [
+          -28.0,
+          0.0
+        ]
+      },
+      "teacher_fail": {
+        "units": 100,
+        "denominator": 110.0,
+        "gained": 6.0,
+        "lost": 16.0,
+        "retained": 33.0,
+        "delta_pp": -9.090909090909092,
+        "delta_ci95": [
+          -17.391304347826086,
+          -0.9706404032860377
+        ]
+      },
+      "detectable_content:number_placeholders": {
+        "units": 27,
+        "denominator": 27.0,
+        "gained": 5.0,
+        "lost": 4.0,
+        "retained": 16.0,
+        "delta_pp": 3.7037037037037037,
+        "delta_ci95": [
+          -18.51851851851852,
+          25.925925925925927
+        ]
+      },
+      "combination:repeat_prompt": {
+        "units": 41,
+        "denominator": 41.0,
+        "gained": 2.0,
+        "lost": 3.0,
+        "retained": 24.0,
+        "delta_pp": -2.4390243902439024,
+        "delta_ci95": [
+          -12.195121951219512,
+          7.317073170731708
+        ]
+      },
+      "detectable_format:title": {
+        "units": 37,
+        "denominator": 37.0,
+        "gained": 1.0,
+        "lost": 0.0,
+        "retained": 35.0,
+        "delta_pp": 2.7027027027027026,
+        "delta_ci95": [
+          0.0,
+          8.108108108108109
+        ]
+      },
+      "change_case:english_lowercase": {
+        "units": 39,
+        "denominator": 39.0,
+        "gained": 4.0,
+        "lost": 5.0,
+        "retained": 22.0,
+        "delta_pp": -2.5641025641025643,
+        "delta_ci95": [
+          -17.94871794871795,
+          12.820512820512821
+        ]
+      },
+      "detectable_format:number_bullet_lists": {
+        "units": 31,
+        "denominator": 31.0,
+        "gained": 1.0,
+        "lost": 6.0,
+        "retained": 18.0,
+        "delta_pp": -16.129032258064516,
+        "delta_ci95": [
+          -32.25806451612903,
+          0.0
+        ]
+      },
+      "change_case:english_capital": {
+        "units": 25,
+        "denominator": 25.0,
+        "gained": 2.0,
+        "lost": 3.0,
+        "retained": 11.0,
+        "delta_pp": -4.0,
+        "delta_ci95": [
+          -20.0,
+          12.0
+        ]
+      },
+      "detectable_format:multiple_sections": {
+        "units": 14,
+        "denominator": 14.0,
+        "gained": 0.0,
+        "lost": 3.0,
+        "retained": 11.0,
+        "delta_pp": -21.428571428571427,
+        "delta_ci95": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      "change_case:capital_word_frequency": {
+        "units": 20,
+        "denominator": 25.0,
+        "gained": 3.0,
+        "lost": 2.0,
+        "retained": 14.0,
+        "delta_pp": 4.0,
+        "delta_ci95": [
+          -12.0,
+          22.727272727272727
+        ]
+      },
+      "startend:quotation": {
+        "units": 40,
+        "denominator": 41.0,
+        "gained": 1.0,
+        "lost": 15.0,
+        "retained": 17.0,
+        "delta_pp": -34.146341463414636,
+        "delta_ci95": [
+          -50.0,
+          -18.6046511627907
+        ]
+      },
+      "keywords:existence": {
+        "units": 39,
+        "denominator": 39.0,
+        "gained": 6.0,
+        "lost": 5.0,
+        "retained": 24.0,
+        "delta_pp": 2.5641025641025643,
+        "delta_ci95": [
+          -12.820512820512821,
+          17.94871794871795
+        ]
+      },
+      "detectable_format:json_format": {
+        "units": 17,
+        "denominator": 17.0,
+        "gained": 0.0,
+        "lost": 1.0,
+        "retained": 15.0,
+        "delta_pp": -5.882352941176471,
+        "delta_ci95": [
+          -17.647058823529413,
+          0.0
+        ]
+      },
+      "length_constraints:number_paragraphs": {
+        "units": 27,
+        "denominator": 27.0,
+        "gained": 1.0,
+        "lost": 5.0,
+        "retained": 7.0,
+        "delta_pp": -14.814814814814815,
+        "delta_ci95": [
+          -33.333333333333336,
+          0.0
+        ]
+      },
+      "combination:two_responses": {
+        "units": 24,
+        "denominator": 24.0,
+        "gained": 1.0,
+        "lost": 7.0,
+        "retained": 6.0,
+        "delta_pp": -25.0,
+        "delta_ci95": [
+          -45.833333333333336,
+          -4.166666666666667
+        ]
+      },
+      "language:response_language": {
+        "units": 31,
+        "denominator": 31.0,
+        "gained": 1.0,
+        "lost": 4.0,
+        "retained": 17.0,
+        "delta_pp": -9.67741935483871,
+        "delta_ci95": [
+          -22.580645161290324,
+          3.225806451612903
+        ]
+      },
+      "keywords:letter_frequency": {
+        "units": 33,
+        "denominator": 33.0,
+        "gained": 3.0,
+        "lost": 4.0,
+        "retained": 13.0,
+        "delta_pp": -3.0303030303030303,
+        "delta_ci95": [
+          -18.181818181818183,
+          12.121212121212121
+        ]
+      },
+      "startend:end_checker": {
+        "units": 26,
+        "denominator": 26.0,
+        "gained": 0.0,
+        "lost": 3.0,
+        "retained": 20.0,
+        "delta_pp": -11.538461538461538,
+        "delta_ci95": [
+          -23.076923076923077,
+          0.0
+        ]
+      },
+      "keywords:forbidden_words": {
+        "units": 49,
+        "denominator": 49.0,
+        "gained": 2.0,
+        "lost": 5.0,
+        "retained": 19.0,
+        "delta_pp": -6.122448979591836,
+        "delta_ci95": [
+          -16.3265306122449,
+          4.081632653061225
+        ]
+      },
+      "keywords:frequency": {
+        "units": 39,
+        "denominator": 42.0,
+        "gained": 10.0,
+        "lost": 6.0,
+        "retained": 13.0,
+        "delta_pp": 9.523809523809524,
+        "delta_ci95": [
+          -7.5,
+          25.641025641025642
+        ]
+      },
+      "length_constraints:number_sentences": {
+        "units": 46,
+        "denominator": 52.0,
+        "gained": 4.0,
+        "lost": 5.0,
+        "retained": 37.0,
+        "delta_pp": -1.9230769230769231,
+        "delta_ci95": [
+          -13.72549019607843,
+          9.25925925925926
+        ]
+      },
+      "detectable_content:postscript": {
+        "units": 26,
+        "denominator": 26.0,
+        "gained": 1.0,
+        "lost": 3.0,
+        "retained": 22.0,
+        "delta_pp": -7.6923076923076925,
+        "delta_ci95": [
+          -23.076923076923077,
+          7.6923076923076925
+        ]
+      },
+      "length_constraints:nth_paragraph_first_word": {
+        "units": 12,
+        "denominator": 12.0,
+        "gained": 2.0,
+        "lost": 2.0,
+        "retained": 3.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -33.333333333333336,
+          33.333333333333336
+        ]
+      },
+      "detectable_format:constrained_response": {
+        "units": 10,
+        "denominator": 10.0,
+        "gained": 0.0,
+        "lost": 0.0,
+        "retained": 9.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "arc": {
+      "units": 400,
+      "denominator": 400.0,
+      "gained": 15.0,
+      "lost": 53.0,
+      "retained": 135.0,
+      "delta_pp": -9.5,
+      "delta_ci95": [
+        -13.5,
+        -5.5
+      ]
+    },
+    "rotated": {
+      "units": 400,
+      "denominator": 400.0,
+      "gained": 21.0,
+      "lost": 46.61666666666667,
+      "retained": 148.91666666666669,
+      "delta_pp": -6.404166666666666,
+      "delta_ci95": [
+        -8.458333333333334,
+        -4.3916666666666675
+      ]
+    }
+  },
+  "E4": {
+    "rotation_correctness_transitions": {
+      "all": {
+        "all": 32,
+        "some": 44,
+        "none": 0
+      },
+      "some": {
+        "all": 5,
+        "some": 263,
+        "none": 8
+      },
+      "none": {
+        "all": 0,
+        "some": 31,
+        "none": 17
+      }
+    },
+    "jointly_correct_at_every_rotation": {
+      "all": 30,
+      "some": 41,
+      "none": 0
+    },
+    "ifeval": {
+      "all": {
+        "units": 541,
+        "denominator": 834.0,
+        "gained": 62.0,
+        "lost": 135.0,
+        "retained": 435.0,
+        "delta_pp": -8.752997601918466,
+        "delta_ci95": [
+          -12.056991789318486,
+          -5.477813852813854
+        ]
+      },
+      "punctuation:no_comma": {
+        "units": 66,
+        "denominator": 66.0,
+        "gained": 3.0,
+        "lost": 20.0,
+        "retained": 13.0,
+        "delta_pp": -25.757575757575758,
+        "delta_ci95": [
+          -37.878787878787875,
+          -12.121212121212121
+        ]
+      },
+      "teacher_pass": {
+        "units": 506,
+        "denominator": 724.0,
+        "gained": 53.0,
+        "lost": 119.0,
+        "retained": 402.0,
+        "delta_pp": -9.116022099447514,
+        "delta_ci95": [
+          -12.685610684282329,
+          -5.594381743767828
+        ]
+      },
+      "detectable_format:number_highlighted_sections": {
+        "units": 48,
+        "denominator": 48.0,
+        "gained": 1.0,
+        "lost": 7.0,
+        "retained": 38.0,
+        "delta_pp": -12.5,
+        "delta_ci95": [
+          -22.916666666666668,
+          -2.0833333333333335
+        ]
+      },
+      "length_constraints:number_words": {
+        "units": 50,
+        "denominator": 52.0,
+        "gained": 5.0,
+        "lost": 12.0,
+        "retained": 16.0,
+        "delta_pp": -13.461538461538462,
+        "delta_ci95": [
+          -28.846153846153847,
+          1.9230769230769231
+        ]
+      },
+      "teacher_fail": {
+        "units": 100,
+        "denominator": 110.0,
+        "gained": 9.0,
+        "lost": 16.0,
+        "retained": 33.0,
+        "delta_pp": -6.363636363636363,
+        "delta_ci95": [
+          -14.953271028037383,
+          1.8691588785046729
+        ]
+      },
+      "detectable_content:number_placeholders": {
+        "units": 27,
+        "denominator": 27.0,
+        "gained": 5.0,
+        "lost": 8.0,
+        "retained": 12.0,
+        "delta_pp": -11.11111111111111,
+        "delta_ci95": [
+          -37.03703703703704,
+          14.814814814814815
+        ]
+      },
+      "combination:repeat_prompt": {
+        "units": 41,
+        "denominator": 41.0,
+        "gained": 2.0,
+        "lost": 2.0,
+        "retained": 25.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -9.75609756097561,
+          9.75609756097561
+        ]
+      },
+      "detectable_format:title": {
+        "units": 37,
+        "denominator": 37.0,
+        "gained": 1.0,
+        "lost": 1.0,
+        "retained": 34.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -8.108108108108109,
+          8.108108108108109
+        ]
+      },
+      "change_case:english_lowercase": {
+        "units": 39,
+        "denominator": 39.0,
+        "gained": 4.0,
+        "lost": 6.0,
+        "retained": 21.0,
+        "delta_pp": -5.128205128205129,
+        "delta_ci95": [
+          -20.512820512820515,
+          10.256410256410257
+        ]
+      },
+      "detectable_format:number_bullet_lists": {
+        "units": 31,
+        "denominator": 31.0,
+        "gained": 2.0,
+        "lost": 2.0,
+        "retained": 22.0,
+        "delta_pp": 0.0,
+        "delta_ci95": [
+          -12.903225806451612,
+          12.903225806451612
+        ]
+      },
+      "change_case:english_capital": {
+        "units": 25,
+        "denominator": 25.0,
+        "gained": 1.0,
+        "lost": 6.0,
+        "retained": 8.0,
+        "delta_pp": -20.0,
+        "delta_ci95": [
+          -40.0,
+          0.0
+        ]
+      },
+      "detectable_format:multiple_sections": {
+        "units": 14,
+        "denominator": 14.0,
+        "gained": 0.0,
+        "lost": 1.0,
+        "retained": 13.0,
+        "delta_pp": -7.142857142857143,
+        "delta_ci95": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      "change_case:capital_word_frequency": {
+        "units": 20,
+        "denominator": 25.0,
+        "gained": 5.0,
+        "lost": 4.0,
+        "retained": 12.0,
+        "delta_pp": 4.0,
+        "delta_ci95": [
+          -16.666666666666668,
+          25.0
+        ]
+      },
+      "startend:quotation": {
+        "units": 40,
+        "denominator": 41.0,
+        "gained": 4.0,
+        "lost": 13.0,
+        "retained": 19.0,
+        "delta_pp": -21.951219512195124,
+        "delta_ci95": [
+          -40.0,
+          -2.4390243902439024
+        ]
+      },
+      "keywords:existence": {
+        "units": 39,
+        "denominator": 39.0,
+        "gained": 7.0,
+        "lost": 3.0,
+        "retained": 26.0,
+        "delta_pp": 10.256410256410257,
+        "delta_ci95": [
+          -5.128205128205129,
+          25.641025641025642
+        ]
+      },
+      "detectable_format:json_format": {
+        "units": 17,
+        "denominator": 17.0,
+        "gained": 0.0,
+        "lost": 3.0,
+        "retained": 13.0,
+        "delta_pp": -17.647058823529413,
+        "delta_ci95": [
+          -35.294117647058826,
+          0.0
+        ]
+      },
+      "length_constraints:number_paragraphs": {
+        "units": 27,
+        "denominator": 27.0,
+        "gained": 1.0,
+        "lost": 6.0,
+        "retained": 6.0,
+        "delta_pp": -18.51851851851852,
+        "delta_ci95": [
+          -37.03703703703704,
+          0.0
+        ]
+      },
+      "combination:two_responses": {
+        "units": 24,
+        "denominator": 24.0,
+        "gained": 3.0,
+        "lost": 7.0,
+        "retained": 6.0,
+        "delta_pp": -16.666666666666668,
+        "delta_ci95": [
+          -41.666666666666664,
+          8.333333333333334
+        ]
+      },
+      "language:response_language": {
+        "units": 31,
+        "denominator": 31.0,
+        "gained": 2.0,
+        "lost": 5.0,
+        "retained": 16.0,
+        "delta_pp": -9.67741935483871,
+        "delta_ci95": [
+          -25.806451612903224,
+          6.451612903225806
+        ]
+      },
+      "keywords:letter_frequency": {
+        "units": 33,
+        "denominator": 33.0,
+        "gained": 3.0,
+        "lost": 1.0,
+        "retained": 16.0,
+        "delta_pp": 6.0606060606060606,
+        "delta_ci95": [
+          -6.0606060606060606,
+          18.181818181818183
+        ]
+      },
+      "startend:end_checker": {
+        "units": 26,
+        "denominator": 26.0,
+        "gained": 1.0,
+        "lost": 4.0,
+        "retained": 19.0,
+        "delta_pp": -11.538461538461538,
+        "delta_ci95": [
+          -26.923076923076923,
+          3.8461538461538463
+        ]
+      },
+      "keywords:forbidden_words": {
+        "units": 49,
+        "denominator": 49.0,
+        "gained": 3.0,
+        "lost": 6.0,
+        "retained": 18.0,
+        "delta_pp": -6.122448979591836,
+        "delta_ci95": [
+          -18.367346938775512,
+          6.122448979591836
+        ]
+      },
+      "keywords:frequency": {
+        "units": 39,
+        "denominator": 42.0,
+        "gained": 6.0,
+        "lost": 5.0,
+        "retained": 14.0,
+        "delta_pp": 2.380952380952381,
+        "delta_ci95": [
+          -12.195121951219512,
+          16.27906976744186
+        ]
+      },
+      "length_constraints:number_sentences": {
+        "units": 46,
+        "denominator": 52.0,
+        "gained": 2.0,
+        "lost": 8.0,
+        "retained": 34.0,
+        "delta_pp": -11.538461538461538,
+        "delta_ci95": [
+          -23.636363636363637,
+          0.0
+        ]
+      },
+      "detectable_content:postscript": {
+        "units": 26,
+        "denominator": 26.0,
+        "gained": 1.0,
+        "lost": 2.0,
+        "retained": 23.0,
+        "delta_pp": -3.8461538461538463,
+        "delta_ci95": [
+          -15.384615384615385,
+          7.6923076923076925
+        ]
+      },
+      "length_constraints:nth_paragraph_first_word": {
+        "units": 12,
+        "denominator": 12.0,
+        "gained": 0.0,
+        "lost": 2.0,
+        "retained": 3.0,
+        "delta_pp": -16.666666666666668,
+        "delta_ci95": [
+          -41.666666666666664,
+          0.0
+        ]
+      },
+      "detectable_format:constrained_response": {
+        "units": 10,
+        "denominator": 10.0,
+        "gained": 0.0,
+        "lost": 1.0,
+        "retained": 8.0,
+        "delta_pp": -10.0,
+        "delta_ci95": [
+          -30.0,
+          0.0
+        ]
+      }
+    },
+    "arc": {
+      "units": 400,
+      "denominator": 400.0,
+      "gained": 18.0,
+      "lost": 67.0,
+      "retained": 121.0,
+      "delta_pp": -12.25,
+      "delta_ci95": [
+        -16.5,
+        -7.75
+      ]
+    },
+    "rotated": {
+      "units": 400,
+      "denominator": 400.0,
+      "gained": 21.2,
+      "lost": 58.61666666666667,
+      "retained": 136.91666666666669,
+      "delta_pp": -9.354166666666668,
+      "delta_ci95": [
+        -11.645833333333332,
+        -7.166666666666666
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "spec": {
+    "count": 8750,
+    "sha256": "dcfed778c9ae3afed6702ea4bf5e5bb8587e89937443fdcf0fc48792ef56dab5"
+  },
+  "seed_base": 32000000,
+  "git_commit": "archived-revision-86",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "lm_eval": "0.4.9.2",
+    "accelerate": "1.10.1"
+  },
+  "gpus": [
+    "NVIDIA GeForce RTX 3090"
+  ]
+}
