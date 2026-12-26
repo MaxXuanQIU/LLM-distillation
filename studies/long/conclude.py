@@ -63,4 +63,4 @@ lines.extend([
     "uncertainty for these checkpoints. Variation across training seeds and the effect of increasing the ceiling "
     "past the studied value remain open.", "",
 ])
-(root / "docs/conclusions.md").write_text("\n".join(lines))
+(root / "results/conclusions.md").write_text("\n".join(lines))

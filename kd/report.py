@@ -127,7 +127,7 @@ def main():
         "## Completed experiment", "",
         "One full-parameter training run per condition, using Qwen3-4B as a frozen teacher and the same original Qwen3-0.6B initialization. "
         "All models use non-thinking mode. These results describe this dataset, budget, and training seed; they do not establish a general ranking of distillation methods.", ""]
-    conclusions = Path("docs/conclusions.md")
+    conclusions = Path("results/conclusions.md")
     if conclusions.exists():
         lines += [conclusions.read_text().strip(), ""]
     lines += ["## Results", "", "| Model | IFEval strict prompt | IFEval strict instruction | ARC-Challenge |",
